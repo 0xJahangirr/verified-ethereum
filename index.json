@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust prover induce_basis equals the imported queryTableA, and its multilinear extension is the weight the verifier induces from the queries",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "1257",
         "initial_points": "15328",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-841-3a1214fceade-3b336302f362",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-841-3a1214fceade-3b336302f362.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48901244304",
-      "updatedAt": "2026-12-12T13:15:47.063Z",
+      "updatedAt": "2026-12-12T13:15:54.157Z",
       "commentId": 7649040031,
       "needsResume": true
     },
