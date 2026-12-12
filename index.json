@@ -15,15 +15,32 @@
       "title": "Chunked duplex absorption is lazy block flushing, in spec and Rust transcript sponge",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "260",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "260",
+        "problem": "verified-ethereum",
+        "returned_points": "20",
+        "total_award_budgets": "193175",
+        "total_awarded": "191915",
+        "total_impact_points": "5706",
+        "total_initial_points": "186209",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32609",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-76-ddda5921ede3-2b77fc2d6324"
       ],
       "report": "reports/pr-944-14541044ecb6-1ab981b50262.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:25:39.386Z",
+      "updatedAt": "2026-12-12T21:25:45.113Z",
       "commentId": 7659907146,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-906-abf34c81e01d-a37b02904ce3",
