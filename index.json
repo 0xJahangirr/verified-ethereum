@@ -15,6 +15,23 @@
       "title": "leanVM executor write-once memory Mem.put/read/setCell characterized exactly (formal)",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1275",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1275",
+        "problem": "verified-ethereum",
+        "returned_points": "255",
+        "total_award_budgets": "194275",
+        "total_awarded": "193015",
+        "total_impact_points": "5706",
+        "total_initial_points": "187309",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32829",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-967-10e12744aefc-a5fdb7eb5cbb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:46:44.121Z",
+      "updatedAt": "2026-12-12T21:46:49.338Z",
       "commentId": 7657952459,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-935-26845483b5bd-678650071fb0",
