@@ -15,13 +15,30 @@
       "title": "Prove experimental Merkle block registration, exact completion and unique last-arrival decisions",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "11039",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11156",
+        "problem": "verified-ethereum",
+        "returned_points": "2139",
+        "total_award_budgets": "197000",
+        "total_awarded": "195740",
+        "total_impact_points": "5857",
+        "total_initial_points": "189883",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33223",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-985-e5429547d31c-014de64b1221.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:16:20.271Z",
+      "updatedAt": "2026-12-12T23:16:25.996Z",
       "commentId": 7659448069,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-983-d03bb2f9bbcd-a27f223162b4",
