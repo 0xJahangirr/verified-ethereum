@@ -15,6 +15,23 @@
       "title": "leanVM WHIR foldRow exact error 1-(1-1/2^128)^k: distinct 2^k rows agree on at most (2^128)^k((2^128)^k-(2^128-1)^k) round tapes, attained",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1900",
+        "problem": "verified-ethereum",
+        "returned_points": "380",
+        "total_award_budgets": "185450",
+        "total_awarded": "184190",
+        "total_impact_points": "5466",
+        "total_initial_points": "178724",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31304",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-917-2b4d00cbdc3b-9bb096c2ede1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984920604",
-      "updatedAt": "2026-12-12T17:01:30.073Z",
+      "updatedAt": "2026-12-12T17:01:38.340Z",
       "commentId": 7653689525,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-918-8f5062c21977-242e889be923",
