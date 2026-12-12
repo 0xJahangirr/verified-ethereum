@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Full-ladder two-target soundness for leanVM verifyWhir on one public tape, including terminal polynomial substitution",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-930-b8a08e7bc09c-05733c53bd94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48987138762",
-      "updatedAt": "2026-12-12T18:35:47.390Z",
+      "updatedAt": "2026-12-12T18:35:53.148Z",
       "commentId": 7654391136,
       "needsResume": true
     },
