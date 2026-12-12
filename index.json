@@ -15,6 +15,23 @@
       "title": "leanVM bus leaves stackA and powsA characterized exactly, no size hypothesis (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "184250",
+        "total_awarded": "182990",
+        "total_impact_points": "5466",
+        "total_initial_points": "177524",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31064",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-898-661dabc4cb02-fee65bb58859.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984915528",
-      "updatedAt": "2026-12-12T16:24:33.504Z",
+      "updatedAt": "2026-12-12T16:24:39.352Z",
       "commentId": 7652469474,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-902-4be09037ddcd-6536216bcdd6",
