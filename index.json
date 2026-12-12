@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-976-0e3ff07abfe9-43e3a9274f80",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 976,
+      "head": "0e3ff07abfe90075ec70aa93c974db4f5dfbd2f0",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust prover's WHIR fold rounds above level 0 (Dense) equal the imported foldRoundsA, and its X-multiplication constants equal xmulConsts",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "1257",
+        "initial_points": "15731",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16988",
+        "problem": "verified-ethereum",
+        "returned_points": "1551",
+        "total_award_budgets": "196150",
+        "total_awarded": "194795",
+        "total_impact_points": "5826",
+        "total_initial_points": "188969",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "32989",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-976-0e3ff07abfe9-43e3a9274f80",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-511-2e0f747d53a2-fdf34135bb49",
+            "points": "31",
+            "reason_excerpt": "The downstream root_eq proof substantively applies this artifact's subspaceRoots_eq and vanRow_spec to identify the implementation's root-list entries with the specification's subspaceRoot values. This establishes consts_eq, which is used in xf_eq and the table/fold equivalences underlying the multi-round result. Credit is for this actual proof chain, not the redundant uses wrapper around WhirGlue.result. The reused root-identification lemmas are useful but replaceable infrastructure; the evidence does not establish discovery-level impact or reuse of the earlier gluing theorem's main conclusio",
+            "reason_hash": "b6743467d3bf963473375b836ca11b5200ee89eb3a9e6dafac094df0cded2a8e"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. The demonstrated use closes a concrete implementation-to-specification gap, but does not justify a higher band. No additional award is warranted for citations, imports, or possible future applications. There is no demonstrated circular attribution or duplicate allocation. The remaining 64 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-511-2e0f747d53a2-fdf34135bb49"
+      ],
+      "report": "reports/pr-976-0e3ff07abfe9-43e3a9274f80.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
+      "updatedAt": "2026-12-12T22:54:18.502Z",
+      "commentId": 7659542940,
+      "needsResume": true
+    },
+    {
       "id": "pr-924-31d5c1760396-522a12ef2adb",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -76,70 +140,6 @@
       "updatedAt": "2026-12-12T22:51:55.910Z",
       "commentId": 7659965569,
       "needsResume": false
-    },
-    {
-      "id": "pr-976-0e3ff07abfe9-43e3a9274f80",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 976,
-      "head": "0e3ff07abfe90075ec70aa93c974db4f5dfbd2f0",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust prover's WHIR fold rounds above level 0 (Dense) equal the imported foldRoundsA, and its X-multiplication constants equal xmulConsts",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "1257",
-        "initial_points": "15731",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "16988",
-        "problem": "verified-ethereum",
-        "returned_points": "1551",
-        "total_award_budgets": "196150",
-        "total_awarded": "194795",
-        "total_impact_points": "5826",
-        "total_initial_points": "188969",
-        "total_note_points": "11700",
-        "total_reserved_points": "1355",
-        "total_returned_points": "32989",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-976-0e3ff07abfe9-43e3a9274f80",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-511-2e0f747d53a2-fdf34135bb49",
-            "points": "31",
-            "reason_excerpt": "The downstream root_eq proof substantively applies this artifact's subspaceRoots_eq and vanRow_spec to identify the implementation's root-list entries with the specification's subspaceRoot values. This establishes consts_eq, which is used in xf_eq and the table/fold equivalences underlying the multi-round result. Credit is for this actual proof chain, not the redundant uses wrapper around WhirGlue.result. The reused root-identification lemmas are useful but replaceable infrastructure; the evidence does not establish discovery-level impact or reuse of the earlier gluing theorem's main conclusio",
-            "reason_hash": "b6743467d3bf963473375b836ca11b5200ee89eb3a9e6dafac094df0cded2a8e"
-          }
-        ],
-        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. The demonstrated use closes a concrete implementation-to-specification gap, but does not justify a higher band. No additional award is warranted for citations, imports, or possible future applications. There is no demonstrated circular attribution or duplicate allocation. The remaining 64 reserve points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-511-2e0f747d53a2-fdf34135bb49"
-      ],
-      "report": "reports/pr-976-0e3ff07abfe9-43e3a9274f80.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:49:53.896Z",
-      "commentId": 7659542940,
-      "needsResume": true
     },
     {
       "id": "pr-975-785d5df03243-eb82546c13ff",
