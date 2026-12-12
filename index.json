@@ -15,6 +15,23 @@
       "title": "Prove soundness and exact memory completeness of leanVM constant-bound range checks",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "10439",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10556",
+        "problem": "verified-ethereum",
+        "returned_points": "2019",
+        "total_award_budgets": "191450",
+        "total_awarded": "190190",
+        "total_impact_points": "5706",
+        "total_initial_points": "184484",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32264",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-916-c2a592ec7d8d-d7c600d703fb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49018835350",
-      "updatedAt": "2026-12-12T20:38:37.693Z",
+      "updatedAt": "2026-12-12T20:38:42.881Z",
       "commentId": 7658111632,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-941-80bf215ecd90-2dc4c6fb41a9",
