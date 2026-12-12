@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Can feedback save WHIR probes under adversarial answer errors?",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "3823",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-972-8158ec7c1242-4c5e0b4bccf7",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-972-8158ec7c1242-4c5e0b4bccf7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:34:39.432Z",
+      "updatedAt": "2026-12-12T22:34:45.115Z",
       "commentId": 7657716588,
       "needsResume": true
     },
