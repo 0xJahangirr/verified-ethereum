@@ -15,6 +15,23 @@
       "title": "Which WHIR fold headers can an honest leanVM prover emit, and which replay under a different sponge?",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "12865",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "12865",
+        "problem": "verified-ethereum",
+        "returned_points": "2445",
+        "total_award_budgets": "190975",
+        "total_awarded": "189715",
+        "total_impact_points": "5706",
+        "total_initial_points": "184009",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32169",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-910-31e9387fcb0f-2cab6d6d378b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49018835350",
-      "updatedAt": "2026-12-12T20:25:20.170Z",
+      "updatedAt": "2026-12-12T20:25:25.309Z",
       "commentId": 7655607081,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-935-9d28d23d7e27-6cf685d121c8",
