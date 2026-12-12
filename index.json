@@ -15,6 +15,23 @@
       "title": "Prove experimental Merkle LeafHasher direct and reusable staging branches prepare identical padded leaves",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "11489",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11606",
+        "problem": "verified-ethereum",
+        "returned_points": "2229",
+        "total_award_budgets": "197925",
+        "total_awarded": "196665",
+        "total_impact_points": "5857",
+        "total_initial_points": "190808",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33408",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-982-c1c911c9c110-50129ec6ff21.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:42:37.371Z",
+      "updatedAt": "2026-12-12T23:42:42.065Z",
       "commentId": 7658844025,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-988-c52bb84edd27-1cee0aa1b15f",
