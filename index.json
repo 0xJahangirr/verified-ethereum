@@ -15,6 +15,23 @@
       "title": "Boolean Mobius coefficient transform for leanVM multilinear evaluation in characteristic two",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "975",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "975",
+        "problem": "verified-ethereum",
+        "returned_points": "135",
+        "total_award_budgets": "178825",
+        "total_awarded": "177565",
+        "total_impact_points": "5424",
+        "total_initial_points": "172141",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30021",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-838-53c87395461d-7d2ab44c7985.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48898234865",
-      "updatedAt": "2026-12-12T12:11:47.559Z",
+      "updatedAt": "2026-12-12T12:11:55.570Z",
       "commentId": 7651073141,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-829-edf0eaf20b1e-0d989689790a",
