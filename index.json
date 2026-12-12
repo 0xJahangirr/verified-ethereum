@@ -15,6 +15,23 @@
       "title": "leanVM recursive batching weights and rate padding, exactly: lambda truncation frontier, zero-lambda collapse, padding fibers",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1250",
+        "problem": "verified-ethereum",
+        "returned_points": "190",
+        "total_award_budgets": "194750",
+        "total_awarded": "193490",
+        "total_impact_points": "5748",
+        "total_initial_points": "187742",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32882",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-912-a81161770cc4-1762d052bd65.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:02:57.339Z",
+      "updatedAt": "2026-12-12T22:03:02.419Z",
       "commentId": 7660274834,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-935-26845483b5bd-678650071fb0",
