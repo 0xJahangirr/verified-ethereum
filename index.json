@@ -15,6 +15,23 @@
       "title": "leanVM levelHeight saturation defect: a level folding more variables than remain aliases to the exact-fold commitment height",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1575",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1575",
+        "problem": "verified-ethereum",
+        "returned_points": "315",
+        "total_award_budgets": "196300",
+        "total_awarded": "194945",
+        "total_impact_points": "5826",
+        "total_initial_points": "189119",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33019",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-979-79a8ef95dc06-5afa5c3d936d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:51:51.222Z",
+      "updatedAt": "2026-12-12T22:51:55.910Z",
       "commentId": 7659965569,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-976-0e3ff07abfe9-43e3a9274f80",
