@@ -15,6 +15,23 @@
       "title": "leanVM Tree.openingTokens alias/default defect: positions alias mod 2^height in rows but not siblings, missing siblings fabricated as default digest",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1725",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1725",
+        "problem": "verified-ethereum",
+        "returned_points": "345",
+        "total_award_budgets": "197150",
+        "total_awarded": "195890",
+        "total_impact_points": "5857",
+        "total_initial_points": "190033",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33253",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-952-9be1f590d4a8-d9e5352a9610.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:18:06.238Z",
+      "updatedAt": "2026-12-12T23:18:10.687Z",
       "commentId": 7661572076,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-985-e5429547d31c-014de64b1221",
