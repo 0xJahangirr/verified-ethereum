@@ -23,13 +23,13 @@
         "points": "2460",
         "problem": "verified-ethereum",
         "returned_points": "300",
-        "total_award_budgets": "188750",
-        "total_awarded": "187250",
-        "total_impact_points": "5466",
-        "total_initial_points": "181784",
+        "total_award_budgets": "188900",
+        "total_awarded": "187640",
+        "total_impact_points": "5706",
+        "total_initial_points": "181934",
         "total_note_points": "11700",
-        "total_reserved_points": "1500",
-        "total_returned_points": "31724",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31754",
         "transferable": false
       },
       "awardBudget": "1200",
@@ -76,9 +76,9 @@
       ],
       "report": "reports/pr-930-b8a08e7bc09c-05733c53bd94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48987138762",
-      "updatedAt": "2026-12-12T18:55:54.767Z",
+      "updatedAt": "2026-12-12T18:56:01.677Z",
       "commentId": 7654391136,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-926-e156aecb9de3-df5974abe472",
