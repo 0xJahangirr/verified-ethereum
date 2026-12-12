@@ -15,6 +15,23 @@
       "title": "Prove experimental NTT built_rows returns direct queried rows with exact scratch and output indexing",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "11264",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11381",
+        "problem": "verified-ethereum",
+        "returned_points": "2184",
+        "total_award_budgets": "197700",
+        "total_awarded": "196440",
+        "total_impact_points": "5857",
+        "total_initial_points": "190583",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33363",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-978-9fd4862edab0-ebf6ebd12a9a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:31:08.247Z",
+      "updatedAt": "2026-12-12T23:31:12.975Z",
       "commentId": 7658824639,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-963-e7d89b590ed5-650b44e5254a",
