@@ -15,13 +15,30 @@
       "title": "Linearized polynomials in characteristic two: additivity, Frobenius square, and exact composition coefficients",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1275",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1275",
+        "problem": "verified-ethereum",
+        "returned_points": "195",
+        "total_award_budgets": "186925",
+        "total_awarded": "185665",
+        "total_impact_points": "5466",
+        "total_initial_points": "180199",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31599",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-939-2017ec4c656f-fc1e083656c8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984918082",
-      "updatedAt": "2026-12-12T17:58:17.274Z",
+      "updatedAt": "2026-12-12T17:58:24.745Z",
       "commentId": 7656560158,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-946-0a576c115834-8fc507bed433",
