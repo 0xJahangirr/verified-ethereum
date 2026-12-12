@@ -15,6 +15,23 @@
       "title": "A 16-byte producer test for every postcondition on leanVM Keccak table openings",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "12540",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "12540",
+        "problem": "verified-ethereum",
+        "returned_points": "2380",
+        "total_award_budgets": "184475",
+        "total_awarded": "183215",
+        "total_impact_points": "5466",
+        "total_initial_points": "177749",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31109",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-902-4be09037ddcd-6536216bcdd6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984915528",
-      "updatedAt": "2026-12-12T16:31:23.110Z",
+      "updatedAt": "2026-12-12T16:31:29.932Z",
       "commentId": 7652991985,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-913-d91bd16f9edf-f9b93a1291fc",
