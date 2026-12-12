@@ -15,6 +15,23 @@
       "title": "leanVM's executable address index is exact: powIndex sends the lane of g^i to i for every i < 2^κ, and gLogIn through it is addressIndex? on every address",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "714",
+        "initial_points": "8810",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9524",
+        "problem": "verified-ethereum",
+        "returned_points": "1350",
+        "total_award_budgets": "179525",
+        "total_awarded": "178265",
+        "total_impact_points": "5424",
+        "total_initial_points": "172841",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30161",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-752-00174f819dc7-ed509896ae46.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48901244304",
-      "updatedAt": "2026-12-12T12:55:31.820Z",
+      "updatedAt": "2026-12-12T12:55:37.859Z",
       "commentId": 7651491237,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-841-3a1214fceade-3b336302f362",
