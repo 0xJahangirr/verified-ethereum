@@ -15,6 +15,23 @@
       "title": "leanVM mulLine: exact length, last coefficient and fiber",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1350",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1350",
+        "problem": "verified-ethereum",
+        "returned_points": "210",
+        "total_award_budgets": "192475",
+        "total_awarded": "191215",
+        "total_impact_points": "5706",
+        "total_initial_points": "185509",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32469",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-949-0ad5a7e3801d-6e94f69c6e50.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:08:25.822Z",
+      "updatedAt": "2026-12-12T21:08:30.281Z",
       "commentId": 7656972925,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-958-470a3f9d1a29-135556c2f12f",
