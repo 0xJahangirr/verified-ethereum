@@ -15,6 +15,23 @@
       "title": "leanVM additive NTT: exact butterfly, inverse recovery, stage and message linearity (nttStage, ntt)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1150",
+        "problem": "verified-ethereum",
+        "returned_points": "230",
+        "total_award_budgets": "193625",
+        "total_awarded": "192365",
+        "total_impact_points": "5706",
+        "total_initial_points": "186659",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32699",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-964-8f0e26e13250-dbcf69b005cb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:36:44.846Z",
+      "updatedAt": "2026-12-12T21:36:50.489Z",
       "commentId": 7657867779,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-965-d6b70476a179-3da09453fafd",
