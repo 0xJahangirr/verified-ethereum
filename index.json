@@ -15,6 +15,23 @@
       "title": "Rust Keccak byte-table generation exact: nibble scatter builds byteSums, laneTabs and the 64-bit wordDot",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "92",
+        "initial_points": "5245",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5337",
+        "problem": "verified-ethereum",
+        "returned_points": "1025",
+        "total_award_budgets": "187075",
+        "total_awarded": "185815",
+        "total_impact_points": "5466",
+        "total_initial_points": "180349",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31629",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-946-0a576c115834-8fc507bed433.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984918082",
-      "updatedAt": "2026-12-12T18:04:42.278Z",
+      "updatedAt": "2026-12-12T18:04:48.439Z",
       "commentId": 7656385827,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-947-188f79c9eb98-0d0f84ab58ab",
