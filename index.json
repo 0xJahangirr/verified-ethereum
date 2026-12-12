@@ -15,6 +15,23 @@
       "title": "Prove experimental NTT replica copying has unique writers and preserves its in-place source",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "10814",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10931",
+        "problem": "verified-ethereum",
+        "returned_points": "2094",
+        "total_award_budgets": "195675",
+        "total_awarded": "194415",
+        "total_impact_points": "5826",
+        "total_initial_points": "188589",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32989",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-975-785d5df03243-eb82546c13ff.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:46:09.945Z",
+      "updatedAt": "2026-12-12T22:46:14.678Z",
       "commentId": 7658638131,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-979-79a8ef95dc06-5afa5c3d936d",
