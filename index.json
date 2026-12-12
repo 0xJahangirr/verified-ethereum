@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "id": "pr-988-c52bb84edd27-1cee0aa1b15f",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 988,
+      "head": "c52bb84edd27cb2ee09401ce02241ab9e3f923bd",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM's Rust ISA encoder is the pinned leanISA encoding: encode = instructionSlots, Program::from = bytecodeWords; #98 and #103 with no field hypothesis",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "663",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "663",
+        "problem": "verified-ethereum",
+        "returned_points": "23",
+        "total_award_budgets": "198700",
+        "total_awarded": "197345",
+        "total_impact_points": "5857",
+        "total_initial_points": "191488",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33468",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-988-c52bb84edd27-1cee0aa1b15f",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-103-479ca912806e-e92517d60c53",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof instantiates bytecode_check to establish acceptance and the accepted non-encoding, and uses slot_stack and slots_stack in the new bytecodeWords conformance and program-injectivity proofs. The bounded dependency excerpt identifies the concrete Program::from stacking layout being related to the pinned specification. Replacing this contribution would require reconstructing that layout model and its extraction results, not merely substituting a generic theorem.",
+            "reason_hash": "1ca31a76d6d7ee146888bce9e0e39c6cbd59da1fa4faf24924886da9e29485d8"
+          },
+          {
+            "band": 1,
+            "id": "pr-98-0cc7cd886a8b-cb356ca84427",
+            "points": "31",
+            "reason_excerpt": "Useful, replaceable encoder infrastructure: the downstream proof applies isa_bytecode for instruction injectivity and uses the unchanged gPow and encode model in encode_agree, slots_agree and program injectivity. The bounded excerpt identifies the split-table exponentiation and thirteen-word tuple actually reused. Its incremental impact is moderated by overlap with the second encoder model: identifying their duplicated instruction types and encodings is not an additional independent contribution. One band recognizes the useful model and proof reuse without double-counting the shared encoder re",
+            "reason_hash": "7a3a85f864c4cdb71fc7d1030b5b588961d44651d4bb98873460e5f4b67176bd"
+          }
+        ],
+        "reason": "Allocate three bands total, paying 93 points from the existing 95-point attribution reserve; return 2 points to the downstream contributor. The upfront 380-point payout and fixed 475-point result budget remain unchanged, with no recursive propagation. The address-index record supplies genuine exponent-injectivity, lane-injectivity and generator-order support, but the downstream use does not exploit its principal executable-index conformance result beyond recovering injectivity. Known upstream generator-order facts provide a direct replacement route, so its lower-priority infrastructure impact "
+      },
+      "dependencies": [
+        "pr-98-0cc7cd886a8b-cb356ca84427",
+        "pr-752-00174f819dc7-ed509896ae46",
+        "pr-103-479ca912806e-e92517d60c53"
+      ],
+      "report": "reports/pr-988-c52bb84edd27-1cee0aa1b15f.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
+      "updatedAt": "2026-12-12T23:57:03.695Z",
+      "commentId": 7660759015,
+      "needsResume": true
+    },
+    {
       "id": "pr-991-ead27e28fe27-2025fa8cc5dc",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -76,79 +149,6 @@
       "updatedAt": "2026-12-12T23:54:14.396Z",
       "commentId": 7662022339,
       "needsResume": false
-    },
-    {
-      "id": "pr-988-c52bb84edd27-1cee0aa1b15f",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 988,
-      "head": "c52bb84edd27cb2ee09401ce02241ab9e3f923bd",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM's Rust ISA encoder is the pinned leanISA encoding: encode = instructionSlots, Program::from = bytecodeWords; #98 and #103 with no field hypothesis",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "663",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "663",
-        "problem": "verified-ethereum",
-        "returned_points": "23",
-        "total_award_budgets": "198700",
-        "total_awarded": "197345",
-        "total_impact_points": "5857",
-        "total_initial_points": "191488",
-        "total_note_points": "11700",
-        "total_reserved_points": "1355",
-        "total_returned_points": "33468",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-988-c52bb84edd27-1cee0aa1b15f",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-103-479ca912806e-e92517d60c53",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof instantiates bytecode_check to establish acceptance and the accepted non-encoding, and uses slot_stack and slots_stack in the new bytecodeWords conformance and program-injectivity proofs. The bounded dependency excerpt identifies the concrete Program::from stacking layout being related to the pinned specification. Replacing this contribution would require reconstructing that layout model and its extraction results, not merely substituting a generic theorem.",
-            "reason_hash": "1ca31a76d6d7ee146888bce9e0e39c6cbd59da1fa4faf24924886da9e29485d8"
-          },
-          {
-            "band": 1,
-            "id": "pr-98-0cc7cd886a8b-cb356ca84427",
-            "points": "31",
-            "reason_excerpt": "Useful, replaceable encoder infrastructure: the downstream proof applies isa_bytecode for instruction injectivity and uses the unchanged gPow and encode model in encode_agree, slots_agree and program injectivity. The bounded excerpt identifies the split-table exponentiation and thirteen-word tuple actually reused. Its incremental impact is moderated by overlap with the second encoder model: identifying their duplicated instruction types and encodings is not an additional independent contribution. One band recognizes the useful model and proof reuse without double-counting the shared encoder re",
-            "reason_hash": "7a3a85f864c4cdb71fc7d1030b5b588961d44651d4bb98873460e5f4b67176bd"
-          }
-        ],
-        "reason": "Allocate three bands total, paying 93 points from the existing 95-point attribution reserve; return 2 points to the downstream contributor. The upfront 380-point payout and fixed 475-point result budget remain unchanged, with no recursive propagation. The address-index record supplies genuine exponent-injectivity, lane-injectivity and generator-order support, but the downstream use does not exploit its principal executable-index conformance result beyond recovering injectivity. Known upstream generator-order facts provide a direct replacement route, so its lower-priority infrastructure impact "
-      },
-      "dependencies": [
-        "pr-98-0cc7cd886a8b-cb356ca84427",
-        "pr-752-00174f819dc7-ed509896ae46",
-        "pr-103-479ca912806e-e92517d60c53"
-      ],
-      "report": "reports/pr-988-c52bb84edd27-1cee0aa1b15f.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:52:17.535Z",
-      "commentId": 7660759015,
-      "needsResume": true
     },
     {
       "id": "pr-963-e7d89b590ed5-650b44e5254a",
