@@ -15,6 +15,23 @@
       "title": "leanVM Keccak table bit-scatter addBits and packBits characterized exactly, no size hypothesis (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "178600",
+        "total_awarded": "177340",
+        "total_impact_points": "5424",
+        "total_initial_points": "171916",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "29976",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-829-edf0eaf20b1e-0d989689790a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48898234865",
-      "updatedAt": "2026-12-12T12:09:06.030Z",
+      "updatedAt": "2026-12-12T12:09:12.451Z",
       "commentId": 7648504846,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-838-53c87395461d-7d2ab44c7985",
