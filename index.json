@@ -1,6 +1,82 @@
 {
   "entries": [
     {
+      "id": "pr-971-8b0219b44c3a-36319b3c83de",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 971,
+      "head": "8b0219b44c3a8a2fb83d986c0d7431b78db897b7",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
+      "protocolCommit": "8435d8038444ab6434024f342bdef109024f53a4",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "From a violated JUMP row through leanVM verifyExecution: a joint interactive budget for all 60 WHIR configurations",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2720",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2720",
+        "problem": "verified-ethereum",
+        "returned_points": "300",
+        "total_award_budgets": "195300",
+        "total_awarded": "193975",
+        "total_impact_points": "5748",
+        "total_initial_points": "188227",
+        "total_note_points": "11700",
+        "total_reserved_points": "1325",
+        "total_returned_points": "32927",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-971-8b0219b44c3a-36319b3c83de",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-544-d7833b037c94-b49c8a3a5f5b",
+            "points": "42",
+            "reason_excerpt": "The downstream proof uses keccak_ring_sound in missedCost, det_vk in krDet and keccakRing in the explicit repair. It supplies the second exceptional prefix: a false Keccak output that is not a placed claim but survives with true q_keccak and ring targets. The downstream claim does not hold without it, and no routine substitute is apparent. The 25 dropped lanes and the ring/Keccak error term are specific to this verifier, so the reuse goes beyond generic infrastructure.",
+            "reason_hash": "6d8be51d251f9350a8b459b293f6b7ed7f1320ecd7f61886e83c2a8a412da175"
+          },
+          {
+            "band": 1,
+            "id": "pr-547-83f0ce5f85ab-4f76bfc8ca28",
+            "points": "21",
+            "reason_excerpt": "WhirGlueSound.run is the interactive interpreter in the downstream theorem statement itself. Its run_bind, level_glue_sound and glue_agree lemmas and the random-power polynomial lemmas support the non-final WHIR level bounds and the batchRoots argument. This is useful and verified, but it is largely known interpreter and glue infrastructure that could be reproduced, so it earns a modest band.",
+            "reason_hash": "cf649af186945b135fe3c4bee93f61a4c994b3aeabf0c6d414f3787394981469"
+          }
+        ],
+        "reason": "At most three bands are available and only two are spent. The Keccak/ring soundness result (pr-544) is the strongest necessary and non-replaceable reuse, so it gets band 2. The run semantics and glue soundness (pr-547) are used throughout the downstream statement and proof, but as replaceable infrastructure, so they get band 1. The other four dependencies (pr-427, pr-513, pr-499, pr-553) were also verified as used in the proof body, and pr-427 and pr-513 are significant. Their use is mostly known sumcheck, shape or count infrastructure, or narrow lemmas (terminal distance, query sampling). Lea"
+      },
+      "dependencies": [
+        "pr-427-de7aef3b10b2-8e66c36925f9",
+        "pr-544-d7833b037c94-b49c8a3a5f5b",
+        "pr-513-2f30225860e7-077ef191ade6",
+        "pr-499-9e3cf9168316-07c9b88d3fe2",
+        "pr-547-83f0ce5f85ab-4f76bfc8ca28",
+        "pr-553-24fac59a467b-59a9041225f8"
+      ],
+      "report": "reports/pr-971-8b0219b44c3a-36319b3c83de.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
+      "updatedAt": "2026-12-12T22:28:51.699Z",
+      "commentId": 7658612584,
+      "needsResume": true
+    },
+    {
       "id": "pr-970-9e4d53113b5c-5efcc66a85d3",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -102,82 +178,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
       "updatedAt": "2026-12-12T22:27:12.309Z",
       "commentId": 7657716588,
-      "needsResume": true
-    },
-    {
-      "id": "pr-971-8b0219b44c3a-36319b3c83de",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 971,
-      "head": "8b0219b44c3a8a2fb83d986c0d7431b78db897b7",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
-      "protocolCommit": "8435d8038444ab6434024f342bdef109024f53a4",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "From a violated JUMP row through leanVM verifyExecution: a joint interactive budget for all 60 WHIR configurations",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2720",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2720",
-        "problem": "verified-ethereum",
-        "returned_points": "300",
-        "total_award_budgets": "195300",
-        "total_awarded": "193975",
-        "total_impact_points": "5748",
-        "total_initial_points": "188227",
-        "total_note_points": "11700",
-        "total_reserved_points": "1325",
-        "total_returned_points": "32927",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-971-8b0219b44c3a-36319b3c83de",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-544-d7833b037c94-b49c8a3a5f5b",
-            "points": "42",
-            "reason_excerpt": "The downstream proof uses keccak_ring_sound in missedCost, det_vk in krDet and keccakRing in the explicit repair. It supplies the second exceptional prefix: a false Keccak output that is not a placed claim but survives with true q_keccak and ring targets. The downstream claim does not hold without it, and no routine substitute is apparent. The 25 dropped lanes and the ring/Keccak error term are specific to this verifier, so the reuse goes beyond generic infrastructure.",
-            "reason_hash": "6d8be51d251f9350a8b459b293f6b7ed7f1320ecd7f61886e83c2a8a412da175"
-          },
-          {
-            "band": 1,
-            "id": "pr-547-83f0ce5f85ab-4f76bfc8ca28",
-            "points": "21",
-            "reason_excerpt": "WhirGlueSound.run is the interactive interpreter in the downstream theorem statement itself. Its run_bind, level_glue_sound and glue_agree lemmas and the random-power polynomial lemmas support the non-final WHIR level bounds and the batchRoots argument. This is useful and verified, but it is largely known interpreter and glue infrastructure that could be reproduced, so it earns a modest band.",
-            "reason_hash": "cf649af186945b135fe3c4bee93f61a4c994b3aeabf0c6d414f3787394981469"
-          }
-        ],
-        "reason": "At most three bands are available and only two are spent. The Keccak/ring soundness result (pr-544) is the strongest necessary and non-replaceable reuse, so it gets band 2. The run semantics and glue soundness (pr-547) are used throughout the downstream statement and proof, but as replaceable infrastructure, so they get band 1. The other four dependencies (pr-427, pr-513, pr-499, pr-553) were also verified as used in the proof body, and pr-427 and pr-513 are significant. Their use is mostly known sumcheck, shape or count infrastructure, or narrow lemmas (terminal distance, query sampling). Lea"
-      },
-      "dependencies": [
-        "pr-427-de7aef3b10b2-8e66c36925f9",
-        "pr-544-d7833b037c94-b49c8a3a5f5b",
-        "pr-513-2f30225860e7-077ef191ade6",
-        "pr-499-9e3cf9168316-07c9b88d3fe2",
-        "pr-547-83f0ce5f85ab-4f76bfc8ca28",
-        "pr-553-24fac59a467b-59a9041225f8"
-      ],
-      "report": "reports/pr-971-8b0219b44c3a-36319b3c83de.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:24:08.034Z",
-      "commentId": 7658612584,
       "needsResume": true
     },
     {
