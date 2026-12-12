@@ -15,6 +15,23 @@
       "title": "leanVM columnIndexByName unknown-name defect: an absent name fabricates the out-of-range index columns.length instead of failing",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "188900",
+        "total_awarded": "187400",
+        "total_impact_points": "5466",
+        "total_initial_points": "181934",
+        "total_note_points": "11700",
+        "total_reserved_points": "1500",
+        "total_returned_points": "31754",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-925-355b801f8dcd-8dc731de62ce.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48987138762",
-      "updatedAt": "2026-12-12T18:48:56.156Z",
+      "updatedAt": "2026-12-12T18:49:01.552Z",
       "commentId": 7654144090,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-930-b8a08e7bc09c-05733c53bd94",
