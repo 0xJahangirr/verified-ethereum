@@ -15,6 +15,23 @@
       "title": "leanVM eqEval/eqKernel: tensor factorization over arbitrary concatenation splits",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "550",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "550",
+        "problem": "verified-ethereum",
+        "returned_points": "110",
+        "total_award_budgets": "182125",
+        "total_awarded": "180865",
+        "total_impact_points": "5466",
+        "total_initial_points": "175399",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30639",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-873-39423d4cbc68-fb42e6ad02a6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48905753021",
-      "updatedAt": "2026-12-12T14:42:59.036Z",
+      "updatedAt": "2026-12-12T14:43:06.257Z",
       "commentId": 7651308527,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-877-dd1939a6fdeb-5300c20e93af",
