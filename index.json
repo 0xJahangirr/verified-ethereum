@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-935-26845483b5bd-678650071fb0",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-477-0970b11e9067-c7cae27350c7",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse: the downstream proof applies the exact earlier JUMP soundness theorem with the newly established layout hypotheses hh, hpt and hdeg. That application supplies the accepting-challenge-tape bound for every successful buildLayout output, a central conclusion not supplied by the downstream layout arithmetic alone. Replacing it would require another soundness proof, not a routine infrastructure substitution. Credit is for this demonstrated composition, not rediscovery of the inherited probability mathematics.",
+            "reason_hash": "46aa389d6344a20defd610b06648f8d5e5460fef98bbdaff2a79bce512189811"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; the remaining 23 points return to the downstream contributor, with the upfront payout unchanged. The evidence establishes a meaningful extension from conditional layout soundness to all built layouts, rather than citation-only use or an artificial restatement. It does not demonstrate unusually strong impact warranting band3. No duplicate or recursive attribution is allocated."
+      },
       "dependencies": [
         "pr-477-0970b11e9067-c7cae27350c7"
       ],
       "report": "reports/pr-935-26845483b5bd-678650071fb0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:52:50.284Z",
+      "updatedAt": "2026-12-12T21:52:56.094Z",
       "commentId": 7660274376,
       "needsResume": true
     },
