@@ -15,6 +15,23 @@
       "title": "leanVM duplex sponge: chunked absorption agrees with sequential absorption, with pending/state closed forms and the fourth-to-fifth boundary",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "196775",
+        "total_awarded": "195515",
+        "total_impact_points": "5857",
+        "total_initial_points": "189658",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33178",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-924-31d5c1760396-522a12ef2adb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T23:02:24.287Z",
+      "updatedAt": "2026-12-12T23:02:28.753Z",
       "commentId": 7661295704,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-980-47ad6c0b5064-362ea37aec84",
