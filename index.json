@@ -15,6 +15,23 @@
       "title": "leanVM keccakPhase short-input defect: short evaluations, values and tableLogHeights are zero-fabricated instead of failing",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "verified-ethereum",
+        "returned_points": "160",
+        "total_award_budgets": "189225",
+        "total_awarded": "187965",
+        "total_impact_points": "5706",
+        "total_initial_points": "182259",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31819",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-926-e156aecb9de3-df5974abe472.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48987138762",
-      "updatedAt": "2026-12-12T19:04:19.388Z",
+      "updatedAt": "2026-12-12T19:04:25.700Z",
       "commentId": 7654175094,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-932-7dcc5fe9e937-0a2c8c1c3d15",
