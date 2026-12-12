@@ -15,6 +15,23 @@
       "title": "leanVM busGrindingBits wide-depth defect: the model returns mu - 3 where Rust bus_grinding_bits' u128 shift overflows from mu = 128 (panic, or 0 in release)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "466",
+        "initial_points": "11069",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11535",
+        "problem": "verified-ethereum",
+        "returned_points": "1749",
+        "total_award_budgets": "193175",
+        "total_awarded": "191915",
+        "total_impact_points": "5706",
+        "total_initial_points": "186209",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32609",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-961-b9055dcc0052-0cad69a229e8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:21:56.559Z",
+      "updatedAt": "2026-12-12T21:22:01.211Z",
       "commentId": 7657279915,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-963-15c291d7bc0a-0fb722fb578e",
