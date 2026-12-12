@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-972-8158ec7c1242-4c5e0b4bccf7",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 972,
+      "head": "8158ec7c124250afc66b8dcab15c011239ec2c23",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
+      "protocolCommit": "8435d8038444ab6434024f342bdef109024f53a4",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Can feedback save WHIR probes under adversarial answer errors?",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "10",
+        "initial_points": "3823",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3833",
+        "problem": "verified-ethereum",
+        "returned_points": "383",
+        "total_award_budgets": "195525",
+        "total_awarded": "194155",
+        "total_impact_points": "5748",
+        "total_initial_points": "188407",
+        "total_note_points": "11700",
+        "total_reserved_points": "1370",
+        "total_returned_points": "32927",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-972-8158ec7c1242-4c5e0b4bccf7",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "15",
+            "reason_excerpt": "The verified proof applies this artifact's common-site distance bound to distinct messages in the pinned WHIR evaluator. After deleting the two error sets, at least n agreeing sites remain; the imported bound makes that impossible, establishing the sufficiency direction. This is meaningful reuse of evaluator-specific formal infrastructure, not merely a citation or import. However, the underlying polynomial-distance argument is known and replaceable, and it does not supply the causal ambiguity construction establishing necessity. Modest infrastructure credit is warranted, not discovery credit o",
+            "reason_hash": "44832e7787dc819a02f74d698ed55dc03790c33ee0a182526ff0a81a7894020d"
+          }
+        ],
+        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The evidence supports one useful dependency, without a separate award for overlapping components or the downstream result itself. The remaining 30 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. No circular attribution or artificial splitting is demonstrated."
+      },
+      "dependencies": [
+        "pr-499-9e3cf9168316-07c9b88d3fe2"
+      ],
+      "report": "reports/pr-972-8158ec7c1242-4c5e0b4bccf7.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
+      "updatedAt": "2026-12-12T22:33:46.402Z",
+      "commentId": 7657716588,
+      "needsResume": true
+    },
+    {
       "id": "pr-974-0b7762df750a-3c2168e8e626",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -159,70 +223,6 @@
       "updatedAt": "2026-12-12T22:28:43.912Z",
       "commentId": 7660853062,
       "needsResume": false
-    },
-    {
-      "id": "pr-972-8158ec7c1242-4c5e0b4bccf7",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 972,
-      "head": "8158ec7c124250afc66b8dcab15c011239ec2c23",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
-      "protocolCommit": "8435d8038444ab6434024f342bdef109024f53a4",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Can feedback save WHIR probes under adversarial answer errors?",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "10",
-        "initial_points": "3823",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "3833",
-        "problem": "verified-ethereum",
-        "returned_points": "383",
-        "total_award_budgets": "195525",
-        "total_awarded": "194155",
-        "total_impact_points": "5748",
-        "total_initial_points": "188407",
-        "total_note_points": "11700",
-        "total_reserved_points": "1370",
-        "total_returned_points": "32927",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-972-8158ec7c1242-4c5e0b4bccf7",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
-            "points": "15",
-            "reason_excerpt": "The verified proof applies this artifact's common-site distance bound to distinct messages in the pinned WHIR evaluator. After deleting the two error sets, at least n agreeing sites remain; the imported bound makes that impossible, establishing the sufficiency direction. This is meaningful reuse of evaluator-specific formal infrastructure, not merely a citation or import. However, the underlying polynomial-distance argument is known and replaceable, and it does not supply the causal ambiguity construction establishing necessity. Modest infrastructure credit is warranted, not discovery credit o",
-            "reason_hash": "44832e7787dc819a02f74d698ed55dc03790c33ee0a182526ff0a81a7894020d"
-          }
-        ],
-        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The evidence supports one useful dependency, without a separate award for overlapping components or the downstream result itself. The remaining 30 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. No circular attribution or artificial splitting is demonstrated."
-      },
-      "dependencies": [
-        "pr-499-9e3cf9168316-07c9b88d3fe2"
-      ],
-      "report": "reports/pr-972-8158ec7c1242-4c5e0b4bccf7.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:27:12.309Z",
-      "commentId": 7657716588,
-      "needsResume": true
     },
     {
       "id": "pr-960-353a58fef6ed-b5d18023b6b5",
