@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Rust ISA encoder is the pinned leanISA encoding: encode = instructionSlots, Program::from = bytecodeWords; #98 and #103 with no field hypothesis",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-98-0cc7cd886a8b-cb356ca84427",
+        "pr-752-00174f819dc7-ed509896ae46",
+        "pr-103-479ca912806e-e92517d60c53"
+      ],
       "report": "reports/pr-988-c52bb84edd27-1cee0aa1b15f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:39:37.579Z",
+      "updatedAt": "2026-12-12T23:39:41.578Z",
       "commentId": 7660759015,
       "needsResume": true
     },
