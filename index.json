@@ -15,6 +15,23 @@
       "title": "leanVM proof back reader exactness: takeRowBack/takeDigestBack decode appended rows/digests exactly and fail iff truncated",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "700",
+        "problem": "verified-ethereum",
+        "returned_points": "140",
+        "total_award_budgets": "181800",
+        "total_awarded": "180540",
+        "total_impact_points": "5466",
+        "total_initial_points": "175074",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30574",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-870-f49faa702812-9c7892691917.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48905753021",
-      "updatedAt": "2026-12-12T14:34:28.175Z",
+      "updatedAt": "2026-12-12T14:34:34.701Z",
       "commentId": 7650174206,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-873-39423d4cbc68-fb42e6ad02a6",
