@@ -15,6 +15,23 @@
       "title": "instructionSlots image exact: which sixteen-slot vectors are leanISA encodings",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "92",
+        "initial_points": "5095",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5187",
+        "problem": "verified-ethereum",
+        "returned_points": "995",
+        "total_award_budgets": "186150",
+        "total_awarded": "184890",
+        "total_impact_points": "5466",
+        "total_initial_points": "179424",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31444",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-919-7f9649d751b9-ad8ac230ee04.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984920604",
-      "updatedAt": "2026-12-12T17:16:27.942Z",
+      "updatedAt": "2026-12-12T17:16:35.096Z",
       "commentId": 7653965160,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-922-b5f48b32df6f-3a649142acb4",
