@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-841-3a1214fceade-3b336302f362",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-511-2e0f747d53a2-fdf34135bb49",
+            "points": "42",
+            "reason_excerpt": "The verified proof of Induce.result uses pr-511's WhirGlue.result in its body. Item 2 of that theorem supplies the 2^m length and the multilinear-extension identity with inducedWeight (hsize, hmle). It also supplies the cube-point values (hcube), which give conjuncts 2 and 3 and the length in conjunct 1. The proof also uses pr-511's lemmas subspaceAt_eq, hatAt_eq (in what_take) and tensorA_toList (in queryTable_toList). With these it links the Rust table through queryTableA to the verifier's inducedWeight, and without them the Rust table would relate only to the prover-side specification. The ",
+            "reason_hash": "cf9660631d388269dbfd60a235a5cc171818b32c287449d6caa6b7c22a497360"
+          }
+        ],
+        "reason": "Only one eligible dependency exists, and its proof-body use is verified and substantive. It is the link from the prover's table to the verifier's inducedWeight, and it supplies three lemmas plus item 2 of the theorem. It is not artificially split, circular or duplicated. The reuse is more than routine infrastructure but short of unusually strong impact, so one award of band 2 is made. The remaining reserve is left unspent and returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-511-2e0f747d53a2-fdf34135bb49"
       ],
       "report": "reports/pr-841-3a1214fceade-3b336302f362.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48901244304",
-      "updatedAt": "2026-12-12T13:05:34.251Z",
+      "updatedAt": "2026-12-12T13:05:41.256Z",
       "commentId": 7649040031,
       "needsResume": true
     },
