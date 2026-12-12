@@ -15,6 +15,23 @@
       "title": "leanVM openWith width<row defect: pinned model accepts a 1-word leaf in a 0-word-wide tree where Rust merkle panics on usize underflow (formal, leanVM#1144)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "186925",
+        "total_awarded": "185665",
+        "total_impact_points": "5466",
+        "total_initial_points": "180199",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31599",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-929-baabd6ddc51e-4490aba52cd9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984918082",
-      "updatedAt": "2026-12-12T17:52:13.848Z",
+      "updatedAt": "2026-12-12T17:52:19.144Z",
       "commentId": 7656541986,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-939-2017ec4c656f-fc1e083656c8",
