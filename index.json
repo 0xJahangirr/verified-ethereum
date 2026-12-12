@@ -15,6 +15,23 @@
       "title": "Which root triples preserve an accepted leanVM bus GKR walk? An exact affine equation from verifyWith",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "13740",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13740",
+        "problem": "verified-ethereum",
+        "returned_points": "2620",
+        "total_award_budgets": "193400",
+        "total_awarded": "192140",
+        "total_impact_points": "5706",
+        "total_initial_points": "186434",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32654",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-906-abf34c81e01d-a37b02904ce3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T21:31:53.188Z",
+      "updatedAt": "2026-12-12T21:31:58.080Z",
       "commentId": 7659922285,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-964-8f0e26e13250-dbcf69b005cb",
