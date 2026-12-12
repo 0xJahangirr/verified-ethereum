@@ -15,6 +15,23 @@
       "title": "leanVM Keccak theta/rho/pi, chi, iota exact lane-wise: linear writes theta output rotated by rho at keccakPi i; round is chi, iota on lane 0 only (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "180775",
+        "total_awarded": "179515",
+        "total_impact_points": "5466",
+        "total_initial_points": "174049",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30369",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-851-4ea9419aaea8-d1169f6e73c2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48905295191",
-      "updatedAt": "2026-12-12T13:53:41.911Z",
+      "updatedAt": "2026-12-12T13:53:48.820Z",
       "commentId": 7649460022,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-850-4838c0957a69-3b493d04a845",
