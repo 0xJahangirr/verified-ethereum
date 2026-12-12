@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust prover's WHIR fold rounds above level 0 (Dense) equal the imported foldRoundsA, and its X-multiplication constants equal xmulConsts",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-511-2e0f747d53a2-fdf34135bb49"
+      ],
       "report": "reports/pr-976-0e3ff07abfe9-43e3a9274f80.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:39:52.248Z",
+      "updatedAt": "2026-12-12T22:39:56.264Z",
       "commentId": 7659542940,
       "needsResume": true
     },
