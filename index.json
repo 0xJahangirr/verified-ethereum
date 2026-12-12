@@ -15,6 +15,23 @@
       "title": "leanVM mulPairsA/treeLayers: exact layer law and invisible tail",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1050",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1050",
+        "problem": "verified-ethereum",
+        "returned_points": "150",
+        "total_award_budgets": "182350",
+        "total_awarded": "181090",
+        "total_impact_points": "5466",
+        "total_initial_points": "175624",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30684",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-877-dd1939a6fdeb-5300c20e93af.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48905753021",
-      "updatedAt": "2026-12-12T14:52:06.774Z",
+      "updatedAt": "2026-12-12T14:52:14.143Z",
       "commentId": 7650700449,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-879-c7a2bef35e20-623c022c835d",
