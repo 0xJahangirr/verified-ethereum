@@ -15,6 +15,23 @@
       "title": "Prove leanVM assembler address layout and halt-slot isolation",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "117",
+        "initial_points": "10664",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10781",
+        "problem": "verified-ethereum",
+        "returned_points": "2064",
+        "total_award_budgets": "192000",
+        "total_awarded": "190740",
+        "total_impact_points": "5706",
+        "total_initial_points": "185034",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32374",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-920-d097454079b7-0ced0177fb0c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T20:54:56.587Z",
+      "updatedAt": "2026-12-12T20:55:01.469Z",
       "commentId": 7658150806,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-944-9dde1fbf1647-1485eaf1f008",
