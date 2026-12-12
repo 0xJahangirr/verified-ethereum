@@ -15,6 +15,23 @@
       "title": "wordDot/laneTabs table-read exact: eight byte tables give the 64-bit subset sum, low bits only",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "92",
+        "initial_points": "4620",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4712",
+        "problem": "verified-ethereum",
+        "returned_points": "900",
+        "total_award_budgets": "184100",
+        "total_awarded": "182840",
+        "total_impact_points": "5466",
+        "total_initial_points": "177374",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31034",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-897-bd4c46e15aed-f6d8ee1833af.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984915528",
-      "updatedAt": "2026-12-12T16:17:29.008Z",
+      "updatedAt": "2026-12-12T16:17:34.993Z",
       "commentId": 7654600431,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-898-661dabc4cb02-fee65bb58859",
