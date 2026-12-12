@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "From a violated JUMP row through leanVM verifyExecution: a joint interactive budget for all 60 WHIR configurations",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -26,7 +26,7 @@
       ],
       "report": "reports/pr-971-8b0219b44c3a-36319b3c83de.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:15:38.369Z",
+      "updatedAt": "2026-12-12T22:15:42.840Z",
       "commentId": 7658612584,
       "needsResume": true
     },
