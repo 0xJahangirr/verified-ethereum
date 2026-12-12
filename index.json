@@ -15,6 +15,23 @@
       "title": "Sharp multilinear support census over finite fields (formal)",
       "status": "credited",
       "points": "900",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "900",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "900",
+        "problem": "verified-ethereum",
+        "returned_points": "180",
+        "total_award_budgets": "183775",
+        "total_awarded": "182515",
+        "total_impact_points": "5466",
+        "total_initial_points": "177049",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30969",
+        "transferable": false
+      },
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-876-69bb30f4f776-8ff0d64a1615.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984915528",
-      "updatedAt": "2026-12-12T15:53:08.986Z",
+      "updatedAt": "2026-12-12T15:53:15.826Z",
       "commentId": 7653665014,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-887-1202f3ce37d7-78722e7d17b4",
