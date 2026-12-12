@@ -20,7 +20,31 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-971-8b0219b44c3a-36319b3c83de",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-544-d7833b037c94-b49c8a3a5f5b",
+            "points": "42",
+            "reason_excerpt": "The downstream proof uses keccak_ring_sound in missedCost, det_vk in krDet and keccakRing in the explicit repair. It supplies the second exceptional prefix: a false Keccak output that is not a placed claim but survives with true q_keccak and ring targets. The downstream claim does not hold without it, and no routine substitute is apparent. The 25 dropped lanes and the ring/Keccak error term are specific to this verifier, so the reuse goes beyond generic infrastructure.",
+            "reason_hash": "6d8be51d251f9350a8b459b293f6b7ed7f1320ecd7f61886e83c2a8a412da175"
+          },
+          {
+            "band": 1,
+            "id": "pr-547-83f0ce5f85ab-4f76bfc8ca28",
+            "points": "21",
+            "reason_excerpt": "WhirGlueSound.run is the interactive interpreter in the downstream theorem statement itself. Its run_bind, level_glue_sound and glue_agree lemmas and the random-power polynomial lemmas support the non-final WHIR level bounds and the batchRoots argument. This is useful and verified, but it is largely known interpreter and glue infrastructure that could be reproduced, so it earns a modest band.",
+            "reason_hash": "cf649af186945b135fe3c4bee93f61a4c994b3aeabf0c6d414f3787394981469"
+          }
+        ],
+        "reason": "At most three bands are available and only two are spent. The Keccak/ring soundness result (pr-544) is the strongest necessary and non-replaceable reuse, so it gets band 2. The run semantics and glue soundness (pr-547) are used throughout the downstream statement and proof, but as replaceable infrastructure, so they get band 1. The other four dependencies (pr-427, pr-513, pr-499, pr-553) were also verified as used in the proof body, and pr-427 and pr-513 are significant. Their use is mostly known sumcheck, shape or count infrastructure, or narrow lemmas (terminal distance, query sampling). Lea"
+      },
       "dependencies": [
         "pr-427-de7aef3b10b2-8e66c36925f9",
         "pr-544-d7833b037c94-b49c8a3a5f5b",
@@ -31,7 +55,7 @@
       ],
       "report": "reports/pr-971-8b0219b44c3a-36319b3c83de.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:23:55.438Z",
+      "updatedAt": "2026-12-12T22:24:01.098Z",
       "commentId": 7658612584,
       "needsResume": true
     },
