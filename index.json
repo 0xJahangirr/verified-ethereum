@@ -15,6 +15,23 @@
       "title": "leanVM selectorPoint aliasing defect: exact period 2^len, indexMle = gen^(s % 2^len), 0 hypotheses",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1250",
+        "problem": "verified-ethereum",
+        "returned_points": "250",
+        "total_award_budgets": "177800",
+        "total_awarded": "176540",
+        "total_impact_points": "5424",
+        "total_initial_points": "171116",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "29816",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-820-b74df31ef0b6-2aae66cd6c0b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48898234865",
-      "updatedAt": "2026-12-12T11:42:49.388Z",
+      "updatedAt": "2026-12-12T11:42:55.954Z",
       "commentId": 7647792774,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-821-6bbddfc2777b-d1d261ebcc0e",
