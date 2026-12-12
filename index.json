@@ -15,6 +15,23 @@
       "title": "leanVM paddingWeight wide-point defect: from 64 coordinates the model returns [z ≥ n] where Rust padding_weight's u64 shift overflows (panic, or 0 in release)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "466",
+        "initial_points": "11294",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11760",
+        "problem": "verified-ethereum",
+        "returned_points": "1794",
+        "total_award_budgets": "194975",
+        "total_awarded": "193715",
+        "total_impact_points": "5748",
+        "total_initial_points": "187967",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32927",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-960-353a58fef6ed-b5d18023b6b5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:12:51.492Z",
+      "updatedAt": "2026-12-12T22:12:56.210Z",
       "commentId": 7660563056,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-969-c43f67fd941c-180d27792a4d",
