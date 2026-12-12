@@ -15,6 +15,23 @@
       "title": "leanVM WHIR basis scatter addSlice/addFull/addClaim/basisNat/basisTableA characterized exactly (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "625",
+        "problem": "verified-ethereum",
+        "returned_points": "125",
+        "total_award_budgets": "187225",
+        "total_awarded": "185965",
+        "total_impact_points": "5466",
+        "total_initial_points": "180499",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31659",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-948-7c89b83cdf63-eb4633302dc3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48984918082",
-      "updatedAt": "2026-12-12T18:15:23.922Z",
+      "updatedAt": "2026-12-12T18:15:29.900Z",
       "commentId": 7656791467,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-944-4ec2374ed8eb-3b637167302c",
