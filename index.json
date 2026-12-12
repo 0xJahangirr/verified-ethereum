@@ -15,6 +15,23 @@
       "title": "leanVM jumpConstraints short-row defect: missing v_cond/w/b are fabricated as 0, every length-at-most-5 row satisfies both constraints",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1425",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1425",
+        "problem": "verified-ethereum",
+        "returned_points": "285",
+        "total_award_budgets": "190325",
+        "total_awarded": "189065",
+        "total_impact_points": "5706",
+        "total_initial_points": "183359",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32039",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-950-21c96543eb4c-a4d164b32fe1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48989438280",
-      "updatedAt": "2026-12-12T19:46:24.245Z",
+      "updatedAt": "2026-12-12T19:46:30.970Z",
       "commentId": 7656776208,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-954-eec354b74643-7a7ea110bf1b",
