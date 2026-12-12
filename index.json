@@ -15,13 +15,30 @@
       "title": "EIP-8288 mempool wrapper merge/split budget: split preservation, merge failure at both caps, duplicate invariance",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1275",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1275",
+        "problem": "verified-ethereum",
+        "returned_points": "195",
+        "total_award_budgets": "194750",
+        "total_awarded": "193490",
+        "total_impact_points": "5748",
+        "total_initial_points": "187742",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "32882",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-969-c43f67fd941c-180d27792a4d.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023052069",
-      "updatedAt": "2026-12-12T22:04:32.465Z",
+      "updatedAt": "2026-12-12T22:04:39.870Z",
       "commentId": 7658985014,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-912-a81161770cc4-1762d052bd65",
