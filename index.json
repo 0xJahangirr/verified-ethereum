@@ -15,6 +15,23 @@
       "title": "EIP-8288 zero-hash substitution expansion budget law for the block dependency count",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "750",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "750",
+        "problem": "verified-ethereum",
+        "returned_points": "90",
+        "total_award_budgets": "177950",
+        "total_awarded": "176690",
+        "total_impact_points": "5424",
+        "total_initial_points": "171266",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "29846",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-821-6bbddfc2777b-d1d261ebcc0e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48898234865",
-      "updatedAt": "2026-12-12T11:46:52.425Z",
+      "updatedAt": "2026-12-12T11:46:59.326Z",
       "commentId": 7647823661,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-820-b74df31ef0b6-2aae66cd6c0b",
