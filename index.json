@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-988-c52bb84edd27-1cee0aa1b15f",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 988,
+      "head": "c52bb84edd27cb2ee09401ce02241ab9e3f923bd",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
+      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM's Rust ISA encoder is the pinned leanISA encoding: encode = instructionSlots, Program::from = bytecodeWords; #98 and #103 with no field hypothesis",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-98-0cc7cd886a8b-cb356ca84427",
+        "pr-752-00174f819dc7-ed509896ae46",
+        "pr-103-479ca912806e-e92517d60c53"
+      ],
+      "report": "reports/pr-988-c52bb84edd27-1cee0aa1b15f.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
+      "updatedAt": "2026-12-12T23:48:30.206Z",
+      "commentId": 7660759015,
+      "needsResume": true
+    },
+    {
       "id": "pr-963-e7d89b590ed5-650b44e5254a",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -184,33 +211,6 @@
       "updatedAt": "2026-12-12T23:42:42.065Z",
       "commentId": 7658844025,
       "needsResume": false
-    },
-    {
-      "id": "pr-988-c52bb84edd27-1cee0aa1b15f",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 988,
-      "head": "c52bb84edd27cb2ee09401ce02241ab9e3f923bd",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "4c12f3a1927907dc5b7c2f3e2a118f92573a3ccdfa3b9efb8fea01a349547e50",
-      "protocolCommit": "3e136388c6775347cad173285e263603fd65aea3",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM's Rust ISA encoder is the pinned leanISA encoding: encode = instructionSlots, Program::from = bytecodeWords; #98 and #103 with no field hypothesis",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-98-0cc7cd886a8b-cb356ca84427",
-        "pr-752-00174f819dc7-ed509896ae46",
-        "pr-103-479ca912806e-e92517d60c53"
-      ],
-      "report": "reports/pr-988-c52bb84edd27-1cee0aa1b15f.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49023563181",
-      "updatedAt": "2026-12-12T23:40:45.040Z",
-      "commentId": 7660759015,
-      "needsResume": true
     },
     {
       "id": "pr-984-7b84781d85a1-372e6f92f35d",
