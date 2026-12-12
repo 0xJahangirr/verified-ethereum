@@ -15,6 +15,23 @@
       "title": "leanVM eqEval: exact vanishing criterion, diagonal, truncation, and full fiber census over GF(2^128)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "180300",
+        "total_awarded": "179040",
+        "total_impact_points": "5466",
+        "total_initial_points": "173574",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30274",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-848-4d6fe013684b-eda4bb2035dc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48901244304",
-      "updatedAt": "2026-12-12T13:26:52.797Z",
+      "updatedAt": "2026-12-12T13:26:59.883Z",
       "commentId": 7649369788,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-847-078bbb645740-13af3a2c5ce8",
