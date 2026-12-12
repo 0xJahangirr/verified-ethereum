@@ -15,6 +15,23 @@
       "title": "leanVM parentsM short-level defect: missing Merkle nodes are fabricated as default digests instead of failing",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1100",
+        "problem": "verified-ethereum",
+        "returned_points": "220",
+        "total_award_budgets": "190000",
+        "total_awarded": "188740",
+        "total_impact_points": "5706",
+        "total_initial_points": "183034",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31974",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-928-cc7eddd7edca-a1be1996d060.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48989438280",
-      "updatedAt": "2026-12-12T19:33:08.277Z",
+      "updatedAt": "2026-12-12T19:33:15.465Z",
       "commentId": 7658060145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-942-a3e77b11e9c8-aaf6c35a9404",
