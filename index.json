@@ -15,6 +15,23 @@
       "title": "LeanDA verifyCellWith row-count envelope defect: acceptance never checks r <= maxRows, positions alias mod 8192",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1100",
+        "problem": "verified-ethereum",
+        "returned_points": "160",
+        "total_award_budgets": "189850",
+        "total_awarded": "188590",
+        "total_impact_points": "5706",
+        "total_initial_points": "182884",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "31944",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-942-a3e77b11e9c8-aaf6c35a9404.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48989438280",
-      "updatedAt": "2026-12-12T19:30:40.663Z",
+      "updatedAt": "2026-12-12T19:30:46.796Z",
       "commentId": 7657292922,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-928-cc7eddd7edca-a1be1996d060",
