@@ -15,6 +15,23 @@
       "title": "sumcheckRoundPoly count defect: plain length max count 2, equality max count 1, count<2 fabricates coefficients",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "92",
+        "initial_points": "3970",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4062",
+        "problem": "verified-ethereum",
+        "returned_points": "770",
+        "total_award_budgets": "180150",
+        "total_awarded": "178890",
+        "total_impact_points": "5466",
+        "total_initial_points": "173424",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "30244",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-847-078bbb645740-13af3a2c5ce8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/48901244304",
-      "updatedAt": "2026-12-12T13:23:44.437Z",
+      "updatedAt": "2026-12-12T13:23:51.501Z",
       "commentId": 7649182239,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-848-4d6fe013684b-eda4bb2035dc",
