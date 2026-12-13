@@ -20,14 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1113-16765a415ed4-60187510bea4",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-360-a95619be3b00-3e69b422304c",
+            "points": "31",
+            "reason_excerpt": "The downstream proof applies the wire-partition theorem to both successful runs, using the resulting front-byte factorizations to recover bytes from scalar observations. This is concrete mathematical use, not citation-only use. However, the credited interface adapts existing upstream reader and authentication infrastructure; its replaceable supporting role warrants modest infrastructure credit, not discovery credit.",
+            "reason_hash": "aaf05209c87704d5aeab7831a67c423c7f6b05ad85cf948fbf53793016dcb810"
+          },
+          {
+            "band": 2,
+            "id": "pr-370-f08c59128885-5f0eee6e2990",
+            "points": "62",
+            "reason_excerpt": "The downstream new-to-finish equivalence composes this artifact's initialization, finish and five method simulations using its concrete Rust-model representation relation. These establish agreement of unread bytes, sponge state and read observations, supplying the implementation-side foundation for the downstream equivalence and successful-read injectivity. This specialized refinement is substantive reuse beyond routine infrastructure, although the whole-program inverse and synchronization arguments remain downstream contributions. Its transitive dependency receives no separate or recursive al",
+            "reason_hash": "b1ed0126542470d0d159ded5f787a94b8499468221e4dc9aabfd0f41fc2cecb4"
+          }
+        ],
+        "reason": "Award three bands total: 93 points from the existing 95-point reserve, returning the remaining 2 points to the downstream contributor and leaving the 380-point upfront payout unchanged. The awards concern distinct mathematical roles: front-byte recovery infrastructure and concrete Rust-to-Lean refinement. Neither credits the earlier artifacts with the downstream inverse or collision result. The evidence supports these roles without relying on identity, account count, imports alone, circular attribution or artificial subdivision."
+      },
       "dependencies": [
         "pr-360-a95619be3b00-3e69b422304c",
         "pr-370-f08c59128885-5f0eee6e2990"
       ],
       "report": "reports/pr-1113-16765a415ed4-60187510bea4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49072636474",
-      "updatedAt": "2026-12-13T06:02:40.403Z",
+      "updatedAt": "2026-12-13T06:02:44.397Z",
       "commentId": 7666745516,
       "needsResume": true
     },
