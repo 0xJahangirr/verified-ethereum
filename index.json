@@ -15,13 +15,30 @@
       "title": "leanVM hash-chain walkChain overshoot frontier: split law, zero-digest collapse one step past the last step function, sharp at the boundary (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1250",
+        "problem": "verified-ethereum",
+        "returned_points": "190",
+        "total_award_budgets": "199850",
+        "total_awarded": "198590",
+        "total_impact_points": "5965",
+        "total_initial_points": "192625",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33685",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1014-34991f684d18-539e02b6a77e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49049142629",
-      "updatedAt": "2026-12-13T02:09:57.134Z",
+      "updatedAt": "2026-12-13T02:10:02.453Z",
       "commentId": 7662395225,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1019-e84245eda244-31089d8b8957",
