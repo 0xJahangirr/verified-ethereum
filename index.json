@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Lossless leanVM verifier observations: checked Rust-model equivalence, an unframed two-tape inverse and first-fork Merkle collisions",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "4404",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1113-16765a415ed4-60187510bea4",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -68,7 +68,7 @@
       ],
       "report": "reports/pr-1113-16765a415ed4-60187510bea4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49072636474",
-      "updatedAt": "2026-12-13T06:07:35.363Z",
+      "updatedAt": "2026-12-13T06:07:41.515Z",
       "commentId": 7666745516,
       "needsResume": true
     },
