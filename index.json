@@ -13,13 +13,17 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust stack opening: open, with level 0 on LaneRounds, equals the imported ringFast followed by openingFast",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-1019-e84245eda244-31089d8b8957",
+        "pr-1036-0e47fb793af4-5dbbe8cc564d",
+        "pr-1094-81147150b5f1-ef1159f95c63"
+      ],
       "report": "reports/pr-1124-b984b1fa7d14-ea9cc18e0a4b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:53:36.693Z",
+      "updatedAt": "2026-12-13T13:53:41.469Z",
       "commentId": 7667882370,
       "needsResume": true
     },
