@@ -15,13 +15,30 @@
       "title": "leanVM Rust Additive NTT twiddles (ntt/twiddles.rs): triangular row packing, 3-byte table equivalence, radix-8 expansion, and char-2 subspace linearity",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1200",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1200",
+        "problem": "verified-ethereum",
+        "returned_points": "240",
+        "total_award_budgets": "217975",
+        "total_awarded": "216620",
+        "total_impact_points": "7080",
+        "total_initial_points": "209540",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36100",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1153-be61a9e715e3-7914f78c0d13.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49124523745",
-      "updatedAt": "2026-12-13T16:22:44.102Z",
+      "updatedAt": "2026-12-13T16:22:49.192Z",
       "commentId": 7669414915,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1152-3887013e0eec-29398ed1390e",
