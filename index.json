@@ -15,6 +15,23 @@
       "title": "leanVM Keccak claim shapes thread exactly: first-claim law, layer decomposition identities, verifyKeccak point formula",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "950",
+        "problem": "verified-ethereum",
+        "returned_points": "190",
+        "total_award_budgets": "222975",
+        "total_awarded": "221620",
+        "total_impact_points": "7140",
+        "total_initial_points": "214480",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37040",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1164-28bd37ca847a-09810863ac06.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T23:46:42.562Z",
+      "updatedAt": "2026-12-13T23:46:52.832Z",
       "commentId": 7681887006,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1225-3299ae89ac5f-877e9792067d",
