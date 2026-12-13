@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust stack opening: open, with level 0 on LaneRounds, equals the imported ringFast followed by openingFast",
       "status": "credited",
-      "points": "380",
+      "points": "382",
       "walletTotalPoints": {
         "impact_points": "1561",
         "initial_points": "17810",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1124-b984b1fa7d14-ea9cc18e0a4b",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "93",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 2,
@@ -69,7 +69,7 @@
       ],
       "report": "reports/pr-1124-b984b1fa7d14-ea9cc18e0a4b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:13:15.104Z",
+      "updatedAt": "2026-12-13T14:13:20.735Z",
       "commentId": 7667882370,
       "needsResume": true
     },
