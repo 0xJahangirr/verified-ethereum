@@ -15,13 +15,30 @@
       "title": "leanVM Form canonical sparse form exact: addTerm lookup adds, keys stay duplicate-free through addScaled/add/sum, zero terms retained (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "450",
+        "problem": "verified-ethereum",
+        "returned_points": "90",
+        "total_award_budgets": "213450",
+        "total_awarded": "212095",
+        "total_impact_points": "6925",
+        "total_initial_points": "205170",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35350",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1195-e6f293957d20-757186baa061.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49108781042",
-      "updatedAt": "2026-12-13T12:36:03.506Z",
+      "updatedAt": "2026-12-13T12:36:10.947Z",
       "commentId": 7671261457,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1172-00a81bd70f1e-c838a12fb156",
