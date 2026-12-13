@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Sparse opcode support of a valid leanVM run determines canonical rows, counters and the exact compatible-memory fiber",
       "status": "credited",
-      "points": "260",
+      "points": "262",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "4022",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "2",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1090-050d39495b44-f216187dc836",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "63",
+        "returned_points": "2",
         "allocations": [
           {
             "band": 1,
@@ -77,7 +77,7 @@
       ],
       "report": "reports/pr-1090-050d39495b44-f216187dc836.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49071931338",
-      "updatedAt": "2026-12-13T05:34:30.298Z",
+      "updatedAt": "2026-12-13T05:34:37.293Z",
       "commentId": 7665813296,
       "needsResume": true
     },
