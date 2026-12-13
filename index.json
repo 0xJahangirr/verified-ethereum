@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1017-2c10ddc519de-902797ca3b8a",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "15",
+            "reason_excerpt": "The downstream proof applies the earlier separation bound to show that two coefficient vectors agreeing with the same n sampled rows must coincide. This uniqueness is then used in localBound to place every compatible extension of a seed inside one message's agreement set, preventing overcounting across messages. This is meaningful reuse, not merely an import or citation. However, its role is replaceable known distance/interpolation infrastructure; the downstream extension bijection and two-sided incidence refinement are separate contributions. One infrastructure band is warranted, without disc",
+            "reason_hash": "f7c344bf7ee3b672f6a173607fcbe69d9b57d26304a05180563b0e68ff0fcaec"
+          }
+        ],
+        "reason": "Allocate one band, paying 15 points from the existing 45-point reserve. The demonstrated use supports modest infrastructure impact, not a higher band. No artificial splitting or circular attribution is needed for this award. Return the remaining 30 reserve points to the downstream contributor; the existing 180-point upfront payout and fixed 225-point total budget remain unchanged."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-1017-2c10ddc519de-902797ca3b8a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49046610532",
-      "updatedAt": "2026-12-13T00:58:23.756Z",
+      "updatedAt": "2026-12-13T00:58:28.423Z",
       "commentId": 7661495381,
       "needsResume": true
     },
