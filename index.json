@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM busLayout placements are an aligned partition of the used bus leaf cube, framework and table blocks alike",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-433-79a03c6700fb-164cf9152228"
+      ],
       "report": "reports/pr-1033-617ddc59ef27-713af29f4f7e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:20:03.803Z",
+      "updatedAt": "2026-12-13T02:20:07.817Z",
       "commentId": 7663688920,
       "needsResume": true
     },
