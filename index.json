@@ -20,14 +20,38 @@
       "impactReserve": "130",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1087-5c5a7f4e4868-7f70525c4ddc",
+        "status": "provisional",
+        "budget": 130,
+        "band_points": 43,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-500-edb99b5c3081-eb075a842ee0",
+            "points": "86",
+            "reason_excerpt": "Substantive reuse of a verifier-specific mathematical framework, not merely its cited soundness theorem. The downstream proof uses the states model, claimSum, outBit and projOf to express false and returned claims, and run_layer, next_value, the honest-stage polynomials and layer identities to analyze the zero-weight execution. These supply the semantic bridge from the deployed layer to the exact winning-tape count; replacing them would require reconstructing substantial layer-specific reasoning. This supports band2, without attributing the new zero-weight mechanism to this dependency.",
+            "reason_hash": "41129c623f52ac50276a9305a1cf68f5aa3bf5f37f3c1f29a93132edec9df62e"
+          },
+          {
+            "band": 1,
+            "id": "pr-554-5034056b26df-f8073d86bccf",
+            "points": "43",
+            "reason_excerpt": "Useful but replaceable sumcheck infrastructure. The verified proof-body use is concretely explained by sendAt, round_send and coefficient-encoding lemmas supporting the attacker's round messages, together with exact sumcheck machinery supporting the factors (q-2)^k and (q-3)^11. This is meaningful mathematical reuse rather than an import or citation alone, but the evidence supports infrastructure credit, not discovery credit for known sumcheck mathematics or for the downstream zero-weight classification.",
+            "reason_hash": "d1923a7fd10f54bf6e27ffd1393ae6d2dac04194e3b586a47701fbf5cdbb816a"
+          }
+        ],
+        "reason": "The dependencies serve distinct mathematical roles: layer-specific semantics and sumcheck-stage infrastructure. The evidence supports neither circular attribution nor an artificial split of the same contribution, and no duplicated award is made for the restated attacker machinery. Three bands allocate 129 points from the existing 130-point reserve; the remaining 1 point returns to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-500-edb99b5c3081-eb075a842ee0",
         "pr-554-5034056b26df-f8073d86bccf"
       ],
       "report": "reports/pr-1087-5c5a7f4e4868-7f70525c4ddc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:51:27.134Z",
+      "updatedAt": "2026-12-13T04:51:31.625Z",
       "commentId": 7665630214,
       "needsResume": true
     },
