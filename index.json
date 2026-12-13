@@ -20,14 +20,38 @@
       "impactReserve": "240",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1079-86dfc5deb241-f5c5121d6bee",
+        "status": "provisional",
+        "budget": 240,
+        "band_points": 80,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-371-022aa377cedf-b5a3f1395f3c",
+            "points": "80",
+            "reason_excerpt": "Substantive verifier infrastructure: Frontier.direct applies the deferred-to-direct verification theorem to the same child proof and public input, using the holding fresh claim and canonical IV. Frontier.restore uses this implication to establish direct deployed verification at backed child edges, connecting the recursive relation to the check whose replay probability is bounded. This is useful semantic reuse, not merely an import, but the evidence supports a replaceable verifier-equivalence bridge rather than a new recursive reduction or unusually strong impact.",
+            "reason_hash": "a7c7d644ffd629ead05d6e9f2412d712fb0c962a78227b3c54fad6d72f1086ff"
+          },
+          {
+            "band": 1,
+            "id": "pr-523-7c03c9738852-d6f7d7439274",
+            "points": "80",
+            "reason_excerpt": "Substantive digest-binding infrastructure: Frontier.decode applies the StatementDigestBinds projection to the decoded and deployed statement-digest equality. It obtains the exact IV and statement needed to establish NodeRelation, or a collision among the specified candidate pairs. This preserves the downstream theorem's restricted collision explanation without assuming hash injectivity. The demonstrated use is meaningful, but remains a standard binding bridge; the bounded evidence does not establish impact beyond useful, replaceable infrastructure.",
+            "reason_hash": "4c9484b4a83776b59ca629be958214eed6d1603194903e679384a4b86541376a"
+          }
+        ],
+        "reason": "Award two bands total, paying 160 points from the downstream result's existing 240-point reserve. The dependencies perform distinct mathematical jobs: restoring direct child verification and identifying decoded statements up to explicit collision candidates. Neither receives discovery credit for the downstream conditional-replay reduction. The supplied evidence does not establish artificial splitting, circular attribution, or duplicated credit, and does not justify a higher band for either dependency. The remaining 80 reserve points return to the downstream contributor; the 960-point upfront p"
+      },
       "dependencies": [
         "pr-371-022aa377cedf-b5a3f1395f3c",
         "pr-523-7c03c9738852-d6f7d7439274"
       ],
       "report": "reports/pr-1079-86dfc5deb241-f5c5121d6bee.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T03:29:34.450Z",
+      "updatedAt": "2026-12-13T03:29:38.828Z",
       "commentId": 7664457330,
       "needsResume": true
     },
