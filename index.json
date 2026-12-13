@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1171-b2a28c839900-8aa7a28a85df",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-558-146772733653-4c7bd5bdb57c",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream transport proof applies the earlier conditional byte-conformance theorem after establishing driver success. It also uses the earlier grind/search equations to prove retry progress and the grind correctness lemma to establish the intervening-read boundary law. This supplies the nonce-selection and byte-serialization bridge that the new control invariant alone cannot establish. Replacing it would require reconstructing substantial simulation mathematics, not merely substituting a standard lemma.",
+            "reason_hash": "3450afbf78c161cd212a5380db756d5ad51bcf9b2af220ae846e227acf6dccc9"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence supports a genuine extension: the earlier conditional simulation is reused to obtain unconditional conformance for the two actual programs through new control-safety and retry-progress proofs. This is not citation-only use, duplicate attribution, circular attribution, or merely artificial splitting. The demonstrated impact warrants band2, but does not establish the unusually strong impact required for band3."
+      },
       "dependencies": [
         "pr-558-146772733653-4c7bd5bdb57c"
       ],
       "report": "reports/pr-1171-b2a28c839900-8aa7a28a85df.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092451467",
-      "updatedAt": "2026-12-13T09:48:31.301Z",
+      "updatedAt": "2026-12-13T09:48:35.973Z",
       "commentId": 7669663296,
       "needsResume": true
     },
