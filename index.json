@@ -15,6 +15,23 @@
       "title": "NodeRelation exact structural calculus: fibers, padding boundary, weakening sharpness, child order",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "221825",
+        "total_awarded": "220470",
+        "total_impact_points": "7080",
+        "total_initial_points": "213390",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36870",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1482-12a7136b520c-29218210c1b1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49153513877",
-      "updatedAt": "2026-12-13T20:24:59.573Z",
+      "updatedAt": "2026-12-13T20:25:03.459Z",
       "commentId": 7678423939,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1241-fdda43c9d24a-b689e29045b6",
