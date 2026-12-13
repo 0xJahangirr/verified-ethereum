@@ -15,6 +15,23 @@
       "title": "Binary leanVM guest aggregation: ordered state boundaries, XMSS coverage and sharp first-fault mass",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "13965",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13986",
+        "problem": "verified-ethereum",
+        "returned_points": "2665",
+        "total_award_budgets": "211300",
+        "total_awarded": "209945",
+        "total_impact_points": "6832",
+        "total_initial_points": "203113",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35013",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1050-8da91b9bdb97-a9f9cf031001.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096971794",
-      "updatedAt": "2026-12-13T10:29:37.047Z",
+      "updatedAt": "2026-12-13T10:29:41.217Z",
       "commentId": 7670163747,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1108-aacd2522dfd3-4fe5ea0977f0",
