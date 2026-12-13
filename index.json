@@ -1,6 +1,79 @@
 {
   "entries": [
     {
+      "id": "pr-1174-59c98a5a971a-66ee710cf974",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1174,
+      "head": "59c98a5a971ab8acb3570b529d2dd69dcd6eb2a4",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Experimental leanVM Merkle completion produces the canonical root and verifier-accepted pruned openings",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "905",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "905",
+        "problem": "verified-ethereum",
+        "returned_points": "105",
+        "total_award_budgets": "213225",
+        "total_awarded": "211775",
+        "total_impact_points": "6832",
+        "total_initial_points": "204943",
+        "total_note_points": "11700",
+        "total_reserved_points": "1450",
+        "total_returned_points": "35303",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1174-59c98a5a971a-66ee710cf974",
+        "status": "settled",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "93",
+        "returned_points": "2",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1020-a7454b352e00-4b0b4250b1ae",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the cut-tree adapter: its upper/local buffer contracts and pruned-serialization equality connect the newly established physical-store invariants to canonical openingBytes. The bounded excerpt supports this specialized role, including sorted rows, unknown frontier siblings and parent deduplication. Replacing it would require reconstructing a significant implementation-to-wire bridge, not merely routine infrastructure.",
+            "reason_hash": "d6d30265fbc3d298f7cf25809702f19b91ee2e6eccfd185e30e3666e3df333ef"
+          },
+          {
+            "band": 1,
+            "id": "pr-516-420ae6cd6ed6-9c0b390b8815",
+            "points": "31",
+            "reason_excerpt": "The downstream proof applies the established openWith completeness interface after identifying the canonical root and opening bytes. The excerpt supports arbitrary in-range query order, padded rows and a preceding byte prefix; the downstream application supplies decoded rows, authentication paths and prefix preservation. This is useful, replaceable verifier-correctness infrastructure in this application, without discovery credit for general Merkle completeness.",
+            "reason_hash": "b8822100c50673f43598c22e50ac47f7b06fb777c0a688c9c5e7ababf41ca2be"
+          }
+        ],
+        "reason": "Three bands total allocate 93 points from the existing 95-point reserve; 2 points return to the downstream contributor, and the upfront payout remains unchanged. The stable-tree bridge also has verified mathematical use: its result establishes stable-opener byte agreement, and its parent/frontier facts support the development. However, that comparison is secondary to the physical-store-to-wire and wire-to-verifier bridges prioritized here; its shared frontier infrastructure is not credited again through a separate award. The evidence shows distinct reusable contracts rather than circular attri"
+      },
+      "dependencies": [
+        "pr-1020-a7454b352e00-4b0b4250b1ae",
+        "pr-545-e55a0011c60d-c2e0eb0f33e5",
+        "pr-516-420ae6cd6ed6-9c0b390b8815"
+      ],
+      "report": "reports/pr-1174-59c98a5a971a-66ee710cf974.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49105975344",
+      "updatedAt": "2026-12-13T11:52:31.818Z",
+      "commentId": 7670354831,
+      "needsResume": true
+    },
+    {
       "id": "pr-1114-42de160033b9-e3b331f12485",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -80,79 +153,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49105126191",
       "updatedAt": "2026-12-13T11:48:19.163Z",
       "commentId": 7671225141,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1174-59c98a5a971a-66ee710cf974",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1174,
-      "head": "59c98a5a971ab8acb3570b529d2dd69dcd6eb2a4",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Experimental leanVM Merkle completion produces the canonical root and verifier-accepted pruned openings",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "905",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "905",
-        "problem": "verified-ethereum",
-        "returned_points": "105",
-        "total_award_budgets": "213225",
-        "total_awarded": "211775",
-        "total_impact_points": "6832",
-        "total_initial_points": "204943",
-        "total_note_points": "11700",
-        "total_reserved_points": "1450",
-        "total_returned_points": "35303",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1174-59c98a5a971a-66ee710cf974",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-1020-a7454b352e00-4b0b4250b1ae",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse of the cut-tree adapter: its upper/local buffer contracts and pruned-serialization equality connect the newly established physical-store invariants to canonical openingBytes. The bounded excerpt supports this specialized role, including sorted rows, unknown frontier siblings and parent deduplication. Replacing it would require reconstructing a significant implementation-to-wire bridge, not merely routine infrastructure.",
-            "reason_hash": "d6d30265fbc3d298f7cf25809702f19b91ee2e6eccfd185e30e3666e3df333ef"
-          },
-          {
-            "band": 1,
-            "id": "pr-516-420ae6cd6ed6-9c0b390b8815",
-            "points": "31",
-            "reason_excerpt": "The downstream proof applies the established openWith completeness interface after identifying the canonical root and opening bytes. The excerpt supports arbitrary in-range query order, padded rows and a preceding byte prefix; the downstream application supplies decoded rows, authentication paths and prefix preservation. This is useful, replaceable verifier-correctness infrastructure in this application, without discovery credit for general Merkle completeness.",
-            "reason_hash": "b8822100c50673f43598c22e50ac47f7b06fb777c0a688c9c5e7ababf41ca2be"
-          }
-        ],
-        "reason": "Three bands total allocate 93 points from the existing 95-point reserve; 2 points return to the downstream contributor, and the upfront payout remains unchanged. The stable-tree bridge also has verified mathematical use: its result establishes stable-opener byte agreement, and its parent/frontier facts support the development. However, that comparison is secondary to the physical-store-to-wire and wire-to-verifier bridges prioritized here; its shared frontier infrastructure is not credited again through a separate award. The evidence shows distinct reusable contracts rather than circular attri"
-      },
-      "dependencies": [
-        "pr-1020-a7454b352e00-4b0b4250b1ae",
-        "pr-545-e55a0011c60d-c2e0eb0f33e5",
-        "pr-516-420ae6cd6ed6-9c0b390b8815"
-      ],
-      "report": "reports/pr-1174-59c98a5a971a-66ee710cf974.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49105126191",
-      "updatedAt": "2026-12-13T11:47:42.349Z",
-      "commentId": 7670354831,
       "needsResume": true
     },
     {
