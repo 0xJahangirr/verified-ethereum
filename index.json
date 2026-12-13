@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1171-b2a28c839900-8aa7a28a85df",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1171,
+      "head": "b2a28c839900a6b01d36878c4aca9fd93edf2821",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Unconditional Rust prover transcript conformance for both leanVM verifyExecution programs: totality, retry progress and sharp grind boundaries",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-558-146772733653-4c7bd5bdb57c"
+      ],
+      "report": "reports/pr-1171-b2a28c839900-8aa7a28a85df.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092451467",
+      "updatedAt": "2026-12-13T09:42:44.267Z",
+      "commentId": 7669663296,
+      "needsResume": true
+    },
+    {
       "id": "pr-1107-d3dd8d99cd7f-da6caf86d13c",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -42,31 +67,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092145692",
       "updatedAt": "2026-12-13T09:41:34.034Z",
       "commentId": 7669554013,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1171-b2a28c839900-8aa7a28a85df",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1171,
-      "head": "b2a28c839900a6b01d36878c4aca9fd93edf2821",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Unconditional Rust prover transcript conformance for both leanVM verifyExecution programs: totality, retry progress and sharp grind boundaries",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-558-146772733653-4c7bd5bdb57c"
-      ],
-      "report": "reports/pr-1171-b2a28c839900-8aa7a28a85df.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092145692",
-      "updatedAt": "2026-12-13T09:37:33.191Z",
-      "commentId": 7669663296,
       "needsResume": true
     },
     {
