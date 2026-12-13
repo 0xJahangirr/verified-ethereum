@@ -15,13 +15,30 @@
       "title": "Re-audit: EIP-8504 account forward compatibility at EIP-8141 master (2026-12-13)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "222375",
+        "total_awarded": "221020",
+        "total_impact_points": "7110",
+        "total_initial_points": "213910",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36950",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1206-8f0212cc2d97-ec5e7357420c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T22:23:55.017Z",
+      "updatedAt": "2026-12-13T22:24:00.254Z",
       "commentId": 7671920586,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1207-df19abdcc4a0-58869fb1972b",
