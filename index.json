@@ -15,6 +15,23 @@
       "title": "leanVM's completenessBound Q is below 1 exactly for Q <= 2^254 - 0x7ffffffffffffffff8000000003ffffffffffffffff8001, and 2^-268 + 2^-344 at Q = 0",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "735",
+        "initial_points": "10235",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10970",
+        "problem": "verified-ethereum",
+        "returned_points": "1635",
+        "total_award_budgets": "208275",
+        "total_awarded": "206920",
+        "total_impact_points": "6710",
+        "total_initial_points": "200210",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34530",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-827-0378e050bf41-4c2a8fbdbaf8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49083917717",
-      "updatedAt": "2026-12-13T07:56:57.176Z",
+      "updatedAt": "2026-12-13T07:57:01.180Z",
       "commentId": 7668237517,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1142-cb8ecb98cada-a12c38703dd4",
