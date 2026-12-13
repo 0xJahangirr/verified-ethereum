@@ -15,6 +15,23 @@
       "title": "leanVM AggregateProof envelope at the pinned commit: decode refuses exactly below (bytecode_vars+1)*16 bytes and every accepted aggregate has one byte form",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "450",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "202300",
+        "total_awarded": "200945",
+        "total_impact_points": "6218",
+        "total_initial_points": "194727",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33827",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1084-e5dee4ab483a-f08b1b922f42.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:07:37.998Z",
+      "updatedAt": "2026-12-13T04:07:42.021Z",
       "commentId": 7664732168,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1085-a2bc7fb9bd05-7aa4c2c403c4",
