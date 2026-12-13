@@ -15,6 +15,23 @@
       "title": "leanVM multilinearEval call sites are exact-size: the size-defect regimes are unreachable in accepting runs",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1446",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1446",
+        "problem": "verified-ethereum",
+        "returned_points": "126",
+        "total_award_budgets": "207200",
+        "total_awarded": "205845",
+        "total_impact_points": "6665",
+        "total_initial_points": "199180",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34360",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1098-db5e6bf5245d-267fa881d040.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49075766459",
-      "updatedAt": "2026-12-13T06:31:04.707Z",
+      "updatedAt": "2026-12-13T06:31:08.535Z",
       "commentId": 7666856300,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1080-e09355eac97a-b3ed3d677baf",
