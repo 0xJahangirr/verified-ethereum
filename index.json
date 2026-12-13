@@ -1,6 +1,32 @@
 {
   "entries": [
     {
+      "id": "pr-1001-58da5222b6e1-d303222fc093",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1001,
+      "head": "58da5222b6e1112ad5c4ccfb0ec82968b5c23570",
+      "wallet": "0x64D69d3F31eEd3422dC775420419a0748D39AbBf",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact census of transcript-indistinguishable duplex operation lists: every normal form has exactly 2^sites preimages under normalize",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-9-55013d91db6f-5bc3cc45fb1c",
+        "pr-41-896e6e3da973-ebc8027681c4"
+      ],
+      "report": "reports/pr-1001-58da5222b6e1-d303222fc093.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
+      "updatedAt": "2026-12-13T03:02:03.462Z",
+      "commentId": 7664304548,
+      "needsResume": true
+    },
+    {
       "id": "pr-1073-dcd818c8215b-2b2e5412d751",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -44,32 +70,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
       "updatedAt": "2026-12-13T02:57:58.082Z",
       "commentId": 7663601277,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1001-58da5222b6e1-d303222fc093",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1001,
-      "head": "58da5222b6e1112ad5c4ccfb0ec82968b5c23570",
-      "wallet": "0x64D69d3F31eEd3422dC775420419a0748D39AbBf",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact census of transcript-indistinguishable duplex operation lists: every normal form has exactly 2^sites preimages under normalize",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-9-55013d91db6f-5bc3cc45fb1c",
-        "pr-41-896e6e3da973-ebc8027681c4"
-      ],
-      "report": "reports/pr-1001-58da5222b6e1-d303222fc093.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:55:09.869Z",
-      "commentId": 7664304548,
       "needsResume": true
     },
     {
