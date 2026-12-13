@@ -15,13 +15,30 @@
       "title": "Prove experimental GKR identity-run partition and parent interval exactness",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "13839",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14111",
+        "problem": "verified-ethereum",
+        "returned_points": "2699",
+        "total_award_budgets": "220400",
+        "total_awarded": "219045",
+        "total_impact_points": "7080",
+        "total_initial_points": "211965",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36585",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1193-34d6f94af798-78b516415f58.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49145439297",
-      "updatedAt": "2026-12-13T18:22:41.864Z",
+      "updatedAt": "2026-12-13T18:22:47.435Z",
       "commentId": 7671374864,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1192-7083e8f66201-a79cfdb195c5",
