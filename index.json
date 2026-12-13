@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's WHIR terminal weight is multilinear: hypothesis hW of #543 and #594 holds for the pinned glued weights and the verifyExecution stack basis",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1032-32e54a16a7ad-d75c2a0b90b6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49071931338",
-      "updatedAt": "2026-12-13T05:33:13.493Z",
+      "updatedAt": "2026-12-13T05:33:17.714Z",
       "commentId": 7666342750,
       "needsResume": true
     },
