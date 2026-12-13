@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "WHIR terminal queries with delayed message choice: two-sided incidence bounds",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "4033",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1017-2c10ddc519de-902797ca3b8a",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1017-2c10ddc519de-902797ca3b8a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49046642057",
-      "updatedAt": "2026-12-13T01:07:58.999Z",
+      "updatedAt": "2026-12-13T01:08:05.139Z",
       "commentId": 7661495381,
       "needsResume": true
     },
