@@ -15,13 +15,30 @@
       "title": "leanVM commitment shape and role are not Fiat-Shamir bound: commit equals read-read in the sponge",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "225",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "225",
+        "problem": "verified-ethereum",
+        "returned_points": "45",
+        "total_award_budgets": "221825",
+        "total_awarded": "220470",
+        "total_impact_points": "7080",
+        "total_initial_points": "213390",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36870",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1162-b9e80fd1ef3f-e2158a32e45f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49157578983",
-      "updatedAt": "2026-12-13T20:35:22.276Z",
+      "updatedAt": "2026-12-13T20:35:27.210Z",
       "commentId": 7676725320,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1260-f4b2a313b1b0-ea5343f6fe93",
