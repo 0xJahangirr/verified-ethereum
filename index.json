@@ -15,6 +15,23 @@
       "title": "leanVM glueTablesA/tensorA: exact truncation, collapse and tensor fiber",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1500",
+        "problem": "verified-ethereum",
+        "returned_points": "240",
+        "total_award_budgets": "199375",
+        "total_awarded": "198115",
+        "total_impact_points": "5965",
+        "total_initial_points": "192150",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33590",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1002-82838e3a3372-ab6b6e9873df.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49047764273",
-      "updatedAt": "2026-12-13T01:42:08.166Z",
+      "updatedAt": "2026-12-13T01:42:12.225Z",
       "commentId": 7662559140,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-999-a0edb27c6fbf-08a8136442d1",
