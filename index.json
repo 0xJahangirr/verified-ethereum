@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "From raw Acc8 registers to the leanVM WHIR dot product: portable, NEON, AVX2 and AVX-512 refinement",
       "status": "credited",
-      "points": "720",
+      "points": "840",
       "walletTotalPoints": {
         "impact_points": "30",
         "initial_points": "5306",
@@ -35,15 +35,15 @@
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "120",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1154-381cabd2188e-d95c2e4f352b",
-        "status": "provisional",
+        "status": "settled",
         "budget": 180,
         "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "60",
+        "returned_points": "120",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1154-381cabd2188e-d95c2e4f352b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49084515509",
-      "updatedAt": "2026-12-13T08:22:48.254Z",
+      "updatedAt": "2026-12-13T08:22:53.686Z",
       "commentId": 7668268647,
       "needsResume": true
     },
