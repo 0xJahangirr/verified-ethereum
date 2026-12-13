@@ -19,8 +19,9 @@
       "dependencies": [],
       "report": "reports/pr-1320-28cb0a7b5eee-703ed4a46291.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49145838195",
-      "updatedAt": "2026-12-13T19:01:03.438Z",
+      "updatedAt": "2026-12-13T19:01:12.136Z",
       "commentId": 7675788203,
+      "creditDueAt": 1797188503635,
       "needsResume": true
     },
     {
