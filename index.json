@@ -15,6 +15,23 @@
       "title": "When a leanVM binary guest batch binds every signed block root: exact capacity, loss and height rigidity",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "15865",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15886",
+        "problem": "verified-ethereum",
+        "returned_points": "3045",
+        "total_award_budgets": "215775",
+        "total_awarded": "214420",
+        "total_impact_points": "6925",
+        "total_initial_points": "207495",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35815",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1000-e16cac113f27-4fd5e4c54797.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:59:28.034Z",
+      "updatedAt": "2026-12-13T13:59:36.634Z",
       "commentId": 7673253931,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1125-e14776d60383-db2a5cd53a79",
