@@ -20,13 +20,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1094-81147150b5f1-ef1159f95c63",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1019-e84245eda244-31089d8b8957",
+            "points": "120",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream proof uses this artifact's openBasis and lift models to define the projected terms, lift_at to identify their entries, and conj2 to turn the paired projections into the imported basisTableA inner product. Replacing it would require re-establishing the implementation-specific starting-weight correspondence, not merely substituting a standard lemma. The earlier weight-construction result and the later projection-correctness result address distinct mathematical obligations; the evidence does not indicate artificial splitting, circula",
+            "reason_hash": "0b7230889bfea879bff7f0c3796fce27af01dd8b9c46359f5eaee76a97798fbe"
+          }
+        ],
+        "reason": "Award two bands, totaling 120 points, from the downstream result's existing 180-point reserve. Return the remaining 60 points to the downstream contributor; leave the 720-point upfront payout unchanged. The award rests on concrete theorem-level reuse, not citations, imports, identity, or discovery credit for known mathematics. No additional reserve spending or recursive propagation is warranted."
+      },
       "dependencies": [
         "pr-1019-e84245eda244-31089d8b8957"
       ],
       "report": "reports/pr-1094-81147150b5f1-ef1159f95c63.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:58:56.893Z",
+      "updatedAt": "2026-12-13T04:59:01.201Z",
       "commentId": 7665532408,
       "needsResume": true
     },
