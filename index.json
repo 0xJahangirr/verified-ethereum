@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-573-c17d7d118648-a24db5bf6a22",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of a layout-specific invariant, not merely an import or citation. The eligible excerpt establishes that every placed column's index is aligned to its power-of-two length and its interval ends inside the stack cube. The downstream proof uses these facts to identify raw Rust placement indices with blockOff offsets, including q_keccak, and to establish variableCount <= stackLog. This supplies essential offset and size premises for the claim-list correspondence. Replacing it would require re-establishing those invariants for the pinned layout, beyond routine arithmetic infrastruc",
+            "reason_hash": "0d9d4c381084923f180d7c2b238936c53218103cef8a3244bb5b8c63697d752d"
+          }
+        ],
+        "reason": "Award two bands for demonstrated substantive reuse. The evidence supports a distinct earlier layout result feeding the later caller-conformance proof, without demonstrated circular attribution, artificial splitting, or duplicate allocation. It does not establish unusually strong impact warranting band3. The allocation transfers 62 points from the existing 95-point reserve; the remaining 33 returns to the downstream contributor. The 380-point upfront payout and fixed 475-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-573-c17d7d118648-a24db5bf6a22"
       ],
       "report": "reports/pr-1128-761d8c6ccb68-3bd1e42f7ede.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:28:53.198Z",
+      "updatedAt": "2026-12-13T14:28:57.053Z",
       "commentId": 7668127755,
       "needsResume": true
     },
