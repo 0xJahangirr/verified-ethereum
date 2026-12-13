@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-1036-0e47fb793af4-5dbbe8cc564d",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1036,
+      "head": "0e47fb793af4786eef97d820c9031b1f28211cf7",
+      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust WHIR prover open (level loop, OOD, query sampling, weight update, tail sumcheck) equals the imported levelsA for every ladder configuration",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-563-42a69c80573c-e7301f53a6bc",
+        "pr-618-47d378de76bc-e1a978baa65a",
+        "pr-841-3a1214fceade-3b336302f362",
+        "pr-976-0e3ff07abfe9-43e3a9274f80"
+      ],
+      "report": "reports/pr-1036-0e47fb793af4-5dbbe8cc564d.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
+      "updatedAt": "2026-12-13T02:42:05.256Z",
+      "commentId": 7664166590,
+      "needsResume": true
+    },
+    {
       "id": "pr-1058-2a0727b86fea-3d0855463a21",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -39,34 +67,6 @@
       "updatedAt": "2026-12-13T02:41:55.563Z",
       "commentId": 7663953308,
       "needsResume": false
-    },
-    {
-      "id": "pr-1036-0e47fb793af4-5dbbe8cc564d",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1036,
-      "head": "0e47fb793af4786eef97d820c9031b1f28211cf7",
-      "wallet": "0xa61c1b753b6Fd9542790f8991fF8f8a93d56173b",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust WHIR prover open (level loop, OOD, query sampling, weight update, tail sumcheck) equals the imported levelsA for every ladder configuration",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-563-42a69c80573c-e7301f53a6bc",
-        "pr-618-47d378de76bc-e1a978baa65a",
-        "pr-841-3a1214fceade-3b336302f362",
-        "pr-976-0e3ff07abfe9-43e3a9274f80"
-      ],
-      "report": "reports/pr-1036-0e47fb793af4-5dbbe8cc564d.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:37:40.440Z",
-      "commentId": 7664166590,
-      "needsResume": true
     },
     {
       "id": "pr-1037-755e99dfabff-da7101a94df4",
