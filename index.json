@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Experimental leanVM Merkle completion produces the canonical root and verifier-accepted pruned openings",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-1174-59c98a5a971a-66ee710cf974.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49103257546",
-      "updatedAt": "2026-12-13T11:25:20.715Z",
+      "updatedAt": "2026-12-13T11:25:24.480Z",
       "commentId": 7670354831,
       "needsResume": true
     },
