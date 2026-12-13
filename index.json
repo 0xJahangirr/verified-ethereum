@@ -15,13 +15,30 @@
       "title": "leanVM digestDigits is the exact base-4 expansion of a 128-bit digest: bijection with 64-digit words, digit sum mod 3 (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "211075",
+        "total_awarded": "209720",
+        "total_impact_points": "6832",
+        "total_initial_points": "202888",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34968",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1144-414857c65883-c98d069da9a8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096971794",
-      "updatedAt": "2026-12-13T10:19:56.188Z",
+      "updatedAt": "2026-12-13T10:20:01.219Z",
       "commentId": 7669857436,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1189-12c0d7934ecc-ebe8d6c896b9",
