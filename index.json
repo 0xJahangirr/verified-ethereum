@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-1135-3c447224cdf4-f06fa900ca0e",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1135,
+      "head": "3c447224cdf46f0498960dde182656f529118f1e",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Every log-only audit of recursive leanVM extraction: one live discrepancy and a tail bound for all tickets",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1079-86dfc5deb241-f5c5121d6bee",
+        "pr-509-2c29dfd80424-264e3524e2d9",
+        "pr-548-bc7b6acb7173-1360cc9e1b81"
+      ],
+      "report": "reports/pr-1135-3c447224cdf4-f06fa900ca0e.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49079260662",
+      "updatedAt": "2026-12-13T07:14:59.978Z",
+      "commentId": 7667544534,
+      "needsResume": true
+    },
+    {
       "id": "pr-1123-a0d5ecfdb39f-845306839fa4",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -116,33 +143,6 @@
       "updatedAt": "2026-12-13T07:10:41.179Z",
       "commentId": 7666355343,
       "needsResume": false
-    },
-    {
-      "id": "pr-1135-3c447224cdf4-f06fa900ca0e",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1135,
-      "head": "3c447224cdf46f0498960dde182656f529118f1e",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Every log-only audit of recursive leanVM extraction: one live discrepancy and a tail bound for all tickets",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1079-86dfc5deb241-f5c5121d6bee",
-        "pr-509-2c29dfd80424-264e3524e2d9",
-        "pr-548-bc7b6acb7173-1360cc9e1b81"
-      ],
-      "report": "reports/pr-1135-3c447224cdf4-f06fa900ca0e.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49079260662",
-      "updatedAt": "2026-12-13T07:10:07.269Z",
-      "commentId": 7667544534,
-      "needsResume": true
     },
     {
       "id": "pr-1092-5984de8ae06d-ce196ac1c683",
