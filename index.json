@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1171-b2a28c839900-8aa7a28a85df",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1171,
+      "head": "b2a28c839900a6b01d36878c4aca9fd93edf2821",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Unconditional Rust prover transcript conformance for both leanVM verifyExecution programs: totality, retry progress and sharp grind boundaries",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "30",
+        "initial_points": "5806",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "5836",
+        "problem": "verified-ethereum",
+        "returned_points": "506",
+        "total_award_budgets": "210600",
+        "total_awarded": "209150",
+        "total_impact_points": "6770",
+        "total_initial_points": "202380",
+        "total_note_points": "11700",
+        "total_reserved_points": "1450",
+        "total_returned_points": "34840",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1171-b2a28c839900-8aa7a28a85df",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-558-146772733653-4c7bd5bdb57c",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream transport proof applies the earlier conditional byte-conformance theorem after establishing driver success. It also uses the earlier grind/search equations to prove retry progress and the grind correctness lemma to establish the intervening-read boundary law. This supplies the nonce-selection and byte-serialization bridge that the new control invariant alone cannot establish. Replacing it would require reconstructing substantial simulation mathematics, not merely substituting a standard lemma.",
+            "reason_hash": "3450afbf78c161cd212a5380db756d5ad51bcf9b2af220ae846e227acf6dccc9"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence supports a genuine extension: the earlier conditional simulation is reused to obtain unconditional conformance for the two actual programs through new control-safety and retry-progress proofs. This is not citation-only use, duplicate attribution, circular attribution, or merely artificial splitting. The demonstrated impact warrants band2, but does not establish the unusually strong impact required for band3."
+      },
+      "dependencies": [
+        "pr-558-146772733653-4c7bd5bdb57c"
+      ],
+      "report": "reports/pr-1171-b2a28c839900-8aa7a28a85df.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49095230491",
+      "updatedAt": "2026-12-13T09:57:31.860Z",
+      "commentId": 7669663296,
+      "needsResume": true
+    },
+    {
       "id": "pr-1060-4e01a58a2eee-d9cd1031d99f",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -101,70 +165,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092451467",
       "updatedAt": "2026-12-13T09:49:17.933Z",
       "commentId": 7666531186,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1171-b2a28c839900-8aa7a28a85df",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1171,
-      "head": "b2a28c839900a6b01d36878c4aca9fd93edf2821",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Unconditional Rust prover transcript conformance for both leanVM verifyExecution programs: totality, retry progress and sharp grind boundaries",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "30",
-        "initial_points": "5806",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "5836",
-        "problem": "verified-ethereum",
-        "returned_points": "506",
-        "total_award_budgets": "210600",
-        "total_awarded": "209150",
-        "total_impact_points": "6770",
-        "total_initial_points": "202380",
-        "total_note_points": "11700",
-        "total_reserved_points": "1450",
-        "total_returned_points": "34840",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1171-b2a28c839900-8aa7a28a85df",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-558-146772733653-4c7bd5bdb57c",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure: the downstream transport proof applies the earlier conditional byte-conformance theorem after establishing driver success. It also uses the earlier grind/search equations to prove retry progress and the grind correctness lemma to establish the intervening-read boundary law. This supplies the nonce-selection and byte-serialization bridge that the new control invariant alone cannot establish. Replacing it would require reconstructing substantial simulation mathematics, not merely substituting a standard lemma.",
-            "reason_hash": "3450afbf78c161cd212a5380db756d5ad51bcf9b2af220ae846e227acf6dccc9"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor without changing the upfront payout. The evidence supports a genuine extension: the earlier conditional simulation is reused to obtain unconditional conformance for the two actual programs through new control-safety and retry-progress proofs. This is not citation-only use, duplicate attribution, circular attribution, or merely artificial splitting. The demonstrated impact warrants band2, but does not establish the unusually strong impact required for band3."
-      },
-      "dependencies": [
-        "pr-558-146772733653-4c7bd5bdb57c"
-      ],
-      "report": "reports/pr-1171-b2a28c839900-8aa7a28a85df.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092451467",
-      "updatedAt": "2026-12-13T09:48:42.180Z",
-      "commentId": 7669663296,
       "needsResume": true
     },
     {
