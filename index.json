@@ -15,6 +15,23 @@
       "title": "What a leanVM guest root binds: recursive XMSS multiplicities, preimage separation and ordered coverage",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "14990",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15011",
+        "problem": "verified-ethereum",
+        "returned_points": "2870",
+        "total_award_budgets": "214225",
+        "total_awarded": "212870",
+        "total_impact_points": "6925",
+        "total_initial_points": "205945",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35505",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-996-0554221ed47b-3c799a019c6e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:08:43.902Z",
+      "updatedAt": "2026-12-13T13:08:47.749Z",
       "commentId": 7671971629,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1111-4fd2de8b5150-d50a893398f4",
