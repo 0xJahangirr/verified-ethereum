@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1174-59c98a5a971a-66ee710cf974",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1174,
+      "head": "59c98a5a971ab8acb3570b529d2dd69dcd6eb2a4",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Experimental leanVM Merkle completion produces the canonical root and verifier-accepted pruned openings",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1174-59c98a5a971a-66ee710cf974.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49103257546",
+      "updatedAt": "2026-12-13T11:24:04.910Z",
+      "commentId": 7670354831,
+      "needsResume": true
+    },
+    {
       "id": "pr-905-cb50ad514944-aa57568ff6af",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -93,27 +116,6 @@
       "updatedAt": "2026-12-13T11:23:07.139Z",
       "commentId": 7669437605,
       "needsResume": false
-    },
-    {
-      "id": "pr-1174-59c98a5a971a-66ee710cf974",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1174,
-      "head": "59c98a5a971ab8acb3570b529d2dd69dcd6eb2a4",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "title": "Submission PR #1174",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1174-59c98a5a971a-66ee710cf974.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49101861031",
-      "updatedAt": "2026-12-13T11:11:42.500Z",
-      "commentId": 7670354831,
-      "needsResume": true
     },
     {
       "id": "pr-1190-47ca957d6639-141d8902a843",
