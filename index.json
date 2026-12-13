@@ -15,6 +15,23 @@
       "title": "From leanVM verifyWith acceptance to the exact XOR and MUL zero-padding cancellation boundary",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "14515",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14536",
+        "problem": "verified-ethereum",
+        "returned_points": "2775",
+        "total_award_budgets": "213450",
+        "total_awarded": "212095",
+        "total_impact_points": "6925",
+        "total_initial_points": "205170",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35350",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-904-ae2d9273299a-a459fa8cb9e7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49108781042",
-      "updatedAt": "2026-12-13T12:36:19.018Z",
+      "updatedAt": "2026-12-13T12:36:23.285Z",
       "commentId": 7671225141,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1195-e6f293957d20-757186baa061",
