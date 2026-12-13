@@ -15,6 +15,23 @@
       "title": "leanVM absorbNonce grind step exact: full queue permutes first, nonce block lanes 4n..4n+4 tag 4, PoW lane 2, next squeeze lanes 0-1 no permutation (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "220550",
+        "total_awarded": "219195",
+        "total_impact_points": "7080",
+        "total_initial_points": "212115",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36615",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1261-f14b5ad555fd-b502cd9a8a07.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49145683144",
-      "updatedAt": "2026-12-13T18:39:31.275Z",
+      "updatedAt": "2026-12-13T18:39:35.718Z",
       "commentId": 7674291226,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1005-2ae13ee669a3-65fa7ae2b6da",
