@@ -15,6 +15,23 @@
       "title": "leanVM WHIR fold round binding dichotomy: alpha 0/-1 and beta 0 erase exactly which claim inputs (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1700",
+        "problem": "verified-ethereum",
+        "returned_points": "280",
+        "total_award_budgets": "216725",
+        "total_awarded": "215370",
+        "total_impact_points": "7018",
+        "total_initial_points": "208352",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35912",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1127-cf78abb4cb39-ea1cccf22b21.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:13:56.110Z",
+      "updatedAt": "2026-12-13T14:14:00.014Z",
       "commentId": 7673322197,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1124-b984b1fa7d14-ea9cc18e0a4b",
