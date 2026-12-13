@@ -15,6 +15,23 @@
       "title": "leanVM bus GKR walk schedule is exact: steps sum to depth, last flag once at the end, 6 child scalars per level",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1600",
+        "problem": "verified-ethereum",
+        "returned_points": "260",
+        "total_award_budgets": "202625",
+        "total_awarded": "201270",
+        "total_impact_points": "6218",
+        "total_initial_points": "195052",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33892",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1082-4c9b2434d80a-aa380c811081.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:30:18.092Z",
+      "updatedAt": "2026-12-13T04:30:22.100Z",
       "commentId": 7665496308,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-778-41e8d34eda3e-f3fb3961332c",
