@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust stack opening: Terms::project computes the projections onto the weight's terms, and paired with A gives the imported basisTableA inner product",
       "status": "credited",
-      "points": "720",
+      "points": "780",
       "walletTotalPoints": {
         "impact_points": "1257",
         "initial_points": "17370",
@@ -35,15 +35,15 @@
       "awardBudget": "900",
       "initialPaid": "720",
       "impactReserve": "180",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "60",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1094-81147150b5f1-ef1159f95c63",
-        "status": "provisional",
+        "status": "settled",
         "budget": 180,
         "band_points": 60,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "120",
+        "returned_points": "60",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1094-81147150b5f1-ef1159f95c63.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T05:05:52.504Z",
+      "updatedAt": "2026-12-13T05:05:58.279Z",
       "commentId": 7665532408,
       "needsResume": true
     },
