@@ -15,6 +15,23 @@
       "title": "Prove parallel witness hint numbering preserves streams and pop counts",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "13839",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14111",
+        "problem": "verified-ethereum",
+        "returned_points": "2699",
+        "total_award_budgets": "220400",
+        "total_awarded": "219045",
+        "total_impact_points": "7080",
+        "total_initial_points": "211965",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36585",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1192-7083e8f66201-a79cfdb195c5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49139032496",
-      "updatedAt": "2026-12-13T18:03:34.606Z",
+      "updatedAt": "2026-12-13T18:03:39.096Z",
       "commentId": 7671260779,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1184-e3b3796b810f-4b5bde98162f",
