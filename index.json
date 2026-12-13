@@ -15,6 +15,23 @@
       "title": "Prove experimental WHIR projection tasks produce dense per-lane and slot sums",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "12439",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "12711",
+        "problem": "verified-ethereum",
+        "returned_points": "2419",
+        "total_award_budgets": "214525",
+        "total_awarded": "213170",
+        "total_impact_points": "6925",
+        "total_initial_points": "206245",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35565",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1117-baa39dc62fe3-a8d48f4ee4ff.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:26:14.860Z",
+      "updatedAt": "2026-12-13T13:26:19.169Z",
       "commentId": 7667882295,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-998-a6a7d3b732ad-3fc48116bd71",
