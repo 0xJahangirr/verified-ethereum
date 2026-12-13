@@ -15,13 +15,30 @@
       "title": "Exact subfield-degree census of pinned leanVM MULFIELD GF(2^128): 2^d Frobenius fixed points at every divisor degree (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "217975",
+        "total_awarded": "216620",
+        "total_impact_points": "7080",
+        "total_initial_points": "209540",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36100",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1145-0ab7967207fa-28be3c771825.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49124523745",
-      "updatedAt": "2026-12-13T15:47:34.351Z",
+      "updatedAt": "2026-12-13T15:47:39.509Z",
       "commentId": 7671064587,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1141-3fae0ba3ec68-f71dc98ae6f1",
