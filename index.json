@@ -15,6 +15,23 @@
       "title": "Hoisting Fiat-Shamir sampling across a fixed batch of leanVM openings",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "131",
+        "initial_points": "7600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7731",
+        "problem": "verified-ethereum",
+        "returned_points": "1900",
+        "total_award_budgets": "207800",
+        "total_awarded": "206400",
+        "total_impact_points": "6665",
+        "total_initial_points": "199735",
+        "total_note_points": "11700",
+        "total_reserved_points": "1400",
+        "total_returned_points": "34435",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1123-a0d5ecfdb39f-845306839fa4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49079311628",
-      "updatedAt": "2026-12-13T07:22:35.959Z",
+      "updatedAt": "2026-12-13T07:22:40.187Z",
       "commentId": 7667654711,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1135-3c447224cdf4-f06fa900ca0e",
