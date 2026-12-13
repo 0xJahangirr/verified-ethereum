@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1148-5d652c8d3795-6b1d0699c75a",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1148,
+      "head": "5d652c8d3795232f35cbde235a33e03586b7d4ec",
+      "wallet": "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM honest WHIR non-final level composed: fold rounds and OOD/query gluing exact reduction beside whirLevels (formal)",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2101",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2101",
+        "problem": "verified-ethereum",
+        "returned_points": "221",
+        "total_award_budgets": "222375",
+        "total_awarded": "220975",
+        "total_impact_points": "7080",
+        "total_initial_points": "213895",
+        "total_note_points": "11700",
+        "total_reserved_points": "1400",
+        "total_returned_points": "36935",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1148-5d652c8d3795-6b1d0699c75a",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-527-1dae0099cdf4-ccc28460dbb2",
+            "points": "30",
+            "reason_excerpt": "The verified proof substantively reuses the fold-round continuation equality to supply the composed level's joint fold script and post-fold claim, and the foldRow lane law to identify query-check and batched values. These are mathematical components of the new non-final-level reduction, not merely citations or imports. Replacing them would require re-establishing the fold-round and lane-evaluation arguments. This supports substantive reuse beyond routine infrastructure, but the bounded evidence does not demonstrate unusually strong impact warranting band3.",
+            "reason_hash": "a88a777f0ada50a12c56fc5eb2968d676824abc6d604cfb02d4c10972b4b0915"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point attribution reserve. The downstream result adds commitment, OOD and query composition beyond the earlier fold-round result; the evidence supports meaningful modular reuse rather than artificial splitting, circular attribution or duplicate credit. No discovery credit is assigned to established WHIR mathematics. Return the remaining 15 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
+      "dependencies": [
+        "pr-527-1dae0099cdf4-ccc28460dbb2"
+      ],
+      "report": "reports/pr-1148-5d652c8d3795-6b1d0699c75a.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
+      "updatedAt": "2026-12-13T21:42:36.894Z",
+      "commentId": 7680080430,
+      "needsResume": true
+    },
+    {
       "id": "pr-1202-b4bb442fb68d-9bfbc7ead4d5",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -62,70 +126,6 @@
       "updatedAt": "2026-12-13T21:39:17.757Z",
       "commentId": 7671946512,
       "needsResume": false
-    },
-    {
-      "id": "pr-1148-5d652c8d3795-6b1d0699c75a",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1148,
-      "head": "5d652c8d3795232f35cbde235a33e03586b7d4ec",
-      "wallet": "0x7b1EB8533B6a8a2FaE101a782C13984BD9cE4d75",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM honest WHIR non-final level composed: fold rounds and OOD/query gluing exact reduction beside whirLevels (formal)",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2101",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "2101",
-        "problem": "verified-ethereum",
-        "returned_points": "221",
-        "total_award_budgets": "222375",
-        "total_awarded": "220975",
-        "total_impact_points": "7080",
-        "total_initial_points": "213895",
-        "total_note_points": "11700",
-        "total_reserved_points": "1400",
-        "total_returned_points": "36935",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1148-5d652c8d3795-6b1d0699c75a",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-527-1dae0099cdf4-ccc28460dbb2",
-            "points": "30",
-            "reason_excerpt": "The verified proof substantively reuses the fold-round continuation equality to supply the composed level's joint fold script and post-fold claim, and the foldRow lane law to identify query-check and batched values. These are mathematical components of the new non-final-level reduction, not merely citations or imports. Replacing them would require re-establishing the fold-round and lane-evaluation arguments. This supports substantive reuse beyond routine infrastructure, but the bounded evidence does not demonstrate unusually strong impact warranting band3.",
-            "reason_hash": "a88a777f0ada50a12c56fc5eb2968d676824abc6d604cfb02d4c10972b4b0915"
-          }
-        ],
-        "reason": "Award two bands, totaling 30 points from the existing 45-point attribution reserve. The downstream result adds commitment, OOD and query composition beyond the earlier fold-round result; the evidence supports meaningful modular reuse rather than artificial splitting, circular attribution or duplicate credit. No discovery credit is assigned to established WHIR mathematics. Return the remaining 15 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
-      },
-      "dependencies": [
-        "pr-527-1dae0099cdf4-ccc28460dbb2"
-      ],
-      "report": "reports/pr-1148-5d652c8d3795-6b1d0699c75a.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T21:37:33.311Z",
-      "commentId": 7680080430,
-      "needsResume": true
     },
     {
       "id": "pr-1199-8eba974bdea5-12522791f50c",
