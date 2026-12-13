@@ -15,13 +15,30 @@
       "title": "PeerDAS cell audits: exact batch acceptance and the minimum footprint of conflicting RS lines",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "16490",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16511",
+        "problem": "verified-ethereum",
+        "returned_points": "3170",
+        "total_award_budgets": "220400",
+        "total_awarded": "219045",
+        "total_impact_points": "7080",
+        "total_initial_points": "211965",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36585",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1005-2ae13ee669a3-65fa7ae2b6da.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49145442874",
-      "updatedAt": "2026-12-13T18:30:44.796Z",
+      "updatedAt": "2026-12-13T18:30:50.126Z",
       "commentId": 7677163610,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1193-34d6f94af798-78b516415f58",
