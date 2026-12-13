@@ -13,13 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A byte-optimal deletion code for the terminal leanVM WHIR opening given its folded message",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-388-b8448bb62675-93672c05f6ad",
+        "pr-461-58adbdbeb115-f1364ae9dc0e",
+        "pr-499-9e3cf9168316-07c9b88d3fe2",
+        "pr-516-420ae6cd6ed6-9c0b390b8815",
+        "pr-527-1dae0099cdf4-ccc28460dbb2"
+      ],
       "report": "reports/pr-1037-755e99dfabff-da7101a94df4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:17:33.434Z",
+      "updatedAt": "2026-12-13T02:17:37.938Z",
       "commentId": 7663567302,
       "needsResume": true
     },
