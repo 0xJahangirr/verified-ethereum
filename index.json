@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM Rust prover's opening claim list (finish_claims, slot_claim, pi_point, placements_of) is honestScript's, claim for claim at the same stack offsets",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1328",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1128-761d8c6ccb68-3bd1e42f7ede.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:36:27.979Z",
+      "updatedAt": "2026-12-13T14:36:34.192Z",
       "commentId": 7668127755,
       "needsResume": true
     },
