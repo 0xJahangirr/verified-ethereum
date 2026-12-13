@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM bus GKR walk + table phase composed exact error: keeps multiply despite prover adaptivity (formal)",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "180",
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-562-b0f5f447c800-72d597041bf5"
       ],
       "report": "reports/pr-1134-0dbc1a414216-c09f1cdbfc38.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T23:22:03.889Z",
+      "updatedAt": "2026-12-13T23:22:09.943Z",
       "commentId": 7681497300,
       "needsResume": true
     },
