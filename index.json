@@ -15,6 +15,23 @@
       "title": "leanVM WHIR claim lifecycle exact: stacked batch and glued destinations conserve terminal discrepancy, scaling rigidity iff",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2525",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2525",
+        "problem": "verified-ethereum",
+        "returned_points": "505",
+        "total_award_budgets": "218125",
+        "total_awarded": "216770",
+        "total_impact_points": "7080",
+        "total_initial_points": "209690",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36130",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1155-926a2cd364b3-04fb51642ccc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49124523745",
-      "updatedAt": "2026-12-13T16:37:38.430Z",
+      "updatedAt": "2026-12-13T16:37:42.561Z",
       "commentId": 7669397845,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1158-240b7672328d-a2aa66445ca1",
