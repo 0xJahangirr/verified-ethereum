@@ -15,13 +15,30 @@
       "title": "Exact PeerDAS committee custody failure counts and the least validator budget for 64-bit soundness",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "16015",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "16036",
+        "problem": "verified-ethereum",
+        "returned_points": "3075",
+        "total_award_budgets": "217975",
+        "total_awarded": "216620",
+        "total_impact_points": "7080",
+        "total_initial_points": "209540",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36100",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1029-933a049888d8-dc50449202e7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49124523745",
-      "updatedAt": "2026-12-13T16:13:06.689Z",
+      "updatedAt": "2026-12-13T16:13:11.726Z",
       "commentId": 7675349942,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1152-3887013e0eec-29398ed1390e",
