@@ -15,6 +15,23 @@
       "title": "Before the first WHIR fold: interleaved distance forces terminal query rejection, with an exact off-code optimum",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "30",
+        "initial_points": "6489",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6519",
+        "problem": "verified-ethereum",
+        "returned_points": "669",
+        "total_award_budgets": "211950",
+        "total_awarded": "210595",
+        "total_impact_points": "6832",
+        "total_initial_points": "203763",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35143",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1189-12c0d7934ecc-ebe8d6c896b9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49099319007",
-      "updatedAt": "2026-12-13T10:41:27.840Z",
+      "updatedAt": "2026-12-13T10:41:32.227Z",
       "commentId": 7670214145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1110-86f722b3fb5e-fb96124c9fde",
