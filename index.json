@@ -15,13 +15,30 @@
       "title": "leanVM guest: exact raw claim decoding but two fixed XMSS keys already preclude unconditional statement binding",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "13740",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13740",
+        "problem": "verified-ethereum",
+        "returned_points": "2620",
+        "total_award_budgets": "199000",
+        "total_awarded": "197740",
+        "total_impact_points": "5950",
+        "total_initial_points": "191790",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33530",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-994-bd6034f5f7b0-89c9f43cd1d5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49046610477",
-      "updatedAt": "2026-12-13T00:40:28.855Z",
+      "updatedAt": "2026-12-13T00:40:34.129Z",
       "commentId": 7660326192,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-997-4ab12f62e052-d95e761ccab4",
