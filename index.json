@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1148-5d652c8d3795-6b1d0699c75a",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-527-1dae0099cdf4-ccc28460dbb2",
+            "points": "30",
+            "reason_excerpt": "The verified proof substantively reuses the fold-round continuation equality to supply the composed level's joint fold script and post-fold claim, and the foldRow lane law to identify query-check and batched values. These are mathematical components of the new non-final-level reduction, not merely citations or imports. Replacing them would require re-establishing the fold-round and lane-evaluation arguments. This supports substantive reuse beyond routine infrastructure, but the bounded evidence does not demonstrate unusually strong impact warranting band3.",
+            "reason_hash": "a88a777f0ada50a12c56fc5eb2968d676824abc6d604cfb02d4c10972b4b0915"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point attribution reserve. The downstream result adds commitment, OOD and query composition beyond the earlier fold-round result; the evidence supports meaningful modular reuse rather than artificial splitting, circular attribution or duplicate credit. No discovery credit is assigned to established WHIR mathematics. Return the remaining 15 points to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-527-1dae0099cdf4-ccc28460dbb2"
       ],
       "report": "reports/pr-1148-5d652c8d3795-6b1d0699c75a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T21:37:23.881Z",
+      "updatedAt": "2026-12-13T21:37:28.382Z",
       "commentId": 7680080430,
       "needsResume": true
     },
