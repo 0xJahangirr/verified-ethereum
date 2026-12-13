@@ -15,13 +15,30 @@
       "title": "leanVM log2Strict decides power-of-two exponents exactly: some/none characterization, powers accepted, value bracket",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "221025",
+        "total_awarded": "219670",
+        "total_impact_points": "7080",
+        "total_initial_points": "212590",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36710",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1251-1a7aa48c6387-752d429eb23c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49150562255",
-      "updatedAt": "2026-12-13T19:58:23.471Z",
+      "updatedAt": "2026-12-13T19:58:28.836Z",
       "commentId": 7676072687,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1479-37ee5dcb21e8-0a1df65612e6",
