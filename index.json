@@ -15,6 +15,23 @@
       "title": "leanVM WHIR novelEval exact error 1-(1-1/2^64)^mu: distinct length-2^mu messages agree on at most (2^64)^mu-(2^64-1)^mu basis vectors, attained",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2375",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2375",
+        "problem": "verified-ethereum",
+        "returned_points": "475",
+        "total_award_budgets": "207200",
+        "total_awarded": "205845",
+        "total_impact_points": "6665",
+        "total_initial_points": "199180",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34360",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1080-e09355eac97a-b3ed3d677baf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49077457735",
-      "updatedAt": "2026-12-13T06:41:07.882Z",
+      "updatedAt": "2026-12-13T06:41:12.824Z",
       "commentId": 7666358045,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1025-6d0d0c7d1e56-4c4e399451ec",
