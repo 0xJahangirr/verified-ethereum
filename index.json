@@ -15,13 +15,30 @@
       "title": "Prove experimental Merkle absorption initializes all retained block tops with reusable scratch",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "12439",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "12711",
+        "problem": "verified-ethereum",
+        "returned_points": "2419",
+        "total_award_budgets": "215325",
+        "total_awarded": "213970",
+        "total_impact_points": "6925",
+        "total_initial_points": "207045",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35725",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1119-466b1bc6f0a3-b857e0772a6b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:37:16.375Z",
+      "updatedAt": "2026-12-13T13:37:21.552Z",
       "commentId": 7667867578,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1118-db78a5361e20-f1843a36d6b6",
