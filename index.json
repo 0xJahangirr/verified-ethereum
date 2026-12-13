@@ -15,13 +15,30 @@
       "title": "Exact accepting sets for equality flags and branch redirects under leanVM power weights",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "13740",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13761",
+        "problem": "verified-ethereum",
+        "returned_points": "2620",
+        "total_award_budgets": "210125",
+        "total_awarded": "208770",
+        "total_impact_points": "6770",
+        "total_initial_points": "202000",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34840",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1061-c55ce6231dee-a627df2a1b90.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49092018490",
-      "updatedAt": "2026-12-13T09:21:21.391Z",
+      "updatedAt": "2026-12-13T09:21:28.481Z",
       "commentId": 7669250582,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1106-0508ecedc413-c38420534270",
