@@ -15,13 +15,30 @@
       "title": "EIP-170/EIP-3860 contract code-size limits and creation metering: initcode word charge, exact charge caps, code-deposit dominance and CREATE/CREATE2 maxima",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "221025",
+        "total_awarded": "219670",
+        "total_impact_points": "7080",
+        "total_initial_points": "212590",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36710",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1479-37ee5dcb21e8-0a1df65612e6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49150562255",
-      "updatedAt": "2026-12-13T20:03:24.740Z",
+      "updatedAt": "2026-12-13T20:03:29.926Z",
       "commentId": 7678362215,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1196-55de01d75e1f-91b1ae605d8f",
