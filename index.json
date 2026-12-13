@@ -15,6 +15,23 @@
       "title": "When does a changed leanSPHINCS dependency list replay an accepted leanVM guest seed?",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "21",
+        "initial_points": "15640",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "15661",
+        "problem": "verified-ethereum",
+        "returned_points": "3000",
+        "total_award_budgets": "215325",
+        "total_awarded": "213970",
+        "total_impact_points": "6925",
+        "total_initial_points": "207045",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35725",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-998-a6a7d3b732ad-3fc48116bd71.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:38:00.614Z",
+      "updatedAt": "2026-12-13T13:38:05.021Z",
       "commentId": 7672782393,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1119-466b1bc6f0a3-b857e0772a6b",
