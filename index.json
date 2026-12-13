@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1134-0dbc1a414216-c09f1cdbfc38",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-562-b0f5f447c800-72d597041bf5",
+            "points": "30",
+            "reason_excerpt": "The verified proof substantively reuses the exact table-phase bound count + (q-4)(q-3)^n <= q^(1+n), applying it to the prover shifted by each walk transcript. Its attaining rows, totals and prover also supply the table component of the composed equality construction. These are specific mathematical inputs determining one exact survival factor, not merely imports or citations. Replacing them would require re-establishing the phase-specific sharp bound and attainment. This supports substantive reuse beyond routine infrastructure, but not unusually strong band3 impact: the downstream advance is ",
+            "reason_hash": "68d35d4fa542496984ce3b5cbc0bd75f4ab87e783457312a5d7a262a1fb5655d"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the downstream result's existing 45-point reserve. The remaining 15 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged. The evidence supports a distinct earlier phase result used in the later composition, rather than circular attribution or an artificial split. No duplicate or recursive award is made, and the remaining reserve is not spent merely because it exists."
+      },
       "dependencies": [
         "pr-562-b0f5f447c800-72d597041bf5"
       ],
       "report": "reports/pr-1134-0dbc1a414216-c09f1cdbfc38.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T23:23:29.610Z",
+      "updatedAt": "2026-12-13T23:23:35.438Z",
       "commentId": 7681497300,
       "needsResume": true
     },
