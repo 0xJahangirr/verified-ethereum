@@ -15,6 +15,23 @@
       "title": "leanVM Rust stack opening: the factored starting weight (initial_basis, Terms::lift, RingWeight) equals the imported basisTableA, closing #618's basis gap",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "1257",
+        "initial_points": "16270",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "17527",
+        "problem": "verified-ethereum",
+        "returned_points": "1710",
+        "total_award_budgets": "199850",
+        "total_awarded": "198590",
+        "total_impact_points": "5965",
+        "total_initial_points": "192625",
+        "total_note_points": "11700",
+        "total_reserved_points": "1260",
+        "total_returned_points": "33685",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1019-e84245eda244-31089d8b8957.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49049142629",
-      "updatedAt": "2026-12-13T02:10:37.028Z",
+      "updatedAt": "2026-12-13T02:10:41.631Z",
       "commentId": 7662859579,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1014-34991f684d18-539e02b6a77e",
