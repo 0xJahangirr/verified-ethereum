@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1144-414857c65883-c98d069da9a8",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1144,
+      "head": "414857c658831000f4905d2ac961e7a8de45d6ae",
+      "wallet": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM digestDigits is the exact base-4 expansion of a 128-bit digest: bijection with 64-digit words, digit sum mod 3 (formal)",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1144-414857c65883-c98d069da9a8.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096199462",
+      "updatedAt": "2026-12-13T10:10:38.858Z",
+      "commentId": 7669857436,
+      "needsResume": true
+    },
+    {
       "id": "pr-1109-4f314217d626-fcd6ba7f4ec9",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -44,27 +67,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096199462",
       "updatedAt": "2026-12-13T10:07:56.681Z",
       "commentId": 7669836004,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1144-414857c65883-c98d069da9a8",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1144,
-      "head": "414857c658831000f4905d2ac961e7a8de45d6ae",
-      "wallet": "0x94EeB58006f85c17aFEe48963A2f4766b0161bCD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "title": "Submission PR #1144",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1144-414857c65883-c98d069da9a8.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096140248",
-      "updatedAt": "2026-12-13T10:05:21.552Z",
-      "commentId": 7669857436,
       "needsResume": true
     },
     {
