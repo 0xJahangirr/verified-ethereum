@@ -15,6 +15,23 @@
       "title": "Prove WHIR query squeezing preserves order and exact transcript demand",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "13464",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13736",
+        "problem": "verified-ethereum",
+        "returned_points": "2624",
+        "total_award_budgets": "217975",
+        "total_awarded": "216620",
+        "total_impact_points": "7080",
+        "total_initial_points": "209540",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36100",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1211-8e7405c4bf90-efe1fac7d0b4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111837007",
-      "updatedAt": "2026-12-13T15:22:35.455Z",
+      "updatedAt": "2026-12-13T15:22:39.418Z",
       "commentId": 7672519056,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1072-e72b5ac428fc-9dd807c9fab6",
