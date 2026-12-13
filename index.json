@@ -15,13 +15,30 @@
       "title": "Prove leanVM compiler shared expression substitution respects comprehension scope",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "12989",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "13261",
+        "problem": "verified-ethereum",
+        "returned_points": "2529",
+        "total_award_budgets": "217200",
+        "total_awarded": "215750",
+        "total_impact_points": "7018",
+        "total_initial_points": "208732",
+        "total_note_points": "11700",
+        "total_reserved_points": "1450",
+        "total_returned_points": "35912",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1129-fd354167bf37-3360093cc3ef.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:26:38.508Z",
+      "updatedAt": "2026-12-13T14:26:43.353Z",
       "commentId": 7668155935,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
