@@ -15,6 +15,23 @@
       "title": "leanVM blockOff exact: aligned block, cube fit, saturation, period and fiber iff (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "219700",
+        "total_awarded": "218345",
+        "total_impact_points": "7080",
+        "total_initial_points": "211265",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36445",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1182-bdf2296eb9f8-2f395c299d95.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49139032496",
-      "updatedAt": "2026-12-13T17:44:25.201Z",
+      "updatedAt": "2026-12-13T17:44:29.298Z",
       "commentId": 7669486904,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1184-e3b3796b810f-4b5bde98162f",
