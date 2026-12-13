@@ -20,13 +20,30 @@
       "impactReserve": "180",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1154-381cabd2188e-d95c2e4f352b",
+        "status": "provisional",
+        "budget": 180,
+        "band_points": 60,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-615-8b866803cc61-90ddc1a3ec9e",
+            "points": "60",
+            "reason_excerpt": "Substantive infrastructure reuse is demonstrated by explicit proof steps: pmull_ok rewrites with Fa.result.2.2.1 to connect the NEON reducer to scalar reduction; full_ok and base_ok use Fa.result.1 to identify reduced raw products with verifier word operations; val_mul, finish_ok and pool_ok use its multiplication and addition correctness projections to reach the imported field semantics. These bridges support the downstream accumulator and whole-loop refinement, rather than merely supplying citations or imports. However, this is replaceable infrastructure for known field arithmetic, not evide",
+            "reason_hash": "d66a15b359e16dcf5f1a74624a5aa3bf633b5bc70694732ec7e2b4a9929753b9"
+          }
+        ],
+        "reason": "Award one band, paying 60 points from the existing 180-point attribution reserve. The evidence supports meaningful reuse of a coherent earlier scalar-arithmetic artifact, with no demonstrated artificial splitting, circular attribution or duplicate allocation. The downstream contribution supplies the new raw-register, SIMD and chunked-loop arguments; their breadth does not establish higher-band impact for the earlier known-arithmetic infrastructure. The remaining 120 reserve points return to the downstream contributor. The upfront payout and fixed total budget remain unchanged, with no recursiv"
+      },
       "dependencies": [
         "pr-615-8b866803cc61-90ddc1a3ec9e"
       ],
       "report": "reports/pr-1154-381cabd2188e-d95c2e4f352b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49084515509",
-      "updatedAt": "2026-12-13T08:17:35.237Z",
+      "updatedAt": "2026-12-13T08:17:39.289Z",
       "commentId": 7668268647,
       "needsResume": true
     },
