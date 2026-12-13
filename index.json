@@ -15,6 +15,23 @@
       "title": "leanVM challengeOf/eToNat exact: challenge fibers are lanes 0-1 only, eToNat is the 128-bit bijection lane0 + 2^64*lane1 (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "450",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "450",
+        "problem": "verified-ethereum",
+        "returned_points": "90",
+        "total_award_budgets": "207350",
+        "total_awarded": "205995",
+        "total_impact_points": "6665",
+        "total_initial_points": "199330",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34390",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1099-531c6cd711fb-7198546aa396.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49079260662",
-      "updatedAt": "2026-12-13T07:10:37.182Z",
+      "updatedAt": "2026-12-13T07:10:41.179Z",
       "commentId": 7666355343,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1135-3c447224cdf4-f06fa900ca0e",
