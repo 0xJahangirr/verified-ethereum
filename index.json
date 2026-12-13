@@ -15,6 +15,23 @@
       "title": "leanVM's prover's array multilinear extension mleA is the verifier's multilinearEval on every table and point, and mleK is its lift over K: no size hypothesis",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "735",
+        "initial_points": "9760",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "10495",
+        "problem": "verified-ethereum",
+        "returned_points": "1540",
+        "total_award_budgets": "205625",
+        "total_awarded": "204270",
+        "total_impact_points": "6572",
+        "total_initial_points": "197698",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34138",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-826-dfbb9c853c99-92f9d97c9d66.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49072530950",
-      "updatedAt": "2026-12-13T05:56:39.009Z",
+      "updatedAt": "2026-12-13T05:56:42.824Z",
       "commentId": 7666427003,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-973-5896cc13f181-d69682441476",
