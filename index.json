@@ -15,6 +15,23 @@
       "title": "Plain-WHIR vs CWYZ26 affine-combiner migration: projective duality, coincidence iff, glueLevel delta, run-linked whirLevels extraction, and GF(2^128) gap",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "30",
+        "initial_points": "6639",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6669",
+        "problem": "verified-ethereum",
+        "returned_points": "699",
+        "total_award_budgets": "213750",
+        "total_awarded": "212395",
+        "total_impact_points": "6925",
+        "total_initial_points": "205470",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35410",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1194-c538ffd0e63a-007031a097a8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:04:20.732Z",
+      "updatedAt": "2026-12-13T13:04:24.623Z",
       "commentId": 7671562190,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1011-80f103864f03-e75cedc66667",
