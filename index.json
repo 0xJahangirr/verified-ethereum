@@ -15,6 +15,23 @@
       "title": "leanVM executor runOp XOR/MUL/SET exact semantics incl MUL back-solve and fault precedence (formal)",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1600",
+        "problem": "verified-ethereum",
+        "returned_points": "320",
+        "total_award_budgets": "212425",
+        "total_awarded": "211070",
+        "total_impact_points": "6832",
+        "total_initial_points": "204238",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35238",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1190-47ca957d6639-141d8902a843.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49101368652",
-      "updatedAt": "2026-12-13T11:09:46.560Z",
+      "updatedAt": "2026-12-13T11:09:50.794Z",
       "commentId": 7670735840,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-905-cb50ad514944-aa57568ff6af",
