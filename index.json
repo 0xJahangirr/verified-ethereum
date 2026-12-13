@@ -15,13 +15,30 @@
       "title": "Prove experimental RingFold adds arbitrary chunks across factor boundaries",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "210",
+        "initial_points": "11964",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "12174",
+        "problem": "verified-ethereum",
+        "returned_points": "2324",
+        "total_award_budgets": "207350",
+        "total_awarded": "205995",
+        "total_impact_points": "6665",
+        "total_initial_points": "199330",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34390",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1136-ca0b363662ea-0c05fcf2e3fc.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49079260662",
-      "updatedAt": "2026-12-13T07:12:03.143Z",
+      "updatedAt": "2026-12-13T07:12:07.796Z",
       "commentId": 7667810795,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1099-531c6cd711fb-7198546aa396",
