@@ -15,6 +15,23 @@
       "title": "leanVM's selectorPoint is exact: over all selectors its fibers are the residue classes mod 2^n and its image is the 2^n Boolean points of E^n",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "714",
+        "initial_points": "8960",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "9674",
+        "problem": "verified-ethereum",
+        "returned_points": "1380",
+        "total_award_budgets": "202150",
+        "total_awarded": "200795",
+        "total_impact_points": "6218",
+        "total_initial_points": "194577",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33797",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-769-f204690a3950-5f8d6da824f3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T03:44:01.687Z",
+      "updatedAt": "2026-12-13T03:44:05.264Z",
       "commentId": 7665022648,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1083-f848c4e952ef-be505ee5ced1",
