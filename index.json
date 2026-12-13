@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Recursive leanVM extraction from one root: a tree-size-independent bound and the exact checks that need Keccak replay",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-371-022aa377cedf-b5a3f1395f3c",
+        "pr-523-7c03c9738852-d6f7d7439274"
+      ],
       "report": "reports/pr-1079-86dfc5deb241-f5c5121d6bee.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T03:16:52.685Z",
+      "updatedAt": "2026-12-13T03:16:57.373Z",
       "commentId": 7664457330,
       "needsResume": true
     },
