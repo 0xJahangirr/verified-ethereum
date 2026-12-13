@@ -15,6 +15,23 @@
       "title": "leanVM foldPairs halves the table: multilinearEval fold divides length by 2^|point|, sized table folds to one entry",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1805",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1805",
+        "problem": "verified-ethereum",
+        "returned_points": "285",
+        "total_award_budgets": "213600",
+        "total_awarded": "212245",
+        "total_impact_points": "6925",
+        "total_initial_points": "205320",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35380",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1172-00a81bd70f1e-c838a12fb156.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T12:50:19.624Z",
+      "updatedAt": "2026-12-13T12:50:23.447Z",
       "commentId": 7671965696,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1170-49bb2b20b054-042160fc6c5f",
