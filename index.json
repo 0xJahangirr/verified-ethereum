@@ -15,6 +15,23 @@
       "title": "sampleQueriesAux exact length min remaining (fuel*(128/depth)) and deployed ladder queries nonempty, closing #1116 caveat",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "92",
+        "initial_points": "5945",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "6037",
+        "problem": "verified-ethereum",
+        "returned_points": "1165",
+        "total_award_budgets": "211075",
+        "total_awarded": "209720",
+        "total_impact_points": "6832",
+        "total_initial_points": "202888",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34968",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1175-0b85021d43a4-a1566929223b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49096199462",
-      "updatedAt": "2026-12-13T10:14:00.515Z",
+      "updatedAt": "2026-12-13T10:14:04.695Z",
       "commentId": 7669836004,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1144-414857c65883-c98d069da9a8",
