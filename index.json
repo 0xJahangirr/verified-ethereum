@@ -15,13 +15,30 @@
       "title": "Exact multilinear extension inner-product identity, Boolean interpolation, and sumcheck folding conservation",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "625",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "625",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "202625",
+        "total_awarded": "201270",
+        "total_impact_points": "6218",
+        "total_initial_points": "195052",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33892",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1093-50e609545299-d68ff5b101c2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:31:48.713Z",
+      "updatedAt": "2026-12-13T04:31:53.895Z",
       "commentId": 7665417259,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1082-4c9b2434d80a-aa380c811081",
