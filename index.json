@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1194-c538ffd0e63a-007031a097a8",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1194,
+      "head": "c538ffd0e63a31749afd019e14a3169746b03e8d",
+      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Plain-WHIR vs CWYZ26 affine-combiner migration: projective duality, coincidence iff, glueLevel delta, run-linked whirLevels extraction, and GF(2^128) gap",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1194-c538ffd0e63a-007031a097a8.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
+      "updatedAt": "2026-12-13T12:51:59.045Z",
+      "commentId": 7671562190,
+      "needsResume": true
+    },
+    {
       "id": "pr-1170-49bb2b20b054-042160fc6c5f",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -93,27 +116,6 @@
       "updatedAt": "2026-12-13T12:50:23.447Z",
       "commentId": 7671965696,
       "needsResume": false
-    },
-    {
-      "id": "pr-1194-c538ffd0e63a-007031a097a8",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1194,
-      "head": "c538ffd0e63a31749afd019e14a3169746b03e8d",
-      "wallet": "0xd5994dab72861D3258B98449a9444f35D5aEFEbE",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "title": "Submission PR #1194",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1194-c538ffd0e63a-007031a097a8.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111329584",
-      "updatedAt": "2026-12-13T12:49:02.025Z",
-      "commentId": 7671562190,
-      "needsResume": true
     },
     {
       "id": "pr-904-ae2d9273299a-a459fa8cb9e7",
