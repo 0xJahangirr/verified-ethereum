@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1124-b984b1fa7d14-ea9cc18e0a4b",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1036-0e47fb793af4-5dbbe8cc564d",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of implementation-specific transcript equivalence, not merely an import. The credited excerpt establishes correspondence with levelsA across ladder configurations; the downstream proof uses its later-level routines and theorem after establishing the new LaneRounds level-zero correspondence. Replacing this dependency would require re-establishing the later-level transcript argument, including messages, challenges and commitments. This is distinct from the downstream's new level-zero work.",
+            "reason_hash": "3c89d7f4fa92bbe66d6169b8fc12d613a4dec3fbaf3b56afade8aa0f0a5acac0"
+          },
+          {
+            "band": 1,
+            "id": "pr-1094-81147150b5f1-ef1159f95c63",
+            "points": "31",
+            "reason_excerpt": "Useful, repeatedly applied projection infrastructure. The credited excerpt identifies Terms::project with the exact sums word(c) * B(c,t); the downstream uses that model and identity for lane projections and the extension-field limb projections in its round-by-round argument. This is concrete mathematical use, but the underlying projection and inner-product identities are replaceable linear-algebra infrastructure, warranting modest impact rather than discovery credit.",
+            "reason_hash": "326f8204a064194a58534077635801e79470d2bce96dbb3a2004d74aea309eba"
+          }
+        ],
+        "reason": "The strongest demonstrated reuse is the later-level transcript theorem, followed by the projection infrastructure used throughout the new level-zero argument. The starting-basis record also supplies genuinely used boundary identifications through openBasis and lift, but receives no allocation under the global three-band ceiling; its use is not rejected as citation-only. The evidence distinguishes starting-weight construction, projections, later levels and the downstream's new LaneRounds proof, without establishing artificial splitting, circular attribution or duplicate awards for the same argu"
+      },
       "dependencies": [
         "pr-1019-e84245eda244-31089d8b8957",
         "pr-1036-0e47fb793af4-5dbbe8cc564d",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-1124-b984b1fa7d14-ea9cc18e0a4b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T14:08:37.174Z",
+      "updatedAt": "2026-12-13T14:08:41.283Z",
       "commentId": 7667882370,
       "needsResume": true
     },
