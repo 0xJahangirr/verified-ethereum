@@ -20,7 +20,38 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1037-755e99dfabff-da7101a94df4",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-527-1dae0099cdf4-ccc28460dbb2",
+            "points": "31",
+            "reason_excerpt": "The downstream proof specializes the #527 array fold theorem at the terminal table and weights. Its pointwise equality and exact list length link the n+4 foldLanesA entries to the affine row folds. The decoder needs this link to use the real folded list for the deleted columns. The use is real, but it is a specialization of known fold-completeness infrastructure, so it earns band 1 and not more.",
+            "reason_hash": "1672d9ce14191194c4d4a58c327f05638131fe068afac2513fb73485aa22c225"
+          },
+          {
+            "band": 1,
+            "id": "pr-388-b8448bb62675-93672c05f6ad",
+            "points": "31",
+            "reason_excerpt": "The tensor and fold_as_sum results from #388 are used in the proof body. They express each fold weight as an evaluation of a polynomial and fix the lane order and unit multiplier. The downstream degree-t weight argument builds on this. The new reconstruction, deletion rule and bound are downstream work, and the #388 step is a replaceable known identity, so it earns band 1.",
+            "reason_hash": "f679e8e89d5aa2862c2dbc9d4a32065a4c40ecf1bf7f2a2e219655a52e3ba757"
+          },
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "31",
+            "reason_excerpt": "The agreement bound in #499 gives columns_unique and poly_inj. These identify rows and lists from n complete rows and carry the cardinality and injectivity argument to the lower bound. The role is necessary and not decorative, but it is a supporting known bound, so it earns band 1.",
+            "reason_hash": "a328f0abd3f142bed4b7200138adf9a57945cb68adea7af60a177114665306a8"
+          }
+        ],
+        "reason": "Verified proof-body use exists for all five dependencies. Each of the three credited dependencies is useful, non-circular and non-duplicative, but each is routine or replaceable known infrastructure. The novel deletion code, polynomial reconstruction and converse are the downstream result's own. #516 supplies Merkle replay conformance, which is necessary but standard, and #461 supplies terminal geometry bounds, which are routine parameter facts. Neither is credited. The total of three bands is within the ceiling, and none of it depends on wallet or account arrangement."
+      },
       "dependencies": [
         "pr-388-b8448bb62675-93672c05f6ad",
         "pr-461-58adbdbeb115-f1364ae9dc0e",
@@ -30,7 +61,7 @@
       ],
       "report": "reports/pr-1037-755e99dfabff-da7101a94df4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:29:18.186Z",
+      "updatedAt": "2026-12-13T02:29:22.319Z",
       "commentId": 7663567302,
       "needsResume": true
     },
