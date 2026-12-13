@@ -15,13 +15,30 @@
       "title": "Prove the experimental NTT planner terminates and covers every layer in order",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "210",
+        "initial_points": "11489",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "11699",
+        "problem": "verified-ethereum",
+        "returned_points": "2229",
+        "total_award_budgets": "206100",
+        "total_awarded": "204650",
+        "total_impact_points": "6572",
+        "total_initial_points": "198078",
+        "total_note_points": "11700",
+        "total_reserved_points": "1450",
+        "total_returned_points": "34138",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-973-5896cc13f181-d69682441476.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49072636474",
-      "updatedAt": "2026-12-13T06:04:04.742Z",
+      "updatedAt": "2026-12-13T06:04:09.818Z",
       "commentId": 7666863810,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1113-16765a415ed4-60187510bea4",
