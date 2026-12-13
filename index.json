@@ -15,13 +15,30 @@
       "title": "leanVM inducedWeight point-length defect: empty point fabricates the full query weight, Rust returns Err(InducedBasisDimensions) (formal, leanVM#1163)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "200325",
+        "total_awarded": "198970",
+        "total_impact_points": "5965",
+        "total_initial_points": "193005",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33685",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1039-4132908fe40c-fd54b733e18c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T02:30:48.083Z",
+      "updatedAt": "2026-12-13T02:30:53.188Z",
       "commentId": 7663696508,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1037-755e99dfabff-da7101a94df4",
