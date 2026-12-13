@@ -15,13 +15,30 @@
       "title": "leanVM mulXA coefficient frontier: trailingZeros is the exact 2-adic valuation, entries at indices divisible by 2^64 collapse to zero (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1250",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1250",
+        "problem": "verified-ethereum",
+        "returned_points": "190",
+        "total_award_budgets": "202300",
+        "total_awarded": "200945",
+        "total_impact_points": "6218",
+        "total_initial_points": "194727",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "33827",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1051-8b2519237bb6-6cbf42c13770.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T04:17:43.488Z",
+      "updatedAt": "2026-12-13T04:17:48.801Z",
       "commentId": 7665344326,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1070-8d1f239af7b1-017c1c13455a",
