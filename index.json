@@ -15,13 +15,30 @@
       "title": "Relocating leanVM verifier programs under a prefixed root table",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "131",
+        "initial_points": "7600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7731",
+        "problem": "verified-ethereum",
+        "returned_points": "1900",
+        "total_award_budgets": "215550",
+        "total_awarded": "214195",
+        "total_impact_points": "6925",
+        "total_initial_points": "207270",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "35770",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1122-fbe23b028165-197040fb7b2b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49111363318",
-      "updatedAt": "2026-12-13T13:52:16.329Z",
+      "updatedAt": "2026-12-13T13:52:27.186Z",
       "commentId": 7667190931,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1120-4251ec1d64fb-91057ae2c31c",
