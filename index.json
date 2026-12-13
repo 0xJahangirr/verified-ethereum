@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1032-32e54a16a7ad-d75c2a0b90b6",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1032,
+      "head": "32e54a16a7add8fe70bc5a033466aa25ad2ef114",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM's WHIR terminal weight is multilinear: hypothesis hW of #543 and #594 holds for the pinned glued weights and the verifyExecution stack basis",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1032-32e54a16a7ad-d75c2a0b90b6.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49071931338",
+      "updatedAt": "2026-12-13T05:31:49.887Z",
+      "commentId": 7666342750,
+      "needsResume": true
+    },
+    {
       "id": "pr-1100-11d8726bba92-0119fdf873ad",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -19,27 +42,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49071286845",
       "updatedAt": "2026-12-13T05:23:22.931Z",
       "commentId": 7665888809,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1032-32e54a16a7ad-d75c2a0b90b6",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1032,
-      "head": "32e54a16a7add8fe70bc5a033466aa25ad2ef114",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "title": "Submission PR #1032",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1032-32e54a16a7ad-d75c2a0b90b6.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49070955065",
-      "updatedAt": "2026-12-13T05:19:35.257Z",
-      "commentId": 7666342750,
       "needsResume": true
     },
     {
