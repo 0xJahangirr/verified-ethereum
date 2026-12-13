@@ -15,13 +15,30 @@
       "title": "leanVM beside exact: two-to-one Merkle pairing fiber and sibling/node recovery (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "222375",
+        "total_awarded": "221020",
+        "total_impact_points": "7110",
+        "total_initial_points": "213910",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "36950",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1214-f8b1d634a8ea-184921daa95b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T22:25:25.054Z",
+      "updatedAt": "2026-12-13T22:25:30.329Z",
       "commentId": 7672717911,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1206-8f0212cc2d97-ec5e7357420c",
