@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "leanVM honest WHIR non-final level composed: fold rounds and OOD/query gluing exact reduction beside whirLevels (formal)",
       "status": "credited",
-      "points": "180",
+      "points": "195",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "2101",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "15",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1148-5d652c8d3795-6b1d0699c75a",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "30",
+        "returned_points": "15",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1148-5d652c8d3795-6b1d0699c75a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49161495849",
-      "updatedAt": "2026-12-13T21:43:31.866Z",
+      "updatedAt": "2026-12-13T21:43:38.148Z",
       "commentId": 7680080430,
       "needsResume": true
     },
