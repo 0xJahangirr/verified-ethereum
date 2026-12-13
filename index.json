@@ -15,6 +15,23 @@
       "title": "leanVM novelEval coefficient frontier: basis exactly min count (2^|what|), tail invisible, terminal dichotomy sharp at fold = 2^mu (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1400",
+        "problem": "verified-ethereum",
+        "returned_points": "220",
+        "total_award_budgets": "209650",
+        "total_awarded": "208295",
+        "total_impact_points": "6770",
+        "total_initial_points": "201525",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "34745",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1103-c667cdcabf92-65cd9f108106.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49084806408",
-      "updatedAt": "2026-12-13T08:25:10.209Z",
+      "updatedAt": "2026-12-13T08:25:14.946Z",
       "commentId": 7666756394,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1097-b6bd72e9b659-d33e33b6c7d0",
