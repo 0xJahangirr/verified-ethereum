@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1032-32e54a16a7ad-d75c2a0b90b6",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-543-9bef7907e210-6c022bf55bb8",
+            "points": "42",
+            "reason_excerpt": "The earlier artifact supplies the verifier-specific terminal soundness bound used in the downstream theorem's final component. The proof applies final_level_sound to the exact terminal weight, supplying its previously assumed low-degree hypothesis through weight_lowDeg. It also uses run_bind_some to prove that fold rounds preserve glued claims. Replacing this dependency would require reconstructing the terminal soundness argument, not merely substituting routine algebraic infrastructure. This is substantive reuse, without discovery credit for known multilinearity facts.",
+            "reason_hash": "a8ae57cd6349578f145f607cf7d0de0893ccdfbc9cf111ee17c39e2b47041031"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor and leave the upfront payout unchanged. The downstream work meaningfully complements the earlier conditional soundness theorem by proving its weight hypothesis. The evidence supports neither artificial splitting nor circular attribution, and the theorem application and interpreter helpers are counted together rather than duplicated. The modular, single-final-level scope and known mathematical background do not justify band3."
+      },
       "dependencies": [
         "pr-543-9bef7907e210-6c022bf55bb8"
       ],
       "report": "reports/pr-1032-32e54a16a7ad-d75c2a0b90b6.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49072446163",
-      "updatedAt": "2026-12-13T05:47:11.584Z",
+      "updatedAt": "2026-12-13T05:47:15.693Z",
       "commentId": 7666342750,
       "needsResume": true
     },
