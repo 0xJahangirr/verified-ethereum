@@ -20,7 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1090-050d39495b44-f216187dc836",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-415-f44cbcf0d908-0d47e3da9f1d",
+            "points": "21",
+            "reason_excerpt": "The proof calls keccak_execute_exact_reads in both directions. keccakCells recovers the indexed input and output reads from a successful KECCAK step. transfer rebuilds execution on the second memory from footprint agreement. Disabled outputs impose no requirement, including under aliasing. The use is genuine and load-bearing, but it is a known local characterization of an imported step, so it earns replaceable-infrastructure credit only.",
+            "reason_hash": "815f4b86e6225804ea44384414c095222cfefba84ae2a3eba07a1549d09cb3db"
+          },
+          {
+            "band": 1,
+            "id": "pr-669-a907812d6017-a187f48fe4b6",
+            "points": "21",
+            "reason_excerpt": "In kInput, row_bus_conformance is applied to two zero-counter KECCAK rows. The thirteen input-bus tuples are compared limb by limb to recover the full input cells, including the spare limb under both packing layouts. This is a real step in the converse reconstruction. It is still a single known bus-conformance fact used at one point, so band 1.",
+            "reason_hash": "0acc63b118671acdd3b38c1711e3e27a40a28c3d8204f82a855217ba0b74d0f5"
+          },
+          {
+            "band": 1,
+            "id": "pr-752-00174f819dc7-ed509896ae46",
+            "points": "21",
+            "reason_excerpt": "address_index_exact is used in readEq, stepEq, traceAux and gate. It ties the hash-map lookups to the semantic memory reads and fetches, and it recovers indices 0 and 1 at the public guard. The use is repeated but routine, and the result is replaceable known infrastructure, so band 1.",
+            "reason_hash": "2bcd8e18fb7c34d39b65a4238ebb9e7ee60c305b2c0334f479d4c2e84c0d8fbc"
+          }
+        ],
+        "reason": "Three single bands are spent on the dependencies whose proof-body use was substantive. pr-415 (KECCAK reads), pr-669 (KECCAK bus inversion) and pr-752 (address resolution) each get band 1. pr-416 is used only for terminal-length uniqueness via run_opcode_accounting. That is a short, routine and replaceable step, so it gets no allocation. Nothing reaches band 2 or 3, because each dependency is known infrastructure and the main novelty (the sparse cover criterion, the exact fiber count and the converse reconstruction) belongs to the downstream result. The remaining reserve is returned to the dow"
+      },
       "dependencies": [
         "pr-416-ff46b9405f1c-dc98b4ab9db1",
         "pr-415-f44cbcf0d908-0d47e3da9f1d",
@@ -29,7 +60,7 @@
       ],
       "report": "reports/pr-1090-050d39495b44-f216187dc836.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49050804548",
-      "updatedAt": "2026-12-13T05:04:37.595Z",
+      "updatedAt": "2026-12-13T05:04:41.954Z",
       "commentId": 7665813296,
       "needsResume": true
     },
