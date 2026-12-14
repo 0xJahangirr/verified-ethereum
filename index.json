@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-1366-34db1e0b1422-bbd5101855dd",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1366,
+      "head": "34db1e0b1422fad870675ba894aa0615ba7bce62",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "2dd32dd45db9bf08dc7a6317624b3c3494e84800",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust prover: stack_open::commit (root, grind, point, mle_eval_par) is honestScript's commitment and OOD steps on the zero-padded stack",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-563-42a69c80573c-e7301f53a6bc",
+        "pr-267-e9ea1cb8ae7d-5d04630f9997",
+        "pr-826-dfbb9c853c99-92f9d97c9d66"
+      ],
+      "report": "reports/pr-1366-34db1e0b1422-bbd5101855dd.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49354261745",
+      "updatedAt": "2026-12-14T18:41:26.090Z",
+      "commentId": 7690737003,
+      "needsResume": true
+    },
+    {
       "id": "pr-1377-723c48e77741-1a1632679238",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -144,33 +171,6 @@
       "commentId": 7676327986,
       "needsResume": false,
       "decidedAt": "2026-12-14T18:37:31.168Z"
-    },
-    {
-      "id": "pr-1366-34db1e0b1422-bbd5101855dd",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1366,
-      "head": "34db1e0b1422fad870675ba894aa0615ba7bce62",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "2dd32dd45db9bf08dc7a6317624b3c3494e84800",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust prover: stack_open::commit (root, grind, point, mle_eval_par) is honestScript's commitment and OOD steps on the zero-padded stack",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-563-42a69c80573c-e7301f53a6bc",
-        "pr-267-e9ea1cb8ae7d-5d04630f9997",
-        "pr-826-dfbb9c853c99-92f9d97c9d66"
-      ],
-      "report": "reports/pr-1366-34db1e0b1422-bbd5101855dd.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49354261745",
-      "updatedAt": "2026-12-14T18:37:21.702Z",
-      "commentId": 7690737003,
-      "needsResume": true
     },
     {
       "id": "pr-1373-878fba5a5c88-84dc7d988e33",
