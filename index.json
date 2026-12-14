@@ -15,6 +15,23 @@
       "title": "leanVM Rust Keccak GKR openings: Witness::prove with the imported layers equals keccakProve, and open_inputs equals inputProve",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "1654",
+        "initial_points": "18037",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "19691",
+        "problem": "verified-ethereum",
+        "returned_points": "1817",
+        "total_award_budgets": "226900",
+        "total_awarded": "225515",
+        "total_impact_points": "7244",
+        "total_initial_points": "218271",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "37691",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1288-699600698c7c-379b3c24a22c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203908082",
-      "updatedAt": "2026-12-14T07:15:00.285Z",
+      "updatedAt": "2026-12-14T07:15:04.559Z",
       "commentId": 7677751445,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1254-0bf5469c8ab4-51306c469ceb",
