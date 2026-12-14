@@ -15,6 +15,23 @@
       "title": "ChildClaims.toWords split fiber: exact L-3 ambiguity, vars-guard unique decoding",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "232150",
+        "total_awarded": "230765",
+        "total_impact_points": "7305",
+        "total_initial_points": "223460",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38680",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1315-aedc6b9f8043-23b23ed0279f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T15:12:19.112Z",
+      "updatedAt": "2026-12-14T15:12:24.293Z",
       "commentId": 7685325184,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1314-f7f78fc7ab02-e3a9e79bd022",
