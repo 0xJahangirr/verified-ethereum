@@ -15,6 +15,23 @@
       "title": "leanVM sumcheck and table-sumcheck interface is exact: round-polynomial identities, chain fold, tableWeights entries, tableTerms final sum",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "3950",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3950",
+        "problem": "verified-ethereum",
+        "returned_points": "790",
+        "total_award_budgets": "230975",
+        "total_awarded": "229590",
+        "total_impact_points": "7305",
+        "total_initial_points": "222285",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38445",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1185-d0a36d5b0cd6-c52c4107e5c7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T14:13:01.771Z",
+      "updatedAt": "2026-12-14T14:13:06.351Z",
       "commentId": 7700647733,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1490-ea0cd5a4a653-388158745185",
