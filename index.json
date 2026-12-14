@@ -15,13 +15,30 @@
       "title": "WHIR distinct-query survival is hypergeometric: sharp sandwich vs (a/n)^q",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "232300",
+        "total_awarded": "230915",
+        "total_impact_points": "7305",
+        "total_initial_points": "223610",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38710",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1488-207bedfa4dfd-b3c4114e4db7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49302790712",
-      "updatedAt": "2026-12-14T15:49:19.369Z",
+      "updatedAt": "2026-12-14T15:49:25.937Z",
       "commentId": 7678523072,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1254-eb01b553656b-caf278707a2f",
