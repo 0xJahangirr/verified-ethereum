@@ -15,6 +15,23 @@
       "title": "Prove chunked WHIR claim gluing preserves the weighted inner-product invariant",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "13989",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14261",
+        "problem": "verified-ethereum",
+        "returned_points": "2729",
+        "total_award_budgets": "228925",
+        "total_awarded": "227540",
+        "total_impact_points": "7305",
+        "total_initial_points": "220235",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38035",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1307-db5a9ece41bc-d6f783786d07.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:54:42.648Z",
+      "updatedAt": "2026-12-14T10:54:47.176Z",
       "commentId": 7676294684,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1309-1fc4d3aea1d0-9e9c9b4bce04",
