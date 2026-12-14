@@ -15,6 +15,23 @@
       "title": "leanVM WHIR opening interface is exact: level decompositions, glue law, stacked power batching",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2600",
+        "problem": "verified-ethereum",
+        "returned_points": "520",
+        "total_award_budgets": "228000",
+        "total_awarded": "226615",
+        "total_impact_points": "7274",
+        "total_initial_points": "219341",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "37881",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1167-767b8713d23e-768ebf3ed2da.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49204036215",
-      "updatedAt": "2026-12-14T09:14:20.053Z",
+      "updatedAt": "2026-12-14T09:14:24.602Z",
       "commentId": 7692126777,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1302-9e6f202dab67-dab287956195",
