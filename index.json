@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR/leanPCS proximity layer: Hamming distance, agreement census, sharp unique-decoding radius with error-and-erasure budget",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1359-2a538b40df82-bc9b4c4ed96c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49354261745",
-      "updatedAt": "2026-12-14T18:28:11.753Z",
+      "updatedAt": "2026-12-14T18:28:16.112Z",
       "commentId": 7676100096,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T18:28:16.112Z"
     },
     {
       "id": "pr-1361-d9615881a2c4-d7a246ce6960",
