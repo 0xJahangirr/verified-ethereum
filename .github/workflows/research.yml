@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 947ad57dad1eb7dbd415529348c3aee768907709
+          ref: de68e36d8f49a40e3ad537e1f9d747d466de5158
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -92,6 +92,7 @@ jobs:
       OPEN_WORKER_BUDGET_MINUTES: ${{ contains(fromJSON('["120","180","240","300"]'), vars.OPEN_WORKER_BUDGET_MINUTES) && vars.OPEN_WORKER_BUDGET_MINUTES || '' }}
       OPEN_PREVERIFY_SWEEP: ${{ vars.OPEN_PREVERIFY_SWEEP || '' }}
       OPEN_WORKER_PIPELINE: ${{ vars.OPEN_WORKER_PIPELINE || '' }}
+      OPEN_WORKER_CONCURRENCY: ${{ vars.OPEN_WORKER_CONCURRENCY || '' }}
       OPEN_WORKER_READ_AHEAD: ${{ vars.OPEN_WORKER_READ_AHEAD || '' }}
       OPEN_WORKER_ACT_ON_ACCEPTED: ${{ vars.OPEN_WORKER_ACT_ON_ACCEPTED || '' }}
       OPEN_WORKER_CREDIT_AFTER_FINALITY: ${{ vars.OPEN_WORKER_CREDIT_AFTER_FINALITY || '' }}
@@ -108,7 +109,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 947ad57dad1eb7dbd415529348c3aee768907709
+          ref: de68e36d8f49a40e3ad537e1f9d747d466de5158
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
