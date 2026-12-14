@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM WHIR induced query weight is additive over consecutive query batches: append splitting, empty batch, one-query recursion (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1407-20f7e5459252-ed82ad4d0b36.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49367216720",
-      "updatedAt": "2026-12-14T19:47:20.540Z",
+      "updatedAt": "2026-12-14T19:47:26.124Z",
       "commentId": 7711053957,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T19:47:26.124Z"
     },
     {
       "id": "pr-1445-cfe9b047e0b2-1f7dcd80051a",
