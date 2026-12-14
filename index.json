@@ -15,6 +15,23 @@
       "title": "leanVM Keccak linear interface is exact: keccakAlong laws, instance-weight entries, transpose closed form, linearity and sum preservation",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "4175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "4175",
+        "problem": "verified-ethereum",
+        "returned_points": "835",
+        "total_award_budgets": "231675",
+        "total_awarded": "230290",
+        "total_impact_points": "7305",
+        "total_initial_points": "222985",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38585",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1186-ec05160349e4-bc49f4bce161.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T14:45:22.347Z",
+      "updatedAt": "2026-12-14T14:45:27.661Z",
       "commentId": 7701894072,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1236-e5a2a3e858f4-2ad0f9989b27",
