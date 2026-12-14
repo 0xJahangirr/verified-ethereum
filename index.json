@@ -15,6 +15,23 @@
       "title": "leanVM guest prover cellsOfBytes is exact: cell count, entries, limbs, recursion, append split and trailing partial block dropped",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "232975",
+        "total_awarded": "231590",
+        "total_impact_points": "7305",
+        "total_initial_points": "224285",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38845",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1334-705c5f089b1e-f17968e80b97.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49328876086",
-      "updatedAt": "2026-12-14T17:07:42.552Z",
+      "updatedAt": "2026-12-14T17:07:47.435Z",
       "commentId": 7675788243,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1333-726249757b8e-b645b088effe",
