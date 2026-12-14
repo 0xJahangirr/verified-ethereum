@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-983-d03bb2f9bbcd-a27f223162b4",
+            "points": "31",
+            "reason_excerpt": "The downstream proof transports this artifact's singleton zero-locus equivalence and zero count along invertible coordinate scalings, then uses the resulting two marginal counts in the final collision-count identity. It also reuses field-cardinality and characteristic-two facts. This is concrete mathematical reuse, not citation-only use. However, these ingredients are replaceable known counting and field infrastructure; the signed affine-fiber recurrence, tensorization, and exceptional-challenge parity analysis are developed downstream. The evidence supports modest infrastructure impact, not d",
+            "reason_hash": "9ac8c0eb2887f8d55780d030ebd8240bab276d80bfbc4d876250c6dec8c719bf"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. Return the remaining 64 points to the downstream contributor, leaving the upfront payout unchanged. No artificial splitting, duplicate allocation, or circular attribution is demonstrated. Verified proof-body use establishes actual reuse, but its replaceable infrastructure role does not justify spending additional bands."
+      },
       "dependencies": [
         "pr-983-d03bb2f9bbcd-a27f223162b4"
       ],
       "report": "reports/pr-1277-ac1e38d5e0f1-f77e844c4e94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:13:11.189Z",
+      "updatedAt": "2026-12-14T10:13:16.651Z",
       "commentId": 7687672886,
       "needsResume": true
     },
