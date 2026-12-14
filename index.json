@@ -1,6 +1,29 @@
 {
   "entries": [
     {
+      "id": "pr-1476-9c13148a7c35-1537365dc286",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1476,
+      "head": "9c13148a7c355fddec7020368c61bce80c6864ea",
+      "wallet": "0x04e4C90B952BFb87a53CE52EF0E0F04EeBC0A058",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM childSlotPushes exact: signers_split header, child_mono flag, gap encoding invertible on increasing slots",
+      "status": "verifying",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1476-9c13148a7c35-1537365dc286.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49369955752",
+      "updatedAt": "2026-12-14T21:43:44.296Z",
+      "commentId": 7714345620,
+      "needsResume": true
+    },
+    {
       "id": "pr-1428-ef2649bf942b-0e1d1044c912",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -21,27 +44,6 @@
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49369955752",
       "updatedAt": "2026-12-14T21:43:44.043Z",
       "commentId": 7711603586,
-      "needsResume": true
-    },
-    {
-      "id": "pr-1476-9c13148a7c35-1537365dc286",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1476,
-      "head": "9c13148a7c355fddec7020368c61bce80c6864ea",
-      "wallet": "0x04e4C90B952BFb87a53CE52EF0E0F04EeBC0A058",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "89ed695652b57cce6ca75521db8d4b38dbdc7e40",
-      "title": "Submission PR #1476",
-      "status": "verifying",
-      "points": "0",
-      "impact": null,
-      "dependencies": [],
-      "report": "reports/pr-1476-9c13148a7c35-1537365dc286.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49369955752",
-      "updatedAt": "2026-12-14T21:43:35.279Z",
-      "commentId": 7714345620,
       "needsResume": true
     },
     {
