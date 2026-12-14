@@ -15,13 +15,30 @@
       "title": "leanVM Flushes builders are exact: every bus flush appends one paired push/pull tuple, pairing lengths stay equal, counted tuples differ only at the counter",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "228150",
+        "total_awarded": "226765",
+        "total_impact_points": "7274",
+        "total_initial_points": "219491",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "37911",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1273-8a8fd4de2ae4-9a8103c5de06.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T09:58:47.868Z",
+      "updatedAt": "2026-12-14T09:58:53.690Z",
       "commentId": 7693006176,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1275-aa2b443e319f-ea26b2921ab6",
