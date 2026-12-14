@@ -15,6 +15,23 @@
       "title": "WHIR fold challenge-degree and agreement bound: fold is a degree-<=rounds polynomial in the Fiat-Shamir challenge",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "232450",
+        "total_awarded": "231065",
+        "total_impact_points": "7305",
+        "total_initial_points": "223760",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38740",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1317-597fdc98ee30-8e4bd10db391.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49328686791",
-      "updatedAt": "2026-12-14T16:16:13.407Z",
+      "updatedAt": "2026-12-14T16:16:18.156Z",
       "commentId": 7675467558,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1318-fdaa6841c269-a19af208e4c7",
