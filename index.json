@@ -15,13 +15,30 @@
       "title": "leanVM indexMleFrom append/split law: base advances to g^(2^|p|) over concatenated points",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "223425",
+        "total_awarded": "222070",
+        "total_impact_points": "7140",
+        "total_initial_points": "214930",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37130",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1239-af300119930f-0db47537b292.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49184380961",
-      "updatedAt": "2026-12-14T01:26:51.757Z",
+      "updatedAt": "2026-12-14T01:26:56.999Z",
       "commentId": 7674761412,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1240-47583a999d1f-1a4ac4d13d94",
