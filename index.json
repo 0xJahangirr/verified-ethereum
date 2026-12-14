@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "The exceptional WHIR batching challenge reverses its collision extremum with parity",
       "status": "credited",
-      "points": "380",
+      "points": "444",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1570",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "64",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "31",
+        "returned_points": "64",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1277-ac1e38d5e0f1-f77e844c4e94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:21:20.955Z",
+      "updatedAt": "2026-12-14T10:21:28.195Z",
       "commentId": 7687672886,
       "needsResume": true
     },
