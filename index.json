@@ -15,6 +15,23 @@
       "title": "leanVM guest DA Opens composed into LeanDA relationWith exactly (formal)",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "735",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "735",
+        "problem": "verified-ethereum",
+        "returned_points": "115",
+        "total_award_budgets": "231450",
+        "total_awarded": "230065",
+        "total_impact_points": "7305",
+        "total_initial_points": "222760",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38540",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1236-e5a2a3e858f4-2ad0f9989b27.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T14:41:00.228Z",
+      "updatedAt": "2026-12-14T14:41:04.594Z",
       "commentId": 7700993325,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1186-ec05160349e4-bc49f4bce161",
