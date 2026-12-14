@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM grindProofOfWork and grind sequences exact: zero-or-grind, sequence identity iff all zero, append is bind",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1372-83aad4f07200-d66f51385536.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49367216720",
-      "updatedAt": "2026-12-14T19:27:46.735Z",
+      "updatedAt": "2026-12-14T19:27:51.732Z",
       "commentId": 7710891909,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T19:27:51.732Z"
     },
     {
       "id": "pr-1425-34490412547d-171489765f53",
