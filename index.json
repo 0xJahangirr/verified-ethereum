@@ -15,13 +15,30 @@
       "title": "leanVM instruction-table columns are exact: widths 13/7/14/14, duplicate-free names, counter and operand indices",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "228000",
+        "total_awarded": "226615",
+        "total_impact_points": "7274",
+        "total_initial_points": "219341",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "37881",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1302-9e6f202dab67-dab287956195.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49204036215",
-      "updatedAt": "2026-12-14T09:16:12.707Z",
+      "updatedAt": "2026-12-14T09:16:18.917Z",
       "commentId": 7675145916,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1167-767b8713d23e-768ebf3ed2da",
