@@ -15,6 +15,23 @@
       "title": "leanVM prover step counts are the specification's opcode counts; committed size from the prover's counts (formal)",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2536",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2536",
+        "problem": "verified-ethereum",
+        "returned_points": "296",
+        "total_award_budgets": "223425",
+        "total_awarded": "222070",
+        "total_impact_points": "7140",
+        "total_initial_points": "214930",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37130",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1177-ef891af40e91-ccbfc8484401.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49163855075",
-      "updatedAt": "2026-12-14T00:56:17.236Z",
+      "updatedAt": "2026-12-14T00:56:21.272Z",
       "commentId": 7682508780,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1115-4394fec060bc-e5de33b0742f",
