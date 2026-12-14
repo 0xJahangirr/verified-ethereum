@@ -15,6 +15,23 @@
       "title": "leanXMSS address domain separation: pinned addressBytes layout, tag/step byte 7, and verification vs keygen domains never share an address",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "verified-ethereum",
+        "returned_points": "130",
+        "total_award_budgets": "225875",
+        "total_awarded": "224520",
+        "total_impact_points": "7202",
+        "total_initial_points": "217318",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37558",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1264-ed60884d83d4-9302c2efd929.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203775705",
-      "updatedAt": "2026-12-14T03:26:01.151Z",
+      "updatedAt": "2026-12-14T03:26:05.500Z",
       "commentId": 7674861143,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1279-7fa90219620f-389062589c22",
