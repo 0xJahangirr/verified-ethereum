@@ -15,6 +15,23 @@
       "title": "leanVM guest batching round erasure dichotomy: challenge 1 erases claim and gInf, challenge 0 erases gInf (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "150",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "150",
+        "problem": "verified-ethereum",
+        "returned_points": "30",
+        "total_award_budgets": "233750",
+        "total_awarded": "232365",
+        "total_impact_points": "7305",
+        "total_initial_points": "225060",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "39000",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1341-79a572070a08-74571f5bcd2f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49344027739",
-      "updatedAt": "2026-12-14T17:39:08.704Z",
+      "updatedAt": "2026-12-14T17:39:14.996Z",
       "commentId": 7675914684,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1355-a862ceea0d94-f561ca502ee5",
