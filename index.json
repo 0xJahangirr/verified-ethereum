@@ -15,13 +15,30 @@
       "title": "leanVM gpow is addressOfIndex in limb 0: the verifier generator power is the base-field address power, with exponent laws",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "226200",
+        "total_awarded": "224845",
+        "total_impact_points": "7244",
+        "total_initial_points": "217601",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37581",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1248-0aa50dfb546c-24fd1cedb680.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203775705",
-      "updatedAt": "2026-12-14T04:19:05.645Z",
+      "updatedAt": "2026-12-14T04:19:11.111Z",
       "commentId": 7685671025,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1275-ae9609e71474-c83f4726310c",
