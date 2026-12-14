@@ -15,13 +15,30 @@
       "title": "Remove empty leanVM opening queries while retaining missing-root rejection and flattened evidence",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "131",
+        "initial_points": "7750",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7881",
+        "problem": "verified-ethereum",
+        "returned_points": "1930",
+        "total_award_budgets": "223725",
+        "total_awarded": "222370",
+        "total_impact_points": "7140",
+        "total_initial_points": "215230",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37190",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1243-147a8127bf55-7d4723900439.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49184380961",
-      "updatedAt": "2026-12-14T01:51:07.135Z",
+      "updatedAt": "2026-12-14T01:51:12.611Z",
       "commentId": 7673774773,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1247-4ade4660fc46-77699b4c73e0",
