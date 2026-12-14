@@ -15,6 +15,23 @@
       "title": "Prove leanVM GFNI BitFold tile registers are addressed bijectively",
       "status": "credited",
       "points": "225",
+      "walletTotalPoints": {
+        "impact_points": "272",
+        "initial_points": "14214",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "14486",
+        "problem": "verified-ethereum",
+        "returned_points": "2774",
+        "total_award_budgets": "232675",
+        "total_awarded": "231290",
+        "total_impact_points": "7305",
+        "total_initial_points": "223985",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38785",
+        "transferable": false
+      },
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1329-4bdb725cd01d-f81285edc408.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49328686791",
-      "updatedAt": "2026-12-14T16:48:31.218Z",
+      "updatedAt": "2026-12-14T16:48:36.028Z",
       "commentId": 7676415651,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1328-e76767772ce4-ab3c28999d79",
