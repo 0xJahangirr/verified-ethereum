@@ -15,13 +15,30 @@
       "title": "Exact fibers of EthLib toAddressMasked: same masked address iff words agree modulo 2^160",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "226200",
+        "total_awarded": "224845",
+        "total_impact_points": "7244",
+        "total_initial_points": "217601",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37581",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1257-901833d99c95-c9f00d2015b4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203908082",
-      "updatedAt": "2026-12-14T06:42:47.478Z",
+      "updatedAt": "2026-12-14T06:42:53.165Z",
       "commentId": 7685462281,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1286-7498185f7f33-5cef1ce995e3",
