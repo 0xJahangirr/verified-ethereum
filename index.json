@@ -1,6 +1,70 @@
 {
   "entries": [
     {
+      "id": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1277,
+      "head": "ac1e38d5e0f12aab0e4c821494d44e9433be4094",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "The exceptional WHIR batching challenge reverses its collision extremum with parity",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1570",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1570",
+        "problem": "verified-ethereum",
+        "returned_points": "130",
+        "total_award_budgets": "228625",
+        "total_awarded": "227145",
+        "total_impact_points": "7274",
+        "total_initial_points": "219871",
+        "total_note_points": "11700",
+        "total_reserved_points": "1480",
+        "total_returned_points": "37911",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-983-d03bb2f9bbcd-a27f223162b4",
+            "points": "31",
+            "reason_excerpt": "The downstream proof transports this artifact's singleton zero-locus equivalence and zero count along invertible coordinate scalings, then uses the resulting two marginal counts in the final collision-count identity. It also reuses field-cardinality and characteristic-two facts. This is concrete mathematical reuse, not citation-only use. However, these ingredients are replaceable known counting and field infrastructure; the signed affine-fiber recurrence, tensorization, and exceptional-challenge parity analysis are developed downstream. The evidence supports modest infrastructure impact, not d",
+            "reason_hash": "9ac8c0eb2887f8d55780d030ebd8240bab276d80bfbc4d876250c6dec8c719bf"
+          }
+        ],
+        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. Return the remaining 64 points to the downstream contributor, leaving the upfront payout unchanged. No artificial splitting, duplicate allocation, or circular attribution is demonstrated. Verified proof-body use establishes actual reuse, but its replaceable infrastructure role does not justify spending additional bands."
+      },
+      "dependencies": [
+        "pr-983-d03bb2f9bbcd-a27f223162b4"
+      ],
+      "report": "reports/pr-1277-ac1e38d5e0f1-f77e844c4e94.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
+      "updatedAt": "2026-12-14T10:20:20.933Z",
+      "commentId": 7687672886,
+      "needsResume": true
+    },
+    {
       "id": "pr-1303-77b2fce5635a-8b2e371e58c3",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -62,70 +126,6 @@
       "updatedAt": "2026-12-14T10:14:57.717Z",
       "commentId": 7689912552,
       "needsResume": false
-    },
-    {
-      "id": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1277,
-      "head": "ac1e38d5e0f12aab0e4c821494d44e9433be4094",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "The exceptional WHIR batching challenge reverses its collision extremum with parity",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1570",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1570",
-        "problem": "verified-ethereum",
-        "returned_points": "130",
-        "total_award_budgets": "228625",
-        "total_awarded": "227145",
-        "total_impact_points": "7274",
-        "total_initial_points": "219871",
-        "total_note_points": "11700",
-        "total_reserved_points": "1480",
-        "total_returned_points": "37911",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1277-ac1e38d5e0f1-f77e844c4e94",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-983-d03bb2f9bbcd-a27f223162b4",
-            "points": "31",
-            "reason_excerpt": "The downstream proof transports this artifact's singleton zero-locus equivalence and zero count along invertible coordinate scalings, then uses the resulting two marginal counts in the final collision-count identity. It also reuses field-cardinality and characteristic-two facts. This is concrete mathematical reuse, not citation-only use. However, these ingredients are replaceable known counting and field infrastructure; the signed affine-fiber recurrence, tensorization, and exceptional-challenge parity analysis are developed downstream. The evidence supports modest infrastructure impact, not d",
-            "reason_hash": "9ac8c0eb2887f8d55780d030ebd8240bab276d80bfbc4d876250c6dec8c719bf"
-          }
-        ],
-        "reason": "Award one band, paying 31 points from the existing 95-point attribution reserve. Return the remaining 64 points to the downstream contributor, leaving the upfront payout unchanged. No artificial splitting, duplicate allocation, or circular attribution is demonstrated. Verified proof-body use establishes actual reuse, but its replaceable infrastructure role does not justify spending additional bands."
-      },
-      "dependencies": [
-        "pr-983-d03bb2f9bbcd-a27f223162b4"
-      ],
-      "report": "reports/pr-1277-ac1e38d5e0f1-f77e844c4e94.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:13:22.958Z",
-      "commentId": 7687672886,
-      "needsResume": true
     },
     {
       "id": "pr-1296-c9d6efacf5e6-ff69a8db099c",
