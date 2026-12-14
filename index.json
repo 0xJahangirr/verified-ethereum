@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Deterministic error-tolerant WHIR probes for a known shortlist",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-499-9e3cf9168316-07c9b88d3fe2"
+      ],
       "report": "reports/pr-1301-f027076f57af-c0c46bed44d4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203908082",
-      "updatedAt": "2026-12-14T08:42:36.217Z",
+      "updatedAt": "2026-12-14T08:42:40.695Z",
       "commentId": 7674985404,
       "needsResume": true
     },
