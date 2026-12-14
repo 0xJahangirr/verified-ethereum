@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1223-78bfdd30e2da-4bc49985b36c",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-569-4b2a787ddc90-9c63019e143e",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the exact suffix-length formula, 8·row·L + 32(S+1−L). Spectrum.cost applies StatementByteCost.exact_bytes to the honest tree with an empty prefix, then rewrites ancestor-list lengths as occupancy cardinalities using dl_count. Both directions of the downstream spectrum theorem use this bridge to turn occupancy bounds and constructed profiles into actual serialized byte lengths. Replacing it would require re-establishing exact accounting for the concrete serializer, not merely substituting routine arithmetic. Credit is for this demonstrated reuse, not for discovering the dow",
+            "reason_hash": "5d22cdde548679d22d9b6d03c2cc48b87e0b19e3a191cce0c59f0d3f13cda929"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor without changing the upfront payout or fixed total budget. The evidence supports a distinct, substantive dependency rather than citation-only use, artificial splitting, circular attribution, or duplicate credit. It does not demonstrate the unusually strong impact required for band3."
+      },
       "dependencies": [
         "pr-569-4b2a787ddc90-9c63019e143e"
       ],
       "report": "reports/pr-1223-78bfdd30e2da-4bc49985b36c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203775705",
-      "updatedAt": "2026-12-14T04:08:14.212Z",
+      "updatedAt": "2026-12-14T04:08:18.249Z",
       "commentId": 7673644013,
       "needsResume": true
     },
