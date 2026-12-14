@@ -15,6 +15,23 @@
       "title": "WHIR fold maps are E-linear: foldLanes, foldRow, novelEval and inducedWeight additivity and homogeneity, sharp length hypotheses",
       "status": "credited",
       "points": "650",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "650",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "650",
+        "problem": "verified-ethereum",
+        "returned_points": "130",
+        "total_award_budgets": "227550",
+        "total_awarded": "226165",
+        "total_impact_points": "7244",
+        "total_initial_points": "218921",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "37821",
+        "transferable": false
+      },
       "awardBudget": "650",
       "initialPaid": "520",
       "impactReserve": "130",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1258-1914c1070100-9093713771f5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203908082",
-      "updatedAt": "2026-12-14T07:38:57.845Z",
+      "updatedAt": "2026-12-14T07:39:02.003Z",
       "commentId": 7689356004,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1299-e0b560f23ea1-2c2270b18baf",
