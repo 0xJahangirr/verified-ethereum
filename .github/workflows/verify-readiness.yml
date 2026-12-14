@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 284b8ef03571e64721885f040e5c5e1fbcc9dcbf
+          ref: 4ce90ae2351442a48bf2da9c35ebdb48b50dfdca
           path: protocol
           persist-credentials: false
       - name: Free runner disk space
