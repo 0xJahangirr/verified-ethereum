@@ -15,6 +15,23 @@
       "title": "Exact leanVM Keccak column naming: decimalNumeral, laneNames and the 92-column index layout",
       "status": "credited",
       "points": "325",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "325",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "325",
+        "problem": "verified-ethereum",
+        "returned_points": "65",
+        "total_award_budgets": "234075",
+        "total_awarded": "232690",
+        "total_impact_points": "7305",
+        "total_initial_points": "225385",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "39065",
+        "transferable": false
+      },
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1351-91b2bc97bdf6-b0a7b3a049d3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49344027739",
-      "updatedAt": "2026-12-14T17:43:41.253Z",
+      "updatedAt": "2026-12-14T17:43:45.879Z",
       "commentId": 7676500849,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1350-35894d70974f-54573f2e2657",
