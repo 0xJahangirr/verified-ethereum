@@ -15,13 +15,30 @@
       "title": "leanVM tweakable-hash framing is exact: prefix/address/payload slices, node-payload split and separation laws",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "230975",
+        "total_awarded": "229590",
+        "total_impact_points": "7305",
+        "total_initial_points": "222285",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38445",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1289-a477dff1a371-b61f754fdb7f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T14:35:32.194Z",
+      "updatedAt": "2026-12-14T14:35:38.306Z",
       "commentId": 7694652827,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1236-e5a2a3e858f4-2ad0f9989b27",
