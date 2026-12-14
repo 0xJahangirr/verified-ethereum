@@ -15,13 +15,30 @@
       "title": "Joint sumE/prodE fingerprint of a two-row bus segment: exact fibres and trace realizability in characteristic 2",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "229400",
+        "total_awarded": "228015",
+        "total_impact_points": "7305",
+        "total_initial_points": "220710",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38130",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2110-f5a93c78e0bc-15a4aec60e0c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49276392689",
-      "updatedAt": "2026-12-14T12:34:22.244Z",
+      "updatedAt": "2026-12-14T12:34:28.044Z",
       "commentId": 7697327952,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1297-951369b30b9e-171c7ea42a8a",
