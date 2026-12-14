@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1301-f027076f57af-c0c46bed44d4",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "30",
+            "reason_excerpt": "The proof body of pr-1301 uses result.2.1 from pr-499 in the `bound` step of selectRows. It shows that any two distinct length-n messages agree on at most n-1 allowed rows of the pinned novelEval/subspaceAt evaluator. That cap is the only WHIR-specific input to the greedy weighted-potential schedule. It gives the (L+(n-1))^t factor in the budget condition, and so the 32-row, four-error instance. The rest of the proof is generic combinatorics. Without pr-499 the result would need a fresh proof of the evaluator's pairwise distance property, so the use is not a citation-only or artificially split",
+            "reason_hash": "f10984ea283ece7b8b3aaae3e47e95a27051afefa49489a7af370c4b9d925c46"
+          }
+        ],
+        "reason": "One eligible dependency, pr-499, is verified as used in the proof body. It supplies the essential evaluator-specific pairwise agreement bound that the downstream greedy argument needs. This is substantive reuse beyond routine infrastructure, but it is a single application and the greedy selection and potential argument are the downstream's own contribution. Band 2 is awarded and the rest of the reserve is not spent."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-1301-f027076f57af-c0c46bed44d4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203908082",
-      "updatedAt": "2026-12-14T08:52:09.707Z",
+      "updatedAt": "2026-12-14T08:52:13.983Z",
       "commentId": 7674985404,
       "needsResume": true
     },
