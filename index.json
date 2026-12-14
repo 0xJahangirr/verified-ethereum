@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exactly which byte lengths can leanVM Merkle openings attain at fixed support size?",
       "status": "credited",
-      "points": "260",
+      "points": "283",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1167",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "23",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1223-78bfdd30e2da-4bc49985b36c",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "42",
+        "returned_points": "23",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1223-78bfdd30e2da-4bc49985b36c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49203775705",
-      "updatedAt": "2026-12-14T04:14:59.252Z",
+      "updatedAt": "2026-12-14T04:15:04.564Z",
       "commentId": 7673644013,
       "needsResume": true
     },
