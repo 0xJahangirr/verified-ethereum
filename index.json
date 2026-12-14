@@ -15,6 +15,23 @@
       "title": "leanISA zero-register dead state: only a taken JUMP can produce pc = 0 or fp = 0, and no run to the final state visits one (formal)",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2175",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "2175",
+        "problem": "verified-ethereum",
+        "returned_points": "375",
+        "total_award_budgets": "228775",
+        "total_awarded": "227390",
+        "total_impact_points": "7305",
+        "total_initial_points": "220085",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38005",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1305-6c1a5bf69866-b60ccd1bcbb2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:45:17.024Z",
+      "updatedAt": "2026-12-14T10:45:21.594Z",
       "commentId": 7677420224,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1307-db5a9ece41bc-d6f783786d07",
