@@ -15,6 +15,23 @@
       "title": "leanVM cut-tree Merkle group_positions: exactly the queried aligned leaf groups, strictly ascending, size = distinct groups x 2^cut",
       "status": "credited",
       "points": "475",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "475",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "475",
+        "problem": "verified-ethereum",
+        "returned_points": "95",
+        "total_award_budgets": "233450",
+        "total_awarded": "232065",
+        "total_impact_points": "7305",
+        "total_initial_points": "224760",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38940",
+        "transferable": false
+      },
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1347-f8e98cdceb62-2bfe243538cd.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49343601771",
-      "updatedAt": "2026-12-14T17:22:24.380Z",
+      "updatedAt": "2026-12-14T17:22:29.117Z",
       "commentId": 7676003660,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1341-79a572070a08-74571f5bcd2f",
