@@ -15,13 +15,30 @@
       "title": "leanVM sampleN splits over append: sampleN (m+n) samples m then n and appends",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "228925",
+        "total_awarded": "227540",
+        "total_impact_points": "7305",
+        "total_initial_points": "220235",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38035",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1308-ca568a315cc0-0631f1744f01.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:56:41.502Z",
+      "updatedAt": "2026-12-14T10:56:48.027Z",
       "commentId": 7675784377,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1307-db5a9ece41bc-d6f783786d07",
