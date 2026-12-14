@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 4ce90ae2351442a48bf2da9c35ebdb48b50dfdca
+          ref: 947ad57dad1eb7dbd415529348c3aee768907709
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -66,6 +66,9 @@ jobs:
           OPEN_GATE_SCHEDULE_MAX_WAITING: ${{ vars.OPEN_GATE_SCHEDULE_MAX_WAITING || '' }}
           GITHUB_TOKEN: ${{ github.token }}
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
+      - name: Confirm deployment catch-up
+        if: steps.gate.outputs.deployment_catchup == 'true'
+        run: echo 'Verified the deployment catch-up checkout.'
   process:
     needs: gate
     # The gate is only a filter: selection is repeated under the lock, and a failed gate lets the run through.
@@ -105,7 +108,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 4ce90ae2351442a48bf2da9c35ebdb48b50dfdca
+          ref: 947ad57dad1eb7dbd415529348c3aee768907709
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -123,15 +126,10 @@ jobs:
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
           # The gate already waited for the wallet submission outside the lock.
           OPEN_SELECT_INTAKE_POLL: ${{ needs.gate.result == 'success' && '0' || '1' }}
-      - name: Free runner disk space
-        if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
-          df -h /
       - name: Build pinned isolated Lean
         if: steps.claim.outputs.comment_id != '' && steps.claim.outputs.needs_lean != 'false'
         timeout-minutes: 90
-        run: bash github/build-full-lean-v7.sh
+        run: bash github/hosted-build-full-lean-v7.sh
         env:
           FULL_LEAN_V7_IMAGE: ${{ vars.FULL_LEAN_V7_IMAGE || '' }}
       - name: Verify and implement GenLayer's final decision
@@ -141,6 +139,7 @@ jobs:
         env:
           REVIEW_RETRY_HASH: ${{ steps.claim.outputs.retry_hash }}
           CLAIM_COMMENT_ID: ${{ steps.claim.outputs.comment_id }}
+          OPEN_PRIMARY_REJECTION: ${{ steps.claim.outputs.isolated_rejection }}
           GITHUB_TOKEN: ${{ github.token }}
           VERIFIER_SIGNING_KEY: ${{ secrets.VERIFIER_SIGNING_KEY }}
           EXECUTOR_SIGNING_KEY: ${{ secrets.EXECUTOR_SIGNING_KEY }}
@@ -148,6 +147,7 @@ jobs:
       # A run that holds the lock drains the queue with or without its own claim.
       # A failed claim step still ends the run here, as before.
       - name: Batch-drain pre-verified claims
+        if: steps.claim.outputs.handoff != 'true'
         run: node github/open-batch-drain.mjs
         env:
           PRIMARY_COMMENT_ID: ${{ steps.claim.outputs.comment_id }}
@@ -157,7 +157,7 @@ jobs:
           STUDIO_API_KEY: ${{ secrets.STUDIO_API_KEY }}
       # Same executor key as the worker, so it runs inside this job instead of re-entering the queue.
       - name: Reconcile native GitHub identity and points
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.claim.outputs.handoff != 'true' }}
         run: node github/sync-accounts.mjs ../problem
         env:
           GITHUB_TOKEN: ${{ github.token }}
