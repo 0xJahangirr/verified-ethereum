@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The exceptional WHIR batching challenge reverses its collision extremum with parity",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-983-d03bb2f9bbcd-a27f223162b4"
+      ],
       "report": "reports/pr-1277-ac1e38d5e0f1-f77e844c4e94.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49253400665",
-      "updatedAt": "2026-12-14T10:00:08.004Z",
+      "updatedAt": "2026-12-14T10:00:12.992Z",
       "commentId": 7687672886,
       "needsResume": true
     },
