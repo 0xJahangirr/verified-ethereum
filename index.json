@@ -15,13 +15,30 @@
       "title": "leanVM keccakSlotRow exact: 64 slice weights, entry formula, weight additivity",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "225400",
+        "total_awarded": "223950",
+        "total_impact_points": "7140",
+        "total_initial_points": "216810",
+        "total_note_points": "11700",
+        "total_reserved_points": "1450",
+        "total_returned_points": "37430",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1272-117fb61d464b-3bf27730f391.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49184380961",
-      "updatedAt": "2026-12-14T02:54:52.298Z",
+      "updatedAt": "2026-12-14T02:54:57.832Z",
       "commentId": 7675555302,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1271-8b11f421ad09-cdb188e800f1",
