@@ -49,7 +49,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 0e72a44726019d6f0b21425aff55ccada84ef10d
+          ref: d2b8810e45961b3c6d3868956f044e099abd207a
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -62,6 +62,7 @@ jobs:
         id: gate
         run: node github/open-select.mjs --gate
         env:
+          OPEN_INTAKE_SINCE: ${{ vars.OPEN_INTAKE_SINCE || '' }}
           OPEN_GATE_MAX_WAITING: ${{ vars.OPEN_GATE_MAX_WAITING || '' }}
           OPEN_GATE_SCHEDULE_MAX_WAITING: ${{ vars.OPEN_GATE_SCHEDULE_MAX_WAITING || '' }}
           GITHUB_TOKEN: ${{ github.token }}
@@ -88,6 +89,14 @@ jobs:
         working-directory: protocol
     env:
       OPEN_MATH_PROBLEM_DIR: ${{ github.workspace }}/problem
+      OPEN_INTAKE_STATIC: ${{ vars.OPEN_INTAKE_STATIC || '' }}
+      OPEN_INTAKE_TARGET: ${{ vars.OPEN_INTAKE_TARGET || '' }}
+      OPEN_INTAKE_TRIVIAL: ${{ vars.OPEN_INTAKE_TRIVIAL || '' }}
+      OPEN_INTAKE_DUPLICATE: ${{ vars.OPEN_INTAKE_DUPLICATE || '' }}
+      OPEN_INTAKE_COOLDOWN: ${{ vars.OPEN_INTAKE_COOLDOWN || '' }}
+      OPEN_INTAKE_TRIVIAL_THRESHOLD: ${{ vars.OPEN_INTAKE_TRIVIAL_THRESHOLD || '' }}
+      OPEN_INTAKE_PROBE_SECONDS: ${{ vars.OPEN_INTAKE_PROBE_SECONDS || '' }}
+      OPEN_INTAKE_SINCE: ${{ vars.OPEN_INTAKE_SINCE || '' }}
       # Passed only when it is one of the budgets the timeout above knows.
       OPEN_WORKER_BUDGET_MINUTES: ${{ contains(fromJSON('["120","180","240","300"]'), vars.OPEN_WORKER_BUDGET_MINUTES) && vars.OPEN_WORKER_BUDGET_MINUTES || '' }}
       OPEN_PREVERIFY_SWEEP: ${{ vars.OPEN_PREVERIFY_SWEEP || '' }}
@@ -109,7 +118,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: MuncleUscles/pnp.fun
-          ref: 0e72a44726019d6f0b21425aff55ccada84ef10d
+          ref: d2b8810e45961b3c6d3868956f044e099abd207a
           path: protocol
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
