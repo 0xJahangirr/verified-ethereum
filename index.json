@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS public key codec round trip: fields read back exactly what toPublicKey writes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1384-abbf9f8634eb-710913d15a84.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49354206450",
-      "updatedAt": "2026-12-14T19:01:08.496Z",
+      "updatedAt": "2026-12-14T19:01:13.064Z",
       "commentId": 7677717861,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-14T19:01:13.064Z"
     },
     {
       "id": "pr-1387-495012080d26-da8220778714",
