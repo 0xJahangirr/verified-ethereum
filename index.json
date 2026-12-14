@@ -15,13 +15,30 @@
       "title": "leanVM stageTwiddles exact: size 2^(N-(i+1)), entry b is hatAt i (b*2^(i+1)), first entry 0, stages halve, nttTwiddles lift (formal)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "230975",
+        "total_awarded": "229590",
+        "total_impact_points": "7305",
+        "total_initial_points": "222285",
+        "total_note_points": "11700",
+        "total_reserved_points": "1385",
+        "total_returned_points": "38445",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1269-6bf5bdb3f9eb-d6942abe0d98.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49296362140",
-      "updatedAt": "2026-12-14T14:24:15.653Z",
+      "updatedAt": "2026-12-14T14:24:22.367Z",
       "commentId": 7694030969,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1281-72e87d8487b2-85909b75fa38",
