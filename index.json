@@ -15,6 +15,23 @@
       "title": "A one-node streaming cursor for leanVM pruned Merkle pairing across arbitrary chunk cuts",
       "status": "credited",
       "points": "150",
+      "walletTotalPoints": {
+        "impact_points": "131",
+        "initial_points": "7750",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "7881",
+        "problem": "verified-ethereum",
+        "returned_points": "1930",
+        "total_award_budgets": "223725",
+        "total_awarded": "222370",
+        "total_impact_points": "7140",
+        "total_initial_points": "215230",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37190",
+        "transferable": false
+      },
       "awardBudget": "150",
       "initialPaid": "120",
       "impactReserve": "30",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-1242-2716e5b65a39-68578589d7b2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49184380961",
-      "updatedAt": "2026-12-14T01:39:21.529Z",
+      "updatedAt": "2026-12-14T01:39:26.253Z",
       "commentId": 7674008538,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1246-ec54f5c156a8-9e653acbec6b",
