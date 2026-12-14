@@ -15,13 +15,30 @@
       "title": "leanVM KECCAK column names are exact: 92 duplicate-free names, lane blocks in_0..in_24 and out_0..out_24, indices 15/40/65",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "verified-ethereum",
+        "returned_points": "0",
+        "total_award_budgets": "223725",
+        "total_awarded": "222370",
+        "total_impact_points": "7140",
+        "total_initial_points": "215230",
+        "total_note_points": "11700",
+        "total_reserved_points": "1355",
+        "total_returned_points": "37190",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1254-2444c5db1cb5-152b28617a95.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49184380961",
-      "updatedAt": "2026-12-14T02:10:05.482Z",
+      "updatedAt": "2026-12-14T02:10:10.647Z",
       "commentId": 7675366690,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-1256-3b60a7544e72-b6ee3a0841ba",
