@@ -3,7 +3,7 @@
   "problem": "verified-ethereum",
   "repository": "MuncleUscles/verified-ethereum",
   "branch": "research",
-  "objective": "Establish implementation-to-specification conformance and soundness theorems EXCLUSIVELY for Ethereum's leanVM and leanPCS/WHIR zero-knowledge proof-system verifiers and cross-transaction recursive STARK aggregation bridges over Lean 4.36.0, Mathlib, and the pinned 8-library Policy v7 stack (LeanVM@b813e679, EthLib@7e6e4b91, CompPoly, PolyFun, VCVio, QuantumFoundations, OptimalOTS, RiscvZkvm). In-scope territory: (1) leanEthereum/leanVM and leanEthereum/leanPCS verifier, prover-to-verifier wire serialization, duplex sponge Transcript (next_scalar, sample, grind_check, pruned multi-Merkle openings), multilinear polynomial extensions, GF(2^64)/GF(2^128) MULFIELD binary-tower arithmetic, CWYZ26 WHIR affine/novel-basis folding, VerifierProgram/zkDSL semantics, and classical/QROM Fiat-Shamir soundness of WHIR/sumcheck; (2) recursive guest-claim composition (NodeRelation, statementPreimage, AggregateProof) and EIP-8288 / EIP-8504 proof-frame aggregation and signature-hash witness-elision bridges connecting aggregate STARK proofs to transaction dependency lists; and (3) Lean-check (decide/eval) a pinned in-scope model vs code/spec mismatch at a supported top-level protocol/verifier/public API entry on minimal valid input & valid params. Cite source clause. Helper-only, style, fixed upstream or intended per docs (accept: false). OUT OF SCOPE (accept: false; sibling tracks): standalone EthLib.Execution.* protocol rules, EIP-8141 frame-transaction fee/escrow/gas accounting (FrameFees, FrameGas), APPROVE/frame validity rules, standalone protocol-verifier (0x81a1..0x81a3) execution, EIP-8151/8298 SETCODEFROM/ECRECOVER account retirement, EthLib.Consensus.* PQ Gasper/deposits/builder bids, EIP-8479 PeerDAS, or EVM bytecode refinement (pq-evm-blueprints); standalone hash-based signature combinatorics/QROM (post-quantum-signatures); and Keccak-f[1600] gate bounds or GF(2) RMFE channel packing (keccak-proving). Reject vacuous unrestricted finite-codomain hash-collision disjuncts.",
+  "objective": "Formal verification and bug-hunting for Ethereum's leanVM@1dc254984ed1 (160-bit + one-prover) and Kraken@6930e39c over Lean 4.36.0, Mathlib, and the pinned Wave 2 Policy v7 stack (Spec, Security, Bridge, Kraken, VCVio, QuantumFoundations, PolyFun, CompPoly). (1) #1 PRIORITY (high credit): repo-wide bug-hunting across Spec.*, Security.*, Bridge.*, Common.*, Fast.*, Elf.*, RustcIngest.*, and Kraken.* — kernel-checked structural, cross-function, soundness, decoder, malformed-payload, and verifier bugs at supported top-level entry points under valid caller preconditions (concrete existential witness). (2) #2 PRIORITY: formal/LIMITATIONS.md closures and EIP-8288 / EIP-8504 proof-frame aggregation conformance theorems over Spec, Security, and Bridge. JURY REJECTIONS (accept: false): (a) inline lambda or unproved magic-number literal fake specs (UpstreamFn x ≠ (fun y => ...) x or ≠ <magic literal>); (b) different-by-design or lossy-by-design pairs (f x ≠ g x without a shared normative contract; h s₁ = h s₂ on intentionally lossy projections rather than binding functions like statementPreimage); (c) stripped internal helper preconditions without top-level reachability, documented LIMITATIONS.md scope boundaries mislabeled as bugs, summary-only (> 32,768 B) bug bundles hiding the witness from the jury, known seed exemplars (#1013,#1185,#1194,#1203,#1187) or open leanEthereum/leanVM PRs/issues, and duplicate claims (one root defect = one award); (d) automation gate (intake_automation in context): if intake_automation closed a positive helper lemma or routine restatement, reject (accept: false), whereas if it demonstrates a genuine upstream defect, short/automated verification is expected and must NOT be penalized; (e) out-of-scope sibling-track topics (EthLib standalone execution/consensus, PeerDAS, standalone signatures, Keccak gates) or vacuous finite-codomain hash-collision disjuncts.",
   "toolchain": "lean4:4.36.0",
   "allowed_axioms": [
     "propext",
@@ -11,16 +11,31 @@
     "Quot.sound"
   ],
   "admission": "open",
-  "notes": "The isolated Lean 4.36.0, Mathlib, and reviewed 8-library Policy v7 verifier (EthLib@7e6e4b91, LeanVM@b813e679, CompPoly, VCVio, QuantumFoundations, PolyFun, OptimalOTS, RiscvZkvm) checks the exact submitted theorem, definitions, and dependencies across six independent proof checkers (leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron). GenLayer decides relevance, attribution, and nontransferable research credit under this objective, with deterministic statement_hash Milestone Jackpot bonuses routed automatically on-chain via ResearchV6. Written research notes are restricted to diagnostic counterexample or impossibility findings.",
+  "notes": "The isolated Lean 4.36.0, Mathlib (fc4f59e577fe), and reviewed Wave 2 8-library Policy v7 verifier (leanVM@1dc254984ed1 Spec/Security/Bridge + Common/Fast/Elf/RustcIngest, Kraken@6930e39c, VCVio, QuantumFoundations, PolyFun, CompPoly) checks the exact submitted theorem, definitions, and dependencies across six independent proof checkers (leanchecker, leanchecker-paranoid, lean4lean, nanoda, con-leche, con-ron). Formal proofs only (allowResearchNotes: false); noSelfDefsInStatement and baselineOnlyStatement are enforced. GenLayer decides relevance, attribution, and nontransferable research credit under this objective, with deterministic statement_hash Milestone Jackpot bonuses routed automatically on-chain via ResearchV6.",
   "mathlib": {
     "repository": "leanprover-community/mathlib4",
     "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
   },
   "libraries": [
     {
-      "prefix": "EthLib",
-      "repository": "ethereum/EthLib",
-      "commit": "7e6e4b9152463e04e21d1597bcfcd17cd3ca823c"
+      "prefix": "Spec",
+      "repository": "leanEthereum/leanVM",
+      "commit": "1dc254984ed1ec6e8256bced8fe210871df777e2"
+    },
+    {
+      "prefix": "Security",
+      "repository": "leanEthereum/leanVM",
+      "commit": "1dc254984ed1ec6e8256bced8fe210871df777e2"
+    },
+    {
+      "prefix": "Bridge",
+      "repository": "leanEthereum/leanVM",
+      "commit": "1dc254984ed1ec6e8256bced8fe210871df777e2"
+    },
+    {
+      "prefix": "Kraken",
+      "repository": "kevaundray/kraken",
+      "commit": "6930e39c710ac5e5307612e985f97520858023ab"
     },
     {
       "prefix": "VCVio",
@@ -41,23 +56,12 @@
       "prefix": "CompPoly",
       "repository": "Verified-zkEVM/CompPoly",
       "commit": "afb9b1363984a70f10e24bd597f6ff40ebc8afbb"
-    },
-    {
-      "prefix": "LeanVM",
-      "repository": "leanEthereum/leanVM",
-      "commit": "b813e6792f81be77b6b6bef8baae539a0426fe48"
-    },
-    {
-      "prefix": "OptimalOTS",
-      "repository": "leanEthereum/ots.golf-dev",
-      "commit": "8b140a99afa5b3e0bc785ab202c7b0a9c1f7fe7c"
-    },
-    {
-      "prefix": "RiscvZkvm",
-      "repository": "Verified-zkEVM/riscv-zkvm",
-      "commit": "b878729f3e58629819283635240d021b5f6c21ac"
     }
   ],
+  "image": "ghcr.io/muncleuscles/open-math-verified-ethereum-v7@sha256:8a3ef58bbdd89eb43b1ec551c8828f8d1d3a709bc376877ee95ecc275a1b7b0c",
+  "allowResearchNotes": false,
+  "noSelfDefsInStatement": true,
+  "baselineOnlyStatement": true,
   "milestones": [
     {
       "id": "ve-eip8141-leansphincs-execute-proof-frame",
